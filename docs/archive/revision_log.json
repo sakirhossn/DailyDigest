@@ -12289,5 +12289,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "29 November 2026",
+    "vocab_words": [
+      {
+        "word": "COGENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Clear, logical, and convincing in argument or appeal.",
+        "synonyms": [
+          "compelling",
+          "persuasive",
+          "luculent"
+        ],
+        "antonyms": [
+          "unconvincing",
+          "incoherent"
+        ],
+        "example_sentence": "The ministry presented a cogent defense of its fiscal trajectory during the parliamentary debate."
+      },
+      {
+        "word": "ABROGATE",
+        "part_of_speech": "Verb",
+        "meaning": "To repeal, revoke, or formally annul a law, right, or formal agreement.",
+        "synonyms": [
+          "repeal",
+          "rescind",
+          "quash"
+        ],
+        "antonyms": [
+          "enact",
+          "validate"
+        ],
+        "example_sentence": "The newly elected legislature voted to abrogate the archaic colonial provision."
+      },
+      {
+        "word": "INVIDIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Likely to arouse resentment, anger, or feelings of unfairness in others.",
+        "synonyms": [
+          "discriminatory",
+          "odious",
+          "prejudicial"
+        ],
+        "antonyms": [
+          "equitable",
+          "delightful"
+        ],
+        "example_sentence": "Arbitrary revenue allocations place central authorities in an invidious position with federal states."
+      },
+      {
+        "word": "EXCORIATE",
+        "part_of_speech": "Verb",
+        "meaning": "To criticize severely, censure publicly, or berate harshly.",
+        "synonyms": [
+          "censure",
+          "denounce",
+          "castigate"
+        ],
+        "antonyms": [
+          "laud",
+          "acclaim"
+        ],
+        "example_sentence": "The supreme audit authority excoriated the municipal corporation for financial mismanagement."
+      },
+      {
+        "word": "MUNIFICENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Characterized by great generosity in giving.",
+        "synonyms": [
+          "bounteous",
+          "magnanimous",
+          "beneficent"
+        ],
+        "antonyms": [
+          "parsimonious",
+          "stingy"
+        ],
+        "example_sentence": "The institute received a munificent endowment to fund specialized epidemiological research."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To endure a painful or difficult situation with courage and fortitude.",
+        "example_sentence": "Faced with stubborn deficits, the government had to bite the bullet and rationalize universal subsidies."
+      },
+      {
+        "idiom": "Cut the Gordian knot",
+        "meaning": "To solve an intricate and difficult problem using swift and drastic measures.",
+        "example_sentence": "The central bank cut the Gordian knot of non-performing assets by enforcing prompt corrective action."
+      },
+      {
+        "idiom": "Throw down the gauntlet",
+        "meaning": "To issue a challenge or provocation openly.",
+        "example_sentence": "By rejecting the draft consensus, regional leaders threw down the gauntlet to federal negotiators."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Civil service aspirants often burn the midnight oil during the final weeks leading to the examination."
+      },
+      {
+        "idiom": "Play devil's advocate",
+        "meaning": "To advocate an opposing argument for the sake of thorough debate or examination.",
+        "example_sentence": "The chief economist played devil's advocate to test whether the projected fiscal targets were resilient."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Comptroller and Auditor General of India (CAG)",
+        "bullets": [
+          "Established under Article 148; described by Dr. B.R. Ambedkar as the most important officer under the Constitution of India.",
+          "Reports submitted under Article 151 are examined by the Public Accounts Committee (PAC) of Parliament, which acts as the CAG's legislative counterpart.",
+          "Guaranteed tenure security: CAG cannot be removed except on grounds and manner identical to a Supreme Court judge (proved misbehavior or incapacity)."
+        ]
+      },
+      {
+        "title": "Delimitation Commission of India",
+        "bullets": [
+          "Constituted under Article 82 (for Lok Sabha) and Article 170 (for State Assemblies) following parliamentary legislation.",
+          "Orders issued by the Delimitation Commission have the force of law and cannot be questioned in any court of law under Article 329(a).",
+          "India has constituted four Delimitation Commissions so far: in 1952, 1963, 1973, and 2002."
+        ]
+      },
+      {
+        "title": "Components and Management of India's Forex Reserves",
+        "bullets": [
+          "Forex reserves are managed by the RBI under the Reserve Bank of India Act, 1934 and Foreign Exchange Management Act (FEMA), 1999.",
+          "Constituents include: Foreign Currency Assets (FCAs), Gold, Special Drawing Rights (SDRs), and Reserve Position in the IMF (RTP).",
+          "Gold is revalued by the RBI on the last business day of each month based on international market prices."
+        ]
+      },
+      {
+        "title": "Loan to Value (LTV) Ratio Framework in Banking",
+        "bullets": [
+          "LTV ratio represents the proportion of loan amount sanctioned against the appraised value of the pledged collateral asset.",
+          "RBI caps regular gold loans for non-agricultural purposes at 75% LTV to shield financial institutions from commodity price crashes.",
+          "A breach in LTV due to market price decline prompts lenders to demand additional collateral, partial repayments, or conduct collateral auctions."
+        ]
+      },
+      {
+        "title": "National Institute of Mental Health and Neuro Sciences (NIMHANS)",
+        "bullets": [
+          "Formed in 1974 through the amalgamation of the erstwhile Mysore Government Mental Hospital and All India Institute of Mental Health (AIIMH).",
+          "Conferred the status of 'Institute of National Importance' by an Act of Parliament in 2012.",
+          "Located in Bengaluru, Karnataka, it serves as the apex apex tertiary referral hospital and nodal research body for mental health in India."
+        ]
+      }
+    ]
   }
 ]

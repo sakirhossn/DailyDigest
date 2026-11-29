@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "PROLIFERATION",
-    "STRIDENCY",
-    "PERUSE",
-    "PUNCTILIOUS",
-    "ABEYANCE",
     "PERVICACIOUS",
     "TEMERITY",
     "INTRANSIGENT",
@@ -59,12 +54,14 @@
     "ANODYNE",
     "DELETERIOUS",
     "DISCONCERTING",
-    "PALLIATIVE"
+    "PALLIATIVE",
+    "COGENT",
+    "ABROGATE",
+    "INVIDIOUS",
+    "EXCORIATE",
+    "MUNIFICENT"
   ],
   "idiom": [
-    "Under the radar",
-    "A clean bill of health",
-    "Burn the midnight oil",
     "Steer clear of",
     "Leave no stone unturned",
     "Weather the storm",
@@ -121,14 +118,12 @@
     "Tip of the iceberg",
     "Writing on the wall",
     "On the horizon",
-    "The acid test"
+    "The acid test",
+    "Cut the Gordian knot",
+    "Throw down the gauntlet",
+    "Play devil's advocate"
   ],
   "gk_booster": [
-    "Contempt of Courts Act, 1971",
-    "ASEAN (Association of Southeast Asian Nations)",
-    "Windfall Tax in Public Finance",
-    "Quad (Quadrilateral Security Dialogue)",
-    "Poverty Estimation Methodologies in India (Tendulkar & Rangarajan Panels)",
     "Indian Computer Emergency Response Team (CERT-In)",
     "Special Additional Excise Duty (SAED) & Divisible Pool Dynamics",
     "National Steel Policy (NSP) 2017 & Indian Mineral Resources",
@@ -183,6 +178,11 @@
     "Food Safety and Standards Authority of India (FSSAI)",
     "Indian Naval Academy (INA), Ezhimala",
     "Consumer Price Index (CPI) Inflation in India",
-    "Bilateral Trade Agreements"
+    "Bilateral Trade Agreements",
+    "Comptroller and Auditor General of India (CAG)",
+    "Delimitation Commission of India",
+    "Components and Management of India's Forex Reserves",
+    "Loan to Value (LTV) Ratio Framework in Banking",
+    "National Institute of Mental Health and Neuro Sciences (NIMHANS)"
   ]
 }
