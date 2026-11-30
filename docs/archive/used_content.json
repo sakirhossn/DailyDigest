@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "PERVICACIOUS",
-    "TEMERITY",
-    "INTRANSIGENT",
-    "CIRCUMSPECT",
     "SALUBRIOUS",
     "TACIT",
     "CACOPHONY",
@@ -59,12 +55,13 @@
     "ABROGATE",
     "INVIDIOUS",
     "EXCORIATE",
-    "MUNIFICENT"
+    "MUNIFICENT",
+    "COLLATERAL",
+    "SCRUTINY",
+    "RELAXATION",
+    "VOLATILITY"
   ],
   "idiom": [
-    "Steer clear of",
-    "Leave no stone unturned",
-    "Weather the storm",
     "Call a spade a spade",
     "To steal a march on",
     "Keep one's ear to the ground",
@@ -121,14 +118,12 @@
     "The acid test",
     "Cut the Gordian knot",
     "Throw down the gauntlet",
-    "Play devil's advocate"
+    "Play devil's advocate",
+    "A slippery slope",
+    "To test the waters",
+    "The lion's share"
   ],
   "gk_booster": [
-    "Indian Computer Emergency Response Team (CERT-In)",
-    "Special Additional Excise Duty (SAED) & Divisible Pool Dynamics",
-    "National Steel Policy (NSP) 2017 & Indian Mineral Resources",
-    "Foreign Portfolio Investors (FPI) Regulatory Architecture",
-    "National Disaster Response Fund (NDRF) Architecture",
     "Kerch Strait & Black Sea Maritime Geography",
     "Seismic Hazard Zoning of India (IS 1893:2016)",
     "RBI Regulatory Framework for Digital Lending (2022)",
@@ -183,6 +178,11 @@
     "Delimitation Commission of India",
     "Components and Management of India's Forex Reserves",
     "Loan to Value (LTV) Ratio Framework in Banking",
-    "National Institute of Mental Health and Neuro Sciences (NIMHANS)"
+    "National Institute of Mental Health and Neuro Sciences (NIMHANS)",
+    "Article 82 of the Indian Constitution",
+    "Reserve Bank of India (RBI) Regulations on NBFCs",
+    "Directorate General of Hydrocarbons (DGH)",
+    "Election Commission of India (ECI)",
+    "World Trade Organization (WTO)"
   ]
 }

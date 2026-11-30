@@ -12438,5 +12438,158 @@
         ]
       }
     ]
+  },
+  {
+    "date": "30 November 2026",
+    "vocab_words": [
+      {
+        "word": "ANOMALY",
+        "part_of_speech": "Noun",
+        "meaning": "Something that deviates from what is standard, normal, or expected.",
+        "synonyms": [
+          "deviation",
+          "irregularity",
+          "aberration"
+        ],
+        "antonyms": [
+          "conformity",
+          "normality",
+          "regularity"
+        ],
+        "example_sentence": "The state government attributed the infant health crisis to congenital anomalies rather than administrative negligence."
+      },
+      {
+        "word": "COLLATERAL",
+        "part_of_speech": "Noun",
+        "meaning": "Something pledged as security for repayment of a loan, to be forfeited in the event of default.",
+        "synonyms": [
+          "security",
+          "pledge",
+          "guarantee"
+        ],
+        "antonyms": [
+          "unsecured asset",
+          "debt"
+        ],
+        "example_sentence": "When bullion values tumble, the worth of pledged gold collateral diminishes severely for lenders."
+      },
+      {
+        "word": "SCRUTINY",
+        "part_of_speech": "Noun",
+        "meaning": "Critical observation or examination.",
+        "synonyms": [
+          "inspection",
+          "examination",
+          "investigation"
+        ],
+        "antonyms": [
+          "glance",
+          "sightlessness",
+          "ignorance"
+        ],
+        "example_sentence": "The central bank increased regulatory scrutiny on retail loan portfolios to prevent systemic financial distress."
+      },
+      {
+        "word": "RELAXATION",
+        "part_of_speech": "Noun",
+        "meaning": "The action or process of making a rule or restriction less strict.",
+        "synonyms": [
+          "loosening",
+          "easing",
+          "mitigation"
+        ],
+        "antonyms": [
+          "tightening",
+          "restriction",
+          "enforcement"
+        ],
+        "example_sentence": "The relaxation of deepwater bidding criteria aims to draw advanced international technology to domestic oil fields."
+      },
+      {
+        "word": "VOLATILITY",
+        "part_of_speech": "Noun",
+        "meaning": "Liability to change rapidly and unpredictably, especially for the worse.",
+        "synonyms": [
+          "instability",
+          "fluctuation",
+          "unpredictability"
+        ],
+        "antonyms": [
+          "stability",
+          "steadiness",
+          "constancy"
+        ],
+        "example_sentence": "Unprecedented market volatility in precious metals has created severe risk management challenges for global investors."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To read between the lines",
+        "meaning": "To understand the hidden meaning or underlying intent of something written or spoken.",
+        "example_sentence": "Economic analysts tried to read between the lines of the central bank governor's policy statement regarding inflation risks."
+      },
+      {
+        "idiom": "A slippery slope",
+        "meaning": "An idea or course of action which will lead to something unacceptable, wrong, or disastrous.",
+        "example_sentence": "Relaxing statutory risk thresholds for asset portfolios can prove to be a slippery slope for commercial banks."
+      },
+      {
+        "idiom": "Back to the drawing board",
+        "meaning": "An instruction to start planning a project or strategy again from the beginning because the previous attempt failed.",
+        "example_sentence": "When international commodity prices plummeted unexpectedly, the fund managers had to go back to the drawing board."
+      },
+      {
+        "idiom": "To test the waters",
+        "meaning": "To try out a new idea or project before committing fully to it.",
+        "example_sentence": "The energy ministry decided to test the waters by relaxing specific technical qualifications for deepwater oil exploration."
+      },
+      {
+        "idiom": "The lion's share",
+        "meaning": "The best or largest portion of something.",
+        "example_sentence": "Foreign institutional investors continue to hold the lion's share of trading volume in major global derivatives markets."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Article 82 of the Indian Constitution",
+        "bullets": [
+          "Provides for the readjustment of parliamentary and assembly constituencies after each census.",
+          "Empowers Parliament to enact laws determining the authority to carry out delimitation.",
+          "Crucial legal underpinning for India's periodic legislative boundary reorganizations."
+        ]
+      },
+      {
+        "title": "Reserve Bank of India (RBI) Regulations on NBFCs",
+        "bullets": [
+          "Governed under the Reserve Bank of India Act, 1934.",
+          "Establishes prudential norms for capital adequacy and asset classification.",
+          "Regulates specialized lending segments including gold loans and microfinance."
+        ]
+      },
+      {
+        "title": "Directorate General of Hydrocarbons (DGH)",
+        "bullets": [
+          "Functioning under the administrative control of the Ministry of Petroleum and Natural Gas.",
+          "Established in 1993 to promote sound management of Indian petroleum and natural gas resources.",
+          "Acts as a technical advisory body to the government on exploration policy."
+        ]
+      },
+      {
+        "title": "Election Commission of India (ECI)",
+        "bullets": [
+          "An autonomous constitutional authority responsible for administering election processes in India.",
+          "Derived from Part XV of the Constitution of India (Articles 324 to 329).",
+          "Responsible for superintendence, direction, and control of elections to Parliament, State Legislatures, and offices of the President and Vice-President."
+        ]
+      },
+      {
+        "title": "World Trade Organization (WTO)",
+        "bullets": [
+          "Headquartered in Geneva, Switzerland.",
+          "Established formally in 1995 under the Marrakesh Agreement, replacing the General Agreement on Tariffs and Trade (GATT).",
+          "Deals with global rules of trade between nations and resolves international trade disputes."
+        ]
+      }
+    ]
   }
 ]
