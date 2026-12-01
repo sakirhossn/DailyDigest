@@ -12591,5 +12591,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "01 December 2026",
+    "vocab_words": [
+      {
+        "word": "PUNITIVE",
+        "part_of_speech": "Adjective",
+        "meaning": "Inflicting or intended as punishment.",
+        "synonyms": [
+          "disciplinary",
+          "correctional",
+          "retributive"
+        ],
+        "antonyms": [
+          "rewarding",
+          "beneficial"
+        ],
+        "example_sentence": "The regulatory board imposed punitive fines on firms violating environmental safety standards."
+      },
+      {
+        "word": "TACIT",
+        "part_of_speech": "Adjective",
+        "meaning": "Understood or implied without being stated openly.",
+        "synonyms": [
+          "implicit",
+          "unstated",
+          "understood"
+        ],
+        "antonyms": [
+          "explicit",
+          "expressed"
+        ],
+        "example_sentence": "The central bank's quiet stance offered tacit approval to the stabilizing currency markets."
+      },
+      {
+        "word": "COGNIZANCE",
+        "part_of_speech": "Noun",
+        "meaning": "Knowledge, awareness, or formal judicial notice taken of an issue.",
+        "synonyms": [
+          "attention",
+          "notice",
+          "awareness"
+        ],
+        "antonyms": [
+          "ignorance",
+          "heedlessness"
+        ],
+        "example_sentence": "The high court took suo motu cognizance of the industrial pollution crisis."
+      },
+      {
+        "word": "DISPENSATION",
+        "part_of_speech": "Noun",
+        "meaning": "A system of order, government, or a special exemption granted.",
+        "synonyms": [
+          "system",
+          "arrangement",
+          "exemption"
+        ],
+        "antonyms": [
+          "prohibition",
+          "restriction"
+        ],
+        "example_sentence": "The new fiscal dispensation allows state refiners greater flexibility in foreign currency procurement."
+      },
+      {
+        "word": "OBFUSCATE",
+        "part_of_speech": "Verb",
+        "meaning": "To render obscure, unclear, or incomprehensible.",
+        "synonyms": [
+          "confuse",
+          "blur",
+          "cloud"
+        ],
+        "antonyms": [
+          "clarify",
+          "illuminate"
+        ],
+        "example_sentence": "Critics argued that the opaque bureaucratic reports served only to obfuscate the core discrepancies."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "A double-edged sword",
+        "meaning": "A situation or course of action that has both favorable and unfavorable consequences.",
+        "example_sentence": "Rapid export-led growth can prove to be a double-edged sword if global commodity prices fluctuate unpredictably."
+      },
+      {
+        "idiom": "To clear the air",
+        "meaning": "To remove doubts, tension, or misunderstandings between people or groups.",
+        "example_sentence": "The finance minister held an open press conference to clear the air regarding upcoming tax reforms."
+      },
+      {
+        "idiom": "Burn the candle at both ends",
+        "meaning": "To overwork oneself physically or mentally by keeping irregular hours.",
+        "example_sentence": "Civil services aspirants often burn the candle at both ends to master vast static and dynamic syllabi."
+      },
+      {
+        "idiom": "A drop in the ocean",
+        "meaning": "A very small amount compared with what is needed or expected.",
+        "example_sentence": "The immediate relief package offered by local authorities was merely a drop in the ocean against the massive rehabilitation cost."
+      },
+      {
+        "idiom": "Turn a blind eye",
+        "meaning": "To pretend not to notice or ignore an undesirable situation deliberately.",
+        "example_sentence": "Inspectors cannot afford to turn a blind eye to illegal hazardous waste dumping."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "National Statistical Office (NSO)",
+        "bullets": [
+          "Functions under the Ministry of Statistics and Programme Implementation (MoSPI).",
+          "Formed through the merger of the Central Statistics Office (CSO) and the National Sample Survey Office (NSSO).",
+          "Responsible for releasing key economic indicators including GDP growth estimates and Consumer Price Index (CPI) inflation data."
+        ]
+      },
+      {
+        "title": "Article 142 of the Indian Constitution",
+        "bullets": [
+          "Empowers the Supreme Court of India to pass any decree or order necessary for doing 'complete justice' in any pending cause.",
+          "Serves as an extraordinary constitutional instrument used in landmark judicial interventions.",
+          "Orders issued under this article are enforceable throughout the territory of India."
+        ]
+      },
+      {
+        "title": "Environment (Protection) Act, 1986",
+        "bullets": [
+          "Enacted in the aftermath of the Bhopal Gas Tragedy in December 1984.",
+          "Provides an umbrella framework for the coordination of central and state authorities in environmental protection.",
+          "Empowers the Central Government to set standards for emission and discharge of environmental pollutants."
+        ]
+      },
+      {
+        "title": "Goods and Services Tax (GST) Council",
+        "bullets": [
+          "Constitutional body established under Article 279A introduced by the 101st Constitutional Amendment Act, 2016.",
+          "Chaired by the Union Minister of Finance, with state finance ministers as members.",
+          "Makes recommendations on tax rates, exemptions, thresholds, and dispute resolution mechanisms."
+        ]
+      },
+      {
+        "title": "Fiscal Deficit and Government Borrowings",
+        "bullets": [
+          "Fiscal deficit represents the total borrowing requirements of the government during a financial year.",
+          "Monitored closely against targets set under the Fiscal Responsibility and Budget Management (FRBM) Act, 2003.",
+          "High fiscal deficits can trigger inflationary pressures and crowd out private sector credit absorption."
+        ]
+      }
+    ]
   }
 ]

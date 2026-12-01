@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "SALUBRIOUS",
-    "TACIT",
-    "CACOPHONY",
-    "MITIGATE",
     "EXACERBATE",
     "PRAGMATIC",
     "ANOMALY",
@@ -59,11 +55,13 @@
     "COLLATERAL",
     "SCRUTINY",
     "RELAXATION",
-    "VOLATILITY"
+    "VOLATILITY",
+    "PUNITIVE",
+    "COGNIZANCE",
+    "DISPENSATION",
+    "OBFUSCATE"
   ],
   "idiom": [
-    "Call a spade a spade",
-    "To steal a march on",
     "Keep one's ear to the ground",
     "A Pyrrhic victory",
     "Take the bull by the horns",
@@ -121,14 +119,11 @@
     "Play devil's advocate",
     "A slippery slope",
     "To test the waters",
-    "The lion's share"
+    "The lion's share",
+    "A drop in the ocean",
+    "Turn a blind eye"
   ],
   "gk_booster": [
-    "Kerch Strait & Black Sea Maritime Geography",
-    "Seismic Hazard Zoning of India (IS 1893:2016)",
-    "RBI Regulatory Framework for Digital Lending (2022)",
-    "SAMADHAN Doctrine on Left-Wing Extremism (LWE)",
-    "Archaeological Survey of India (ASI)",
     "India Meteorological Department (IMD)",
     "National Informatics Centre (NIC)",
     "Jal Jeevan Mission",
@@ -183,6 +178,11 @@
     "Reserve Bank of India (RBI) Regulations on NBFCs",
     "Directorate General of Hydrocarbons (DGH)",
     "Election Commission of India (ECI)",
-    "World Trade Organization (WTO)"
+    "World Trade Organization (WTO)",
+    "National Statistical Office (NSO)",
+    "Article 142 of the Indian Constitution",
+    "Environment (Protection) Act, 1986",
+    "Goods and Services Tax (GST) Council",
+    "Fiscal Deficit and Government Borrowings"
   ]
 }
