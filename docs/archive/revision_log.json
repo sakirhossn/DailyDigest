@@ -12740,5 +12740,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "02 December 2026",
+    "vocab_words": [
+      {
+        "word": "TRACTABLE",
+        "part_of_speech": "Adjective",
+        "meaning": "Easy to control, influence, or manage.",
+        "synonyms": [
+          "amenable",
+          "pliant",
+          "docile"
+        ],
+        "antonyms": [
+          "intractable",
+          "refractory"
+        ],
+        "example_sentence": "The central bank hoped the commercial banks would adopt a tractable approach toward passing rate signals to retail borrowers."
+      },
+      {
+        "word": "INDOLENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Wanting to avoid activity or exertion; lazy.",
+        "synonyms": [
+          "slothful",
+          "lethargic",
+          "inactive"
+        ],
+        "antonyms": [
+          "industrious",
+          "diligent"
+        ],
+        "example_sentence": "Policymakers warned that an indolent response to rising non-performing assets could jeopardize financial stability."
+      },
+      {
+        "word": "EQUANIMITY",
+        "part_of_speech": "Noun",
+        "meaning": "Calmness and composure, especially in a difficult situation.",
+        "synonyms": [
+          "serenity",
+          "sangfroid",
+          "aplomb"
+        ],
+        "antonyms": [
+          "agitation",
+          "anxiety"
+        ],
+        "example_sentence": "The governor handled market speculation and exchange rate volatility with remarkable equanimity."
+      },
+      {
+        "word": "CAPRICIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Given to sudden and unaccountable changes of mood or behavior.",
+        "synonyms": [
+          "fickle",
+          "erratic",
+          "mercurial"
+        ],
+        "antonyms": [
+          "consistent",
+          "predictable"
+        ],
+        "example_sentence": "Global commodity markets remained capricious due to volatile geopolitical conflicts and freight route disruptions."
+      },
+      {
+        "word": "SAGACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Having or showing keen mental discernment and good judgment.",
+        "synonyms": [
+          "perspicacious",
+          "astute",
+          "shrewd"
+        ],
+        "antonyms": [
+          "foolish",
+          "obtuse"
+        ],
+        "example_sentence": "A sagacious allocation of public capital investments prevented an economic slowdown during uncertain trade cycles."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Spill the beans",
+        "meaning": "To reveal a secret or disclose confidential information prematurely.",
+        "example_sentence": "Before the finance minister could present the budget summary, an insider spilled the beans to the media."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To endure a painful or difficult situation that is seen as unavoidable.",
+        "example_sentence": "The monetary authority had to bite the bullet and raise benchmark interest rates to arrest runaway food inflation."
+      },
+      {
+        "idiom": "Burn the candle at both ends",
+        "meaning": "To overwork oneself by going to bed late and getting up early.",
+        "example_sentence": "Officers preparing the parliamentary legislative dossiers had to burn the candle at both ends throughout the special session."
+      },
+      {
+        "idiom": "Cut corners",
+        "meaning": "To undertake something in the easiest, cheapest, or fastest way, often compromising standards.",
+        "example_sentence": "Infrastructure contractors were penalized when audits proved they cut corners on expressway construction safety."
+      },
+      {
+        "idiom": "Add fuel to the fire",
+        "meaning": "To cause a bad situation to become worse or more intense.",
+        "example_sentence": "Unexpected fuel price hikes will only add fuel to the fire of existing cost-push headline inflation."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Central Board of Direct Taxes (CBDT)",
+        "bullets": [
+          "Established under the Central Board of Revenue Act, 1963; functions under the Department of Revenue, Ministry of Finance.",
+          "Headed by a Chairperson and six ex-officio members, all drawn from the Indian Revenue Service (IRS - Income Tax).",
+          "Responsible for formulation of direct tax policies, administration of the Income Tax Act, 1961, and cross-border taxation agreements."
+        ]
+      },
+      {
+        "title": "Gross Fixed Capital Formation (GFCF)",
+        "bullets": [
+          "Statistical measure of national accounts compiled by the Ministry of Statistics and Programme Implementation (MoSPI).",
+          "Measures the net addition of fixed assets (machinery, equipment, infrastructure, intellectual property) within an economy during an accounting period.",
+          "Regarded as the most authoritative indicator of private and public investment appetite and productive capacity expansion."
+        ]
+      },
+      {
+        "title": "Article 81 of the Indian Constitution (Composition of Lok Sabha)",
+        "bullets": [
+          "Limits the maximum elected membership of the House of the People (Lok Sabha) to 530 from States and 20 from Union Territories.",
+          "Mandates that the ratio between the number of seats allocated to each State and the population of the State should, as far as practicable, be uniform across the nation.",
+          "Seat distribution was frozen based on the 1971 Census initially by the 42nd Amendment (1976) and extended up to 2026 by the 84th Amendment (2001)."
+        ]
+      },
+      {
+        "title": "Special Forex Windows & Swap Arrangements of RBI",
+        "bullets": [
+          "Mechanisms employed by central banks to provide foreign currency liquidity directly to high-demand sectors (such as public sector oil refiners) to avoid exchange rate distortion in spot markets.",
+          "Allows central banks to manage liquidity without depleting headline reserves abruptly through forward agreements and targeted open-market swaps.",
+          "Authorized under the Reserve Bank of India Act, 1934 and Foreign Exchange Management Act (FEMA), 1999."
+        ]
+      },
+      {
+        "title": "Representation of the People Act, 1950",
+        "bullets": [
+          "Enacted pursuant to Article 327 of the Constitution to provide for the allocation of seats in legislative bodies and the qualification of voters.",
+          "Lays down statutory rules for the preparation and annual revision of electoral rolls and the appointment of Electoral Registration Officers (EROs).",
+          "Distinct from the Representation of the People Act, 1951, which governs the conduct of elections, corrupt practices, and disqualification of lawmakers."
+        ]
+      }
+    ]
   }
 ]

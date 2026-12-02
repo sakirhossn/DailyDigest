@@ -1,7 +1,5 @@
 {
   "vocab": [
-    "EXACERBATE",
-    "PRAGMATIC",
     "ANOMALY",
     "INEQUITY",
     "LACONIC",
@@ -59,11 +57,11 @@
     "PUNITIVE",
     "COGNIZANCE",
     "DISPENSATION",
-    "OBFUSCATE"
+    "OBFUSCATE",
+    "TRACTABLE",
+    "INDOLENT"
   ],
   "idiom": [
-    "Keep one's ear to the ground",
-    "A Pyrrhic victory",
     "Take the bull by the horns",
     "At loggerheads",
     "A double-edged sword",
@@ -121,14 +119,11 @@
     "To test the waters",
     "The lion's share",
     "A drop in the ocean",
-    "Turn a blind eye"
+    "Turn a blind eye",
+    "Cut corners",
+    "Add fuel to the fire"
   ],
   "gk_booster": [
-    "India Meteorological Department (IMD)",
-    "National Informatics Centre (NIC)",
-    "Jal Jeevan Mission",
-    "Directive Principles of State Policy (DPSP)",
-    "Cauvery River System & Interstate River Water Disputes Act",
     "Narcotics Control Bureau (NCB)",
     "Supreme Court Central Empowered Committee (CEC)",
     "National Bank for Financing Infrastructure and Development (NaBFID)",
@@ -183,6 +178,11 @@
     "Article 142 of the Indian Constitution",
     "Environment (Protection) Act, 1986",
     "Goods and Services Tax (GST) Council",
-    "Fiscal Deficit and Government Borrowings"
+    "Fiscal Deficit and Government Borrowings",
+    "Central Board of Direct Taxes (CBDT)",
+    "Gross Fixed Capital Formation (GFCF)",
+    "Article 81 of the Indian Constitution (Composition of Lok Sabha)",
+    "Special Forex Windows & Swap Arrangements of RBI",
+    "Representation of the People Act, 1950"
   ]
 }
