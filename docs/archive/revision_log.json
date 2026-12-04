@@ -12889,5 +12889,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "04 December 2026",
+    "vocab_words": [
+      {
+        "word": "EPHEMERAL",
+        "part_of_speech": "Adjective",
+        "meaning": "Lasting for a very short time; transient or fleeting.",
+        "synonyms": [
+          "transitory",
+          "fleeting",
+          "momentary"
+        ],
+        "antonyms": [
+          "permanent",
+          "eternal",
+          "enduring"
+        ],
+        "example_sentence": "The spike in temperature proved to be ephemeral, as a sudden western disturbance brought unseasonal showers."
+      },
+      {
+        "word": "PARSIMONIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Very unwilling to spend money or use resources; frugal or stingy.",
+        "synonyms": [
+          "frugal",
+          "stingy",
+          "penurious"
+        ],
+        "antonyms": [
+          "extravagant",
+          "generous",
+          "lavish"
+        ],
+        "example_sentence": "Central banks remained parsimonious with rate cuts due to persistent core inflation risks."
+      },
+      {
+        "word": "MITIGATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make less severe, serious, or painful.",
+        "synonyms": [
+          "alleviate",
+          "lessen",
+          "attenuate"
+        ],
+        "antonyms": [
+          "aggravate",
+          "intensify",
+          "worsen"
+        ],
+        "example_sentence": "Strategic petroleum reserves were deployed to mitigate the sudden shock in international energy prices."
+      },
+      {
+        "word": "DISINGENUOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Not sincere, typically by pretending that one has more knowledge about something than one really does.",
+        "synonyms": [
+          "insincere",
+          "deceitful",
+          "duplicitous"
+        ],
+        "antonyms": [
+          "honest",
+          "sincere",
+          "frank"
+        ],
+        "example_sentence": "It would be disingenuous to claim that macroeconomic headwinds had no impact on retail sales."
+      },
+      {
+        "word": "SURREPTITIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Kept secret, especially because it would not be approved of.",
+        "synonyms": [
+          "clandestine",
+          "stealthy",
+          "furtive"
+        ],
+        "antonyms": [
+          "open",
+          "transparent",
+          "aboveboard"
+        ],
+        "example_sentence": "Regulators cracked down on surreptitious attempts to circumvent foreign exchange controls."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To weather the storm",
+        "meaning": "To survive a period of difficult conditions or crisis successfully.",
+        "example_sentence": "Strong corporate balance sheets enabled apparel retailers to weather the storm of unseasonably warm winters."
+      },
+      {
+        "idiom": "A double-edged sword",
+        "meaning": "A situation or course of action that has both favorable and unfavorable consequences.",
+        "example_sentence": "Rising private capex is vital for growth, but rapid industrial expansion acting alongside delayed winters can prove to be a double-edged sword for power grids."
+      },
+      {
+        "idiom": "To move the goalposts",
+        "meaning": "To unfairly alter the rules, criteria, or requirements while an activity or process is in progress.",
+        "example_sentence": "Foreign institutional investors complained that frequent regulatory updates tend to move the goalposts mid-term."
+      },
+      {
+        "idiom": "Back to the drawing board",
+        "meaning": "An idiom used to indicate that an idea, scheme, or plan has failed and that one must start over from the beginning.",
+        "example_sentence": "When initial dispatches showed a sharp contraction in regional demand, the marketing team had to go back to the drawing board."
+      },
+      {
+        "idiom": "The tip of the iceberg",
+        "meaning": "A small visible part of a much larger, complex, and hidden problem or situation.",
+        "example_sentence": "The recent jump in peak electricity demand is only the tip of the iceberg regarding climate-induced stress on infrastructure."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Purchasing Managers' Index (PMI)",
+        "bullets": [
+          "Economic indicator derived from monthly surveys of private sector companies regarding output, new orders, employment, and inventories.",
+          "A PMI reading above 50 indicates expansion compared to the previous month, while a reading below 50 indicates contraction.",
+          "Published globally by S&P Global; in India, manufacturing and services PMIs serve as vital high-frequency economic indicators."
+        ]
+      },
+      {
+        "title": "Central Board of Direct Taxes (CBDT)",
+        "bullets": [
+          "A statutory authority functioning under the Central Board of Revenue Act, 1963 within the Ministry of Finance.",
+          "Provides inputs for policy and planning of direct taxes in India and administers direct tax laws through the Income Tax Department.",
+          "Headed by a Chairperson who is a special secretary-rank officer to the Government of India."
+        ]
+      },
+      {
+        "title": "Gross Fixed Capital Formation (GFCF)",
+        "bullets": [
+          "A component of the expenditure approach to calculating Gross Domestic Product (GDP), representing net additions to fixed assets.",
+          "Includes investments in infrastructure, machinery, equipment, and residential/non-residential buildings.",
+          "Regarded as a primary indicator of productive capacity and long-term economic growth potential in developing nations."
+        ]
+      },
+      {
+        "title": "National Critical Mineral Mission",
+        "bullets": [
+          "Strategic government initiative designed to secure domestic supply chains for essential minerals like lithium, cobalt, and rare earth elements.",
+          "Aims to establish specialized processing parks across key states including Andhra Pradesh, Gujarat, Odisha, and Maharashtra.",
+          "Critical for supporting India's transition toward electric mobility, advanced electronics, and renewable energy infrastructure."
+        ]
+      },
+      {
+        "title": "Aviation Turbine Fuel (ATF) Pricing in India",
+        "bullets": [
+          "Specialized petroleum product used for aircraft propulsion, priced in line with international crude oil benchmarks and regional demand.",
+          "Subject to differential taxation across states, making jet fuel pricing a major operational cost component for domestic airlines.",
+          "Revised periodically (typically monthly or fortnightly) by state-owned oil marketing companies."
+        ]
+      }
+    ]
   }
 ]

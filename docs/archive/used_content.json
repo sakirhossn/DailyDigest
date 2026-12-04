@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "ANOMALY",
-    "INEQUITY",
-    "LACONIC",
     "VINDICATE",
     "RECIDIVISM",
     "CAPRICIOUS",
@@ -59,10 +56,12 @@
     "DISPENSATION",
     "OBFUSCATE",
     "TRACTABLE",
-    "INDOLENT"
+    "INDOLENT",
+    "PARSIMONIOUS",
+    "MITIGATE",
+    "DISINGENUOUS"
   ],
   "idiom": [
-    "Take the bull by the horns",
     "At loggerheads",
     "A double-edged sword",
     "To muddy the waters",
@@ -121,11 +120,10 @@
     "A drop in the ocean",
     "Turn a blind eye",
     "Cut corners",
-    "Add fuel to the fire"
+    "Add fuel to the fire",
+    "The tip of the iceberg"
   ],
   "gk_booster": [
-    "Narcotics Control Bureau (NCB)",
-    "Supreme Court Central Empowered Committee (CEC)",
     "National Bank for Financing Infrastructure and Development (NaBFID)",
     "Sapinda Relationship in Indian Family Law",
     "Index of Core Industries (ICI) in India",
@@ -183,6 +181,8 @@
     "Gross Fixed Capital Formation (GFCF)",
     "Article 81 of the Indian Constitution (Composition of Lok Sabha)",
     "Special Forex Windows & Swap Arrangements of RBI",
-    "Representation of the People Act, 1950"
+    "Representation of the People Act, 1950",
+    "National Critical Mineral Mission",
+    "Aviation Turbine Fuel (ATF) Pricing in India"
   ]
 }
