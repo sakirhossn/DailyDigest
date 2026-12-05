@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "VINDICATE",
-    "RECIDIVISM",
-    "CAPRICIOUS",
     "BELLIGERENT",
     "OBSEQUIOUS",
     "PUSILLANIMOUS",
@@ -59,10 +56,12 @@
     "INDOLENT",
     "PARSIMONIOUS",
     "MITIGATE",
-    "DISINGENUOUS"
+    "DISINGENUOUS",
+    "TACITURN",
+    "INCIPIENT",
+    "VOCIFEROUS"
   ],
   "idiom": [
-    "At loggerheads",
     "A double-edged sword",
     "To muddy the waters",
     "Spill the beans",
@@ -121,14 +120,10 @@
     "Turn a blind eye",
     "Cut corners",
     "Add fuel to the fire",
-    "The tip of the iceberg"
+    "The tip of the iceberg",
+    "Beat around the bush"
   ],
   "gk_booster": [
-    "National Bank for Financing Infrastructure and Development (NaBFID)",
-    "Sapinda Relationship in Indian Family Law",
-    "Index of Core Industries (ICI) in India",
-    "Employees' Provident Fund Organisation (EPFO)",
-    "Organization of the Petroleum Exporting Countries (OPEC)",
     "Index of Eight Core Industries in India",
     "Constitutional Provisions for High Court Judges",
     "State Election Commission in India",
@@ -183,6 +178,11 @@
     "Special Forex Windows & Swap Arrangements of RBI",
     "Representation of the People Act, 1950",
     "National Critical Mineral Mission",
-    "Aviation Turbine Fuel (ATF) Pricing in India"
+    "Aviation Turbine Fuel (ATF) Pricing in India",
+    "Article 85 of the Indian Constitution",
+    "Monetary Policy Committee (MPC) Statutory Framework",
+    "Purchasing Managers' Index (PMI) Framework",
+    "Santiniketan (Birbhum, West Bengal)",
+    "Arignar Anna Zoological Park (Vandalur Zoo)"
   ]
 }

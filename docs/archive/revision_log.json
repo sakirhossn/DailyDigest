@@ -13043,5 +13043,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "05 December 2026",
+    "vocab_words": [
+      {
+        "word": "TACITURN",
+        "part_of_speech": "Adjective",
+        "meaning": "Reserved or uncommunicative in speech; saying little.",
+        "synonyms": [
+          "reticent",
+          "uncommunicative",
+          "laconic"
+        ],
+        "antonyms": [
+          "loquacious",
+          "garrulous"
+        ],
+        "example_sentence": "The committee chairman remained taciturn when pressed by journalists about the confidential vote."
+      },
+      {
+        "word": "INCIPIENT",
+        "part_of_speech": "Adjective",
+        "meaning": "In an initial stage; beginning to happen or develop.",
+        "synonyms": [
+          "nascent",
+          "embryonic",
+          "burgeoning"
+        ],
+        "antonyms": [
+          "full-blown",
+          "mature"
+        ],
+        "example_sentence": "Central banks must adopt preemptive monetary tools to curb incipient inflationary pressures."
+      },
+      {
+        "word": "FASTIDIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Very attentive to and concerned about accuracy and detail; hard to please.",
+        "synonyms": [
+          "scrupulous",
+          "punctilious",
+          "meticulous"
+        ],
+        "antonyms": [
+          "careless",
+          "lax"
+        ],
+        "example_sentence": "The auditor maintained a fastidious approach when verifying the balance sheets of commercial banks."
+      },
+      {
+        "word": "VOCIFEROUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Expressing feelings or opinions in a very loud or forceful way.",
+        "synonyms": [
+          "clamorous",
+          "vehement",
+          "outspoken"
+        ],
+        "antonyms": [
+          "muted",
+          "subdued"
+        ],
+        "example_sentence": "The bill faced vociferous protests from opposition lawmakers over its abbreviated debate window."
+      },
+      {
+        "word": "SAGACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Having or showing keen mental discernment and good judgment; shrewd.",
+        "synonyms": [
+          "judicious",
+          "astute",
+          "discerning"
+        ],
+        "antonyms": [
+          "foolish",
+          "obtuse"
+        ],
+        "example_sentence": "A sagacious financial strategy helped the corporation navigate volatile credit market conditions."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To face an inevitable grim situation with courage and fortitude.",
+        "example_sentence": "Faced with persistent price rises, the central bank had to bite the bullet and raise policy interest rates."
+      },
+      {
+        "idiom": "Barking up the wrong tree",
+        "meaning": "Pursuing a mistaken line of thought or directing efforts towards the wrong target.",
+        "example_sentence": "Investigators realized they were barking up the wrong tree after the forensic data cleared the primary suspect."
+      },
+      {
+        "idiom": "Bolt from the blue",
+        "meaning": "A sudden, unexpected, and shocking event.",
+        "example_sentence": "The sudden announcement of an unannounced repo rate hike came as a bolt from the blue to debt market traders."
+      },
+      {
+        "idiom": "Beat around the bush",
+        "meaning": "To discuss a matter without addressing the main, decisive point directly.",
+        "example_sentence": "The spokesperson was urged to stop beating around the bush and clarify the government's stance on the legislation."
+      },
+      {
+        "idiom": "Burn the candle at both ends",
+        "meaning": "To exhaust oneself by working excessively hard or sleeping very little.",
+        "example_sentence": "Aspirants preparing for competitive exams often burn the candle at both ends to complete the extensive syllabus."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Article 85 of the Indian Constitution",
+        "bullets": [
+          "Deals with the Sessions of Parliament, Prorogation, and Dissolution; empowers the President to summon each House.",
+          "Mandates that the gap between the last sitting in one session and the date appointed for the first sitting in the next session must not exceed six months.",
+          "While prorogation ends a session of the House, dissolution ends the life of the Lok Sabha completely (the Rajya Sabha is a permanent House not subject to dissolution)."
+        ]
+      },
+      {
+        "title": "Monetary Policy Committee (MPC) Statutory Framework",
+        "bullets": [
+          "Constituted under Section 45ZB of the Reserve Bank of India Act, 1934 (inserted by the Finance Act, 2016).",
+          "Comprises six members: the RBI Governor (ex-officio Chairperson), the Deputy Governor in charge of monetary policy, one RBI officer, and three external experts appointed by the Central Government.",
+          "Each member has one vote, and in the case of an equality of votes, the RBI Governor possesses a second or casting vote."
+        ]
+      },
+      {
+        "title": "Purchasing Managers' Index (PMI) Framework",
+        "bullets": [
+          "A monthly survey-based economic metric compiled by S&P Global (often co-branded with institutions like HSBC).",
+          "It evaluates variables including new orders, output, employment, suppliers' delivery times, and stocks of purchases.",
+          "Calculated separately for Manufacturing and Services sectors, and combined into a Composite PMI; a reading of 50 indicates no change."
+        ]
+      },
+      {
+        "title": "Santiniketan (Birbhum, West Bengal)",
+        "bullets": [
+          "Originally founded as an ashram by Debendranath Tagore in 1863, and developed into an open-air school and university town by Rabindranath Tagore.",
+          "Home to Visva-Bharati University, which includes celebrated institutes such as Kala Bhavana (fine arts) and Sangeet Bhavana (music).",
+          "Inscribed as India's 41st World Heritage Site by UNESCO at the 45th World Heritage Committee session in September 2023."
+        ]
+      },
+      {
+        "title": "Arignar Anna Zoological Park (Vandalur Zoo)",
+        "bullets": [
+          "Located in Vandalur, Chennai, Tamil Nadu, spreading over an area of more than 600 hectares.",
+          "Originally founded in 1855 near Chennai Central Railway Station, making it the oldest public zoo in India, before shifting to Vandalur in 1985.",
+          "Affiliated with the Central Zoo Authority (CZA), established under the Wildlife (Protection) Act, 1972, to oversee standards for animal housing and healthcare."
+        ]
+      }
+    ]
   }
 ]
