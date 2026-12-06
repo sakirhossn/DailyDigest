@@ -13192,5 +13192,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "06 December 2026",
+    "vocab_words": [
+      {
+        "word": "RESURGENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Increasing or reviving after a period of little activity, popularity, or occurrence.",
+        "synonyms": [
+          "reviving",
+          "resascent",
+          "renurgent"
+        ],
+        "antonyms": [
+          "declining",
+          "waning"
+        ],
+        "example_sentence": "The resurgent private sector capital expenditure cycle bolstered the central bank's confidence in upgrading GDP growth forecasts."
+      },
+      {
+        "word": "EQUANIMITY",
+        "part_of_speech": "Noun",
+        "meaning": "Mental calmness, composure, and evenness of temper, especially in a difficult situation.",
+        "synonyms": [
+          "composure",
+          "sangfroid",
+          "aplomb"
+        ],
+        "antonyms": [
+          "agitation",
+          "perturbation"
+        ],
+        "example_sentence": "The central bank governor maintained remarkable equanimity while addressing market queries regarding inflationary pressures."
+      },
+      {
+        "word": "PROTRACTED",
+        "part_of_speech": "Adjective",
+        "meaning": "Duration lasting for a long time or longer than expected or usual.",
+        "synonyms": [
+          "prolonged",
+          "extended",
+          "drawn-out"
+        ],
+        "antonyms": [
+          "brief",
+          "short-lived"
+        ],
+        "example_sentence": "Protracted negotiations between trade delegates are expected to resolve key market access barriers soon."
+      },
+      {
+        "word": "FACILITATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make an action or process easy or easier.",
+        "synonyms": [
+          "ease",
+          "expedite",
+          "assist"
+        ],
+        "antonyms": [
+          "hinder",
+          "impede"
+        ],
+        "example_sentence": "The new general-purpose bonds will facilitate commercial banks in raising long-term domestic funds efficiently."
+      },
+      {
+        "word": "PRUDENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Acting with or showing care and thought for the future.",
+        "synonyms": [
+          "judicious",
+          "sagacious",
+          "provident"
+        ],
+        "antonyms": [
+          "imprudent",
+          "reckless"
+        ],
+        "example_sentence": "A prudent monetary policy stance is essential to anchor inflation expectations without stifling economic momentum."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "A double-edged sword",
+        "meaning": "A situation or course of action that has both favorable and unfavorable consequences.",
+        "example_sentence": "Higher interest rates act as a double-edged sword by curbing inflation while increasing borrowing costs for retail consumers."
+      },
+      {
+        "idiom": "At loggerheads",
+        "meaning": "In stubborn dispute or disagreement with someone.",
+        "example_sentence": "Negotiators remained at loggerheads over tariff exemptions before reaching a breakthrough in the trade talks."
+      },
+      {
+        "idiom": "To weather the storm",
+        "meaning": "To survive a difficult situation or period of crisis successfully.",
+        "example_sentence": "The domestic economy demonstrated strong resilience to weather the storm of global trade uncertainties."
+      },
+      {
+        "idiom": "Off the beaten track",
+        "meaning": "In an isolated or remote place; unconventional or untraditional.",
+        "example_sentence": "The government is exploring new mineral corridors far off the beaten track to unearth untapped critical reserves."
+      },
+      {
+        "idiom": "To bear the brunt",
+        "meaning": "To suffer the main part or force of an unpleasant or harmful thing.",
+        "example_sentence": "Retail borrowers often bear the brunt of unexpected repo rate hikes introduced by the central bank."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Reserve Bank of India (RBI) Monetary Policy Committee",
+        "bullets": [
+          "Established under Section 45ZB of the RBI Act, 1934, amended in 2016.",
+          "Comprises 6 members: 3 from RBI (including the Governor as Chairperson) and 3 external members appointed by the Central Government.",
+          "Mandated to maintain price stability while keeping in mind the objective of economic growth, targeting a CPI inflation rate of 4% with a band of +/- 2%."
+        ]
+      },
+      {
+        "title": "Purchasing Managers' Index (PMI)",
+        "bullets": [
+          "An economic survey-based indicator measuring the health of manufacturing and service sectors.",
+          "Compiled globally by S&P Global; in India, manufacturing and services PMI are published monthly.",
+          "A PMI reading above 50 indicates expansion compared to the previous month, while anything below 50 signals contraction."
+        ]
+      },
+      {
+        "title": "National Critical Mineral Mission",
+        "bullets": [
+          "A national initiative aimed at ensuring a secure and uninterrupted supply chain of critical minerals vital for high-tech manufacturing and green energy.",
+          "Envisages the establishment of dedicated critical mineral processing parks across states like Andhra Pradesh, Gujarat, Odisha, and Maharashtra.",
+          "Addresses India's import dependency on strategic elements such as lithium, cobalt, and rare earth elements."
+        ]
+      },
+      {
+        "title": "Office of the United States Trade Representative (USTR)",
+        "bullets": [
+          "An agency of the United States federal government responsible for developing and recommending trade policy to the U.S. President.",
+          "Conducts bilateral trade negotiations and administers trade agreements under Section 301 and related statutes.",
+          "Headquartered in Washington, D.C., and led by the United States Trade Representative holding cabinet-rank status."
+        ]
+      },
+      {
+        "title": "Coal India Limited (CIL)",
+        "bullets": [
+          "A Maharatna central public sector enterprise under the Ministry of Coal, Government of India.",
+          "Incorporated in November 1975, it is the single largest coal-producing company in the world.",
+          "Headquartered in Kolkata, West Bengal, and operates across multiple states supplying vital fuel to the nation's power sector."
+        ]
+      }
+    ]
   }
 ]

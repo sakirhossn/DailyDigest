@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "BELLIGERENT",
-    "OBSEQUIOUS",
-    "PUSILLANIMOUS",
-    "ALACRITY",
     "INCHOATE",
     "SPURIOUS",
     "VITUPERATE",
@@ -59,12 +55,13 @@
     "DISINGENUOUS",
     "TACITURN",
     "INCIPIENT",
-    "VOCIFEROUS"
+    "VOCIFEROUS",
+    "RESURGENT",
+    "PROTRACTED",
+    "FACILITATE",
+    "PRUDENT"
   ],
   "idiom": [
-    "A double-edged sword",
-    "To muddy the waters",
-    "Spill the beans",
     "Hit the nail on the head",
     "To draw a blank",
     "To rock the boat",
@@ -121,11 +118,12 @@
     "Cut corners",
     "Add fuel to the fire",
     "The tip of the iceberg",
-    "Beat around the bush"
+    "Beat around the bush",
+    "At loggerheads",
+    "Off the beaten track",
+    "To bear the brunt"
   ],
   "gk_booster": [
-    "Index of Eight Core Industries in India",
-    "Constitutional Provisions for High Court Judges",
     "State Election Commission in India",
     "Commercial Coal Mining and Auctions in India",
     "Article 324 and the Election Commission of India",
@@ -183,6 +181,8 @@
     "Monetary Policy Committee (MPC) Statutory Framework",
     "Purchasing Managers' Index (PMI) Framework",
     "Santiniketan (Birbhum, West Bengal)",
-    "Arignar Anna Zoological Park (Vandalur Zoo)"
+    "Arignar Anna Zoological Park (Vandalur Zoo)",
+    "Reserve Bank of India (RBI) Monetary Policy Committee",
+    "Coal India Limited (CIL)"
   ]
 }
