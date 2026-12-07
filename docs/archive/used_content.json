@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "INCHOATE",
-    "SPURIOUS",
-    "VITUPERATE",
-    "EQUANIMITY",
     "TRUCULENT",
     "FASTIDIOUS",
     "EPHEMERAL",
@@ -59,12 +55,13 @@
     "RESURGENT",
     "PROTRACTED",
     "FACILITATE",
-    "PRUDENT"
+    "PRUDENT",
+    "ACQUIESCE",
+    "TENTATIVE",
+    "EXEMPLARY",
+    "ENIGMATIC"
   ],
   "idiom": [
-    "Hit the nail on the head",
-    "To draw a blank",
-    "To rock the boat",
     "To read between the lines",
     "Walking a tightrope",
     "Swan song",
@@ -121,13 +118,12 @@
     "Beat around the bush",
     "At loggerheads",
     "Off the beaten track",
-    "To bear the brunt"
+    "To bear the brunt",
+    "Pass the buck",
+    "Burn the midnight oil",
+    "A blessing in disguise"
   ],
   "gk_booster": [
-    "State Election Commission in India",
-    "Commercial Coal Mining and Auctions in India",
-    "Article 324 and the Election Commission of India",
-    "El Ni\u00f1o and Southern Oscillation (ENSO)",
     "Metro Rail Governing Framework in India",
     "India-Nepal Treaty of Peace and Friendship (1950)",
     "Pradhan Mantri MUDRA Yojana (PMMY)",
@@ -183,6 +179,10 @@
     "Santiniketan (Birbhum, West Bengal)",
     "Arignar Anna Zoological Park (Vandalur Zoo)",
     "Reserve Bank of India (RBI) Monetary Policy Committee",
-    "Coal India Limited (CIL)"
+    "Coal India Limited (CIL)",
+    "Article 368 of the Constitution of India",
+    "Geographic Information Systems (GIS) in Governance",
+    "Delimitation of Constituencies in India",
+    "State Legislative Ratification of Constitutional Bills"
   ]
 }

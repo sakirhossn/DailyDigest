@@ -13341,5 +13341,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "07 December 2026",
+    "vocab_words": [
+      {
+        "word": "ACQUIESCE",
+        "part_of_speech": "Verb",
+        "meaning": "To accept, agree, or give consent tacitly without overt protest.",
+        "synonyms": [
+          "comply",
+          "assent",
+          "yield"
+        ],
+        "antonyms": [
+          "resist",
+          "defy",
+          "protest"
+        ],
+        "example_sentence": "The state government decided to acquiesce to the central financial guidelines after extensive administrative negotiations."
+      },
+      {
+        "word": "ESCHEW",
+        "part_of_speech": "Verb",
+        "meaning": "To deliberately avoid, shun, or abstain from something out of caution or moral preference.",
+        "synonyms": [
+          "avoid",
+          "shun",
+          "forsake"
+        ],
+        "antonyms": [
+          "embrace",
+          "adopt",
+          "pursue"
+        ],
+        "example_sentence": "Prudent monetary planners advise investors to eschew high-risk speculative assets during periods of extreme inflationary pressure."
+      },
+      {
+        "word": "TENTATIVE",
+        "part_of_speech": "Adjective",
+        "meaning": "Not fully worked out, provisional, hesitant, or subject to change.",
+        "synonyms": [
+          "provisional",
+          "conditional",
+          "unconfirmed"
+        ],
+        "antonyms": [
+          "definite",
+          "conclusive",
+          "absolute"
+        ],
+        "example_sentence": "The committee released a tentative schedule for the policy rollout pending final cabinet approval."
+      },
+      {
+        "word": "EXEMPLARY",
+        "part_of_speech": "Adjective",
+        "meaning": "Serving as a desirable model; representing the best of its kind.",
+        "synonyms": [
+          "commendable",
+          "model",
+          "exceptional"
+        ],
+        "antonyms": [
+          "deplorable",
+          "flawed",
+          "substandard"
+        ],
+        "example_sentence": "Her exemplary performance in managing the municipal treasury earned her national recognition."
+      },
+      {
+        "word": "ENIGMATIC",
+        "part_of_speech": "Adjective",
+        "meaning": "Difficult to interpret or understand; mysterious.",
+        "synonyms": [
+          "cryptic",
+          "obscure",
+          "perplexing"
+        ],
+        "antonyms": [
+          "transparent",
+          "clear",
+          "obvious"
+        ],
+        "example_sentence": "The central bank governor\u2019s enigmatic remarks regarding future rate trajectories left market analysts guessing."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To force yourself to do a difficult or unpleasant thing, or to be brave in a difficult situation.",
+        "example_sentence": "The central bank had to bite the bullet and raise interest rates significantly to curb runaway inflation."
+      },
+      {
+        "idiom": "Pass the buck",
+        "meaning": "To shift responsibility or blame to another person.",
+        "example_sentence": "Instead of addressing the structural deficit, local authorities tried to pass the buck to federal agencies."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Aspirants preparing for competitive exams often burn the midnight oil to finish their daily current affairs revision."
+      },
+      {
+        "idiom": "A blessing in disguise",
+        "meaning": "Something that seems bad or unlucky at first, but results in something good happening later.",
+        "example_sentence": "The sudden revision of market guidelines proved to be a blessing in disguise for transparent commodity exchanges."
+      },
+      {
+        "idiom": "Barking up the wrong tree",
+        "meaning": "Looking in the wrong place or accusing the wrong person.",
+        "example_sentence": "Investigators realized they were barking up the wrong tree when financial audits pointed to a different corporate entity."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Monetary Policy Committee (MPC) Statutory Framework",
+        "bullets": [
+          "Constituted under Section 45ZB of the Reserve Bank of India Act, 1934.",
+          "Comprises 6 members: 3 from RBI (including the Governor as chairperson) and 3 external members appointed by the Central Government.",
+          "Tasked with determining the benchmark policy repo rate required to achieve the inflation target while keeping growth in mind."
+        ]
+      },
+      {
+        "title": "Article 368 of the Constitution of India",
+        "bullets": [
+          "Found in Part XX of the Indian Constitution, detailing the power of Parliament to amend the Constitution and its procedure.",
+          "Envisages two types of majorities for amendments: special majority in Parliament, and special majority coupled with ratification by half of the state legislatures.",
+          "Subject to the 'Basic Structure Doctrine' established by the Supreme Court in the landmark Kesavananda Bharati case (1973)."
+        ]
+      },
+      {
+        "title": "Geographic Information Systems (GIS) in Governance",
+        "bullets": [
+          "Integrates hardware, software, and data for capturing, managing, analyzing, and displaying all forms of geographically referenced information.",
+          "Widely applied in India for digital land titling (SVAMITVA scheme), smart cities mission, disaster management, and municipal addressing.",
+          "Enhances operational precision by bridging spatial geography with digital database management."
+        ]
+      },
+      {
+        "title": "Delimitation of Constituencies in India",
+        "bullets": [
+          "The act of redrawing boundaries of Lok Sabha and State Assembly seats to represent changes in population.",
+          "Carried out by a powerful independent body known as the Delimitation Commission, appointed under an Act of Parliament.",
+          "Article 82 of the Constitution mandates the readjustment of seat allocations after every census, though specific freezes have been enacted historically."
+        ]
+      },
+      {
+        "title": "State Legislative Ratification of Constitutional Bills",
+        "bullets": [
+          "Required under the proviso to Article 368(2) for specific amendments affecting federal principles, such as the election of the President, the executive power of the Union/States, or the Supreme Court and High Courts.",
+          "Must be passed by simple majority in at least one-half of the state assemblies before receiving Presidential assent.",
+          "Exemplifies the foundational cooperative federal structure uniting central legislation with regional concurrence."
+        ]
+      }
+    ]
   }
 ]
