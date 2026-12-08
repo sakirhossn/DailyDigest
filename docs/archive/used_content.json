@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "TRUCULENT",
-    "FASTIDIOUS",
-    "EPHEMERAL",
     "ASSIDUOUS",
     "SAGACIOUS",
     "PERSPICACIOUS",
@@ -59,7 +56,10 @@
     "ACQUIESCE",
     "TENTATIVE",
     "EXEMPLARY",
-    "ENIGMATIC"
+    "ENIGMATIC",
+    "IMPETUS",
+    "OBVIATE",
+    "RECIPROCITY"
   ],
   "idiom": [
     "To read between the lines",
@@ -124,11 +124,6 @@
     "A blessing in disguise"
   ],
   "gk_booster": [
-    "Metro Rail Governing Framework in India",
-    "India-Nepal Treaty of Peace and Friendship (1950)",
-    "Pradhan Mantri MUDRA Yojana (PMMY)",
-    "Nutrient Based Subsidy (NBS) Scheme",
-    "Purchasing Managers' Index (PMI)",
     "Juvenile Justice (Care and Protection of Children) Act, 2015",
     "International Film Festival of India (IFFI)",
     "State Development Loans (SDLs)",
@@ -183,6 +178,11 @@
     "Article 368 of the Constitution of India",
     "Geographic Information Systems (GIS) in Governance",
     "Delimitation of Constituencies in India",
-    "State Legislative Ratification of Constitutional Bills"
+    "State Legislative Ratification of Constitutional Bills",
+    "Article 316 of the Constitution of India",
+    "Archaeological Survey of India (ASI)",
+    "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "Polavaram Irrigation Project & Godavari River",
+    "Comprehensive Economic Partnership Agreement (CEPA)"
   ]
 }

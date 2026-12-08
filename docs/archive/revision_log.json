@@ -13495,5 +13495,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "08 December 2026",
+    "vocab_words": [
+      {
+        "word": "IMPETUS",
+        "part_of_speech": "Noun",
+        "meaning": "A force or encouragement that makes something happen or develop more quickly",
+        "synonyms": [
+          "catalyst",
+          "stimulus",
+          "incentive"
+        ],
+        "antonyms": [
+          "deterrent",
+          "hindrance"
+        ],
+        "example_sentence": "The trade agreement will provide a fresh impetus to bilateral investments between the two nations."
+      },
+      {
+        "word": "OBVIATE",
+        "part_of_speech": "Verb",
+        "meaning": "To remove a difficulty or need; to render unnecessary",
+        "synonyms": [
+          "preclude",
+          "forestall",
+          "eliminate"
+        ],
+        "antonyms": [
+          "necessitate",
+          "require"
+        ],
+        "example_sentence": "The proposed regulatory framework aims to obviate systemic liquidity risks for commercial banks."
+      },
+      {
+        "word": "RECIPROCITY",
+        "part_of_speech": "Noun",
+        "meaning": "The practice of exchanging things with others for mutual benefit",
+        "synonyms": [
+          "mutuality",
+          "interchange",
+          "correlation"
+        ],
+        "antonyms": [
+          "one-sidedness",
+          "antagonism"
+        ],
+        "example_sentence": "Tariff negotiations depend heavily on the principle of trade reciprocity between partner states."
+      },
+      {
+        "word": "AMELIORATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make something bad or unsatisfactory better",
+        "synonyms": [
+          "improve",
+          "enhance",
+          "mitigate"
+        ],
+        "antonyms": [
+          "worsen",
+          "aggravate"
+        ],
+        "example_sentence": "Clean cooking energy schemes help ameliorate rural health problems caused by indoor smoke."
+      },
+      {
+        "word": "FASTIDIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Very attentive to and concerned about accuracy and detail",
+        "synonyms": [
+          "meticulous",
+          "scrupulous",
+          "painstaking"
+        ],
+        "antonyms": [
+          "careless",
+          "slapdash"
+        ],
+        "example_sentence": "Customs officers maintain fastidious compliance checks on imported luxury spirits to prevent tariff evasions."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Burn the candle at both ends",
+        "meaning": "To exhaust oneself by working excessively hard late into the night and early morning",
+        "example_sentence": "Aspirants preparing for civil services often burn the candle at both ends during exam season."
+      },
+      {
+        "idiom": "Face the music",
+        "meaning": "To accept the unpleasant consequences of one's actions",
+        "example_sentence": "Companies violating customs tariffs must face the music when audit reports are released."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To face a difficult or unpleasant situation with courage and force yourself to do it",
+        "example_sentence": "The central bank had to bite the bullet and issue strict guidelines to rein in non-performing assets."
+      },
+      {
+        "idiom": "Steal a march on",
+        "meaning": "To gain an advantage over a competitor by acting before they do",
+        "example_sentence": "Indian exporters stole a march on global competitors by quickly securing low-cost trade corridor routes."
+      },
+      {
+        "idiom": "Back to the drawing board",
+        "meaning": "To start a project over again from the beginning because a previous attempt failed",
+        "example_sentence": "When initial economic talks stalled, negotiators had to go back to the drawing board to draft new proposals."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Article 316 of the Constitution of India",
+        "bullets": [
+          "Governs the appointment and term of office of members of Union Public Service Commission (UPSC) and State Public Service Commissions (SPSCs).",
+          "A State PSC Chairman and members are appointed by the Governor of the State, whereas UPSC members are appointed by the President.",
+          "SPSC members hold office for a term of 6 years or until they attain the age of 62 years (65 years for UPSC)."
+        ]
+      },
+      {
+        "title": "Archaeological Survey of India (ASI)",
+        "bullets": [
+          "Founded in 1861 by Alexander Cunningham, who served as its first Director-General.",
+          "Attached office under the Union Ministry of Culture, responsible for archaeological research and preservation of cultural monuments.",
+          "Headquartered in New Delhi, operating under the Ancient Monuments and Archaeological Sites and Remains (AMASR) Act, 1958."
+        ]
+      },
+      {
+        "title": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+        "bullets": [
+          "Flagship social welfare scheme launched on May 1, 2016, from Ballia, Uttar Pradesh.",
+          "Nodal Ministry: Ministry of Petroleum and Natural Gas (MoPNG).",
+          "Aims to safeguard women's health by providing LPG connections to low-income households with a cash assistance model."
+        ]
+      },
+      {
+        "title": "Polavaram Irrigation Project & Godavari River",
+        "bullets": [
+          "Declared as a National Irrigation Project under the Andhra Pradesh Reorganisation Act, 2014.",
+          "Constructed on the Godavari River in the West Godavari and Eluru districts of Andhra Pradesh.",
+          "The Godavari is India's second-longest river, originating from Trimbakeshwar in Nashik district, Maharashtra."
+        ]
+      },
+      {
+        "title": "Comprehensive Economic Partnership Agreement (CEPA)",
+        "bullets": [
+          "An expansive trade agreement covering tariffs on goods, service sector access, investment guarantees, and regulatory harmonization.",
+          "Broader scope compared to standard Preferential Trade Agreements (PTAs) or basic Free Trade Agreements (FTAs).",
+          "India has signed operational CEPAs with key economic partners including the UAE, Japan, and South Korea."
+        ]
+      }
+    ]
   }
 ]
