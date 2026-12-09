@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "ASSIDUOUS",
-    "SAGACIOUS",
-    "PERSPICACIOUS",
-    "PARSIMONY",
     "LUCID",
     "TENACIOUS",
     "PROLIFERATE",
@@ -59,12 +55,13 @@
     "ENIGMATIC",
     "IMPETUS",
     "OBVIATE",
-    "RECIPROCITY"
+    "RECIPROCITY",
+    "PALLIATE",
+    "PERTINACIOUS",
+    "OSCILLATE",
+    "HEDONISTIC"
   ],
   "idiom": [
-    "To read between the lines",
-    "Walking a tightrope",
-    "Swan song",
     "Bite the bullet",
     "Barking up the wrong tree",
     "Face the music",
@@ -121,14 +118,12 @@
     "To bear the brunt",
     "Pass the buck",
     "Burn the midnight oil",
-    "A blessing in disguise"
+    "A blessing in disguise",
+    "Spick and span",
+    "A bone of contention",
+    "By and large"
   ],
   "gk_booster": [
-    "Juvenile Justice (Care and Protection of Children) Act, 2015",
-    "International Film Festival of India (IFFI)",
-    "State Development Loans (SDLs)",
-    "John Doe Orders in Indian Law",
-    "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
     "Customs Act, 1962 and Customs Tariff Act, 1975",
     "Fertilizer Subsidy Regime in India",
     "Domestic Systemically Important Banks (D-SIBs) Framework",
@@ -183,6 +178,11 @@
     "Archaeological Survey of India (ASI)",
     "Pradhan Mantri Ujjwala Yojana (PMUY)",
     "Polavaram Irrigation Project & Godavari River",
-    "Comprehensive Economic Partnership Agreement (CEPA)"
+    "Comprehensive Economic Partnership Agreement (CEPA)",
+    "Ganga Water Treaty",
+    "Sagarmala Programme",
+    "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+    "Health Facility Register (HFR)",
+    "Central Board of Indirect Taxes and Customs (CBIC)"
   ]
 }

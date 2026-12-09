@@ -13644,5 +13644,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "09 December 2026",
+    "vocab_words": [
+      {
+        "word": "PALLIATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make a disease or its symptoms less severe without removing the basic cause; to lessen the seriousness of an offense.",
+        "synonyms": [
+          "alleviate",
+          "mitigate",
+          "assuage"
+        ],
+        "antonyms": [
+          "aggravate",
+          "intensify"
+        ],
+        "example_sentence": "The new welfare scheme is designed to palliate the financial distress faced by traditional artisans."
+      },
+      {
+        "word": "PERTINACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Holding tenaciously to a purpose, course of action, or opinion; stubbornly persistent.",
+        "synonyms": [
+          "tenacious",
+          "resolute",
+          "dogged"
+        ],
+        "antonyms": [
+          "irresolute",
+          "vacillating"
+        ],
+        "example_sentence": "Her pertinacious pursuit of justice finally led to policy reforms in the judiciary."
+      },
+      {
+        "word": "OSCILLATE",
+        "part_of_speech": "Verb",
+        "meaning": "To move or swing back and forth at a regular speed; to waver between extremes of opinion or action.",
+        "synonyms": [
+          "fluctuate",
+          "swings",
+          "vacillate"
+        ],
+        "antonyms": [
+          "stabilize",
+          "remain fixed"
+        ],
+        "example_sentence": "Market indices continue to oscillate wildly in response to global geopolitical uncertainties."
+      },
+      {
+        "word": "ESCHEW",
+        "part_of_speech": "Verb",
+        "meaning": "To deliberately avoid using; to abstain from something out of moral or practical motives.",
+        "synonyms": [
+          "forswear",
+          "abjure",
+          "shun"
+        ],
+        "antonyms": [
+          "embrace",
+          "adopt"
+        ],
+        "example_sentence": "Developed economies must eschew protectionist measures to foster global trade stability."
+      },
+      {
+        "word": "HEDONISTIC",
+        "part_of_speech": "Adjective",
+        "meaning": "Engaged in or characterized by the pursuit of pleasure and self-gratification.",
+        "synonyms": [
+          "sybaritic",
+          "self-indulgent",
+          "epicurean"
+        ],
+        "antonyms": [
+          "ascetic",
+          "austere"
+        ],
+        "example_sentence": "Modern consumerism often promotes a hedonistic lifestyle driven by instant gratification."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Spick and span",
+        "meaning": "Neat, clean, and in very good condition.",
+        "example_sentence": "The naval base was kept spick and span ahead of the Admiral's annual inspection."
+      },
+      {
+        "idiom": "A bone of contention",
+        "meaning": "A subject or matter over which there is continuing disagreement or argument.",
+        "example_sentence": "The tariff treatment of bulk scotch whisky has become a major bone of contention in bilateral talks."
+      },
+      {
+        "idiom": "By and large",
+        "meaning": "On the whole; everything considered.",
+        "example_sentence": "By and large, the banking sector has maintained adequate capitalization despite inflationary pressures."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To force yourself to do something difficult or unpleasant, or to be brave in a difficult situation.",
+        "example_sentence": "The state government had to bite the bullet and reform its loss-making public utilities."
+      },
+      {
+        "idiom": "Throw in the towel",
+        "meaning": "To give up or admit defeat in a struggle or contest.",
+        "example_sentence": "Despite mounting financial hurdles, the small-scale tappers refused to throw in the towel."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Ganga Water Treaty",
+        "bullets": [
+          "Signed in December 1996 between India and Bangladesh for sharing the surface waters of the Ganga at Farakka.",
+          "Valid for a duration of 30 years with a provision for renewal upon mutual agreement.",
+          "Farakka Barrage plays a critical role in diverting water into the Hooghly River to keep Kolkata Port operational."
+        ]
+      },
+      {
+        "title": "Sagarmala Programme",
+        "bullets": [
+          "Flagship initiative of the Ministry of Ports, Shipping and Waterways launched to promote port-led economic development.",
+          "Focuses on four pillars: port modernization, port connectivity enhancement, port-linked industrialization, and coastal community development.",
+          "Leverages India's extensive coastline of approximately 7,516 kilometers."
+        ]
+      },
+      {
+        "title": "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
+        "bullets": [
+          "Section 357A of the erstwhile CrPC introduced the Victim Compensation Scheme funded by state governments.",
+          "Mandates courts to recommend compensation for rehabilitation of victims or their dependents who suffered loss due to crime.",
+          "Replaced and modernized under the new criminal jurisprudence framework in India."
+        ]
+      },
+      {
+        "title": "Health Facility Register (HFR)",
+        "bullets": [
+          "Part of the Ayushman Bharat Digital Mission (ABDM) creating a comprehensive repository of all healthcare facilities in India.",
+          "Facilitates seamless digital integration across both public and private medical establishments.",
+          "Maintained by the National Health Authority (NHA) under the Ministry of Health and Family Welfare."
+        ]
+      },
+      {
+        "title": "Central Board of Indirect Taxes and Customs (CBIC)",
+        "bullets": [
+          "Part of the Department of Revenue under the Ministry of Finance, Government of India.",
+          "Responsible for administering customs, central excise, goods and service tax (GST), and narcotics in India.",
+          "Headquartered in New Delhi."
+        ]
+      }
+    ]
   }
 ]
