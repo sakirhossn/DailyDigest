@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "LUCID",
-    "TENACIOUS",
-    "PROLIFERATE",
-    "SPATE",
-    "SURREPTITIOUS",
     "VEXATIOUS",
     "AUGMENT",
     "EXPEDIENT",
@@ -59,10 +54,14 @@
     "PALLIATE",
     "PERTINACIOUS",
     "OSCILLATE",
-    "HEDONISTIC"
+    "HEDONISTIC",
+    "DEPLORABLE",
+    "EXACERBATE",
+    "IMPUNITY",
+    "DELINEATE",
+    "PERVASIVE"
   ],
   "idiom": [
-    "Bite the bullet",
     "Barking up the wrong tree",
     "Face the music",
     "Once in a blue moon",
@@ -121,14 +120,10 @@
     "A blessing in disguise",
     "Spick and span",
     "A bone of contention",
-    "By and large"
+    "By and large",
+    "Keep one's head above water"
   ],
   "gk_booster": [
-    "Customs Act, 1962 and Customs Tariff Act, 1975",
-    "Fertilizer Subsidy Regime in India",
-    "Domestic Systemically Important Banks (D-SIBs) Framework",
-    "Border Roads Organisation (BRO)",
-    "Article 25 of the Indian Constitution",
     "PM-POSHAN Scheme (Mid-Day Meal Scheme)",
     "Service Producer Price Index (PPI)",
     "Flexible Inflation Targeting (FIT) in India",
@@ -183,6 +178,11 @@
     "Sagarmala Programme",
     "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
     "Health Facility Register (HFR)",
-    "Central Board of Indirect Taxes and Customs (CBIC)"
+    "Central Board of Indirect Taxes and Customs (CBIC)",
+    "Jojari River & Luni River System",
+    "PM e-Drive Scheme",
+    "Federal Open Market Committee (FOMC)",
+    "Agriculture Census in India",
+    "Liquidity Adjustment Facility (LAF)"
   ]
 }

@@ -13793,5 +13793,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "10 December 2026",
+    "vocab_words": [
+      {
+        "word": "DEPLORABLE",
+        "part_of_speech": "Adjective",
+        "meaning": "Deserving strong condemnation; shockingly bad or unacceptable.",
+        "synonyms": [
+          "reprehensible",
+          "lamentable",
+          "disgraceful"
+        ],
+        "antonyms": [
+          "commendable",
+          "admirable"
+        ],
+        "example_sentence": "The Supreme Court characterized the administration's persistent delay in tackling river pollution as deplorable."
+      },
+      {
+        "word": "EXACERBATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make a problem, bad situation, or negative feeling worse.",
+        "synonyms": [
+          "aggravate",
+          "worsen",
+          "intensify"
+        ],
+        "antonyms": [
+          "alleviate",
+          "mitigate"
+        ],
+        "example_sentence": "Failure to regulate industrial effluent discharges will exacerbate the ecological degradation of rural water bodies."
+      },
+      {
+        "word": "IMPUNITY",
+        "part_of_speech": "Noun",
+        "meaning": "Exemption from punishment or freedom from injurious consequences of an action.",
+        "synonyms": [
+          "immunity",
+          "indemnity",
+          "exemption"
+        ],
+        "antonyms": [
+          "liability",
+          "accountability"
+        ],
+        "example_sentence": "Polluting industries must not be allowed to discharge toxic chemicals into public waterways with impunity."
+      },
+      {
+        "word": "DELINEATE",
+        "part_of_speech": "Verb",
+        "meaning": "To describe, portray, or mark out precisely.",
+        "synonyms": [
+          "outline",
+          "depict",
+          "demarcate"
+        ],
+        "antonyms": [
+          "distort",
+          "confuse"
+        ],
+        "example_sentence": "The vision document clearly delineates the strategic objectives of the bilateral trade partnership."
+      },
+      {
+        "word": "PERVASIVE",
+        "part_of_speech": "Adjective",
+        "meaning": "Spreading widely throughout an area or a group of people.",
+        "synonyms": [
+          "ubiquitous",
+          "prevailing",
+          "omnipresent"
+        ],
+        "antonyms": [
+          "rare",
+          "localized"
+        ],
+        "example_sentence": "Inflationary pressures remain pervasive across consumer basket categories despite monetary interventions."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "In the pipeline",
+        "meaning": "Being planned, developed, or produced and expected to arrive in the near future.",
+        "example_sentence": "Several major maritime infrastructure projects are currently in the pipeline under the Sagarmala 2.0 framework."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To face a difficult or painful situation with courage and stoicism.",
+        "example_sentence": "Central banks had to bite the bullet and raise benchmark interest rates to rein in sticky retail inflation."
+      },
+      {
+        "idiom": "Steal a march on",
+        "meaning": "To gain an advantage over a rival by acting earlier or more secretively.",
+        "example_sentence": "By adopting electric bus fleets early under the PM e-Drive scheme, municipal transit agencies hope to steal a march on urban emissions targets."
+      },
+      {
+        "idiom": "Keep one's head above water",
+        "meaning": "To manage to survive financially or cope despite severe difficulties.",
+        "example_sentence": "Smallholder farmers rely on institutional credit schemes to keep their heads above water during dry monsoon spells."
+      },
+      {
+        "idiom": "Burn the candle at both ends",
+        "meaning": "To work excessively hard from early morning until late at night, exhausting one's resources.",
+        "example_sentence": "Diplomats burned the candle at both ends to finalize the Comprehensive Economic Partnership Agreement framework on time."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Jojari River & Luni River System",
+        "bullets": [
+          "The Jojari River originates near Pondlu village in Nagaur district, Rajasthan, and is the only right-bank tributary of the Luni river system.",
+          "Unlike all other tributaries of the Luni River, the Jojari does not originate from the Aravalli range.",
+          "The Luni River is an endorheic river of western Rajasthan that terminates in the marshy grounds of the Rann of Kutch."
+        ]
+      },
+      {
+        "title": "PM e-Drive Scheme",
+        "bullets": [
+          "Nodal Ministry: Implemented by the Ministry of Heavy Industries to accelerate EV deployment across India.",
+          "Key Component: Focuses on subsidies for e-2Ws, e-3Ws, e-buses, and public charging infrastructure establishment.",
+          "Replaced the earlier FAME-II (Faster Adoption and Manufacturing of Electric Vehicles) scheme."
+        ]
+      },
+      {
+        "title": "Federal Open Market Committee (FOMC)",
+        "bullets": [
+          "The FOMC is the policy-making body of the United States Federal Reserve System responsible for setting interest rate targets.",
+          "It consists of 12 voting members: 7 members of the Board of Governors, the President of the Federal Reserve Bank of New York, and 4 rotating Reserve Bank presidents.",
+          "It holds eight regularly scheduled meetings per year to review economic and financial conditions."
+        ]
+      },
+      {
+        "title": "Agriculture Census in India",
+        "bullets": [
+          "Conducted by the Department of Agriculture & Farmers Welfare, Ministry of Agriculture and Farmers Welfare.",
+          "Periodicity: Held every 5 years (quinquennially); the inaugural census was conducted with reference year 1970-71.",
+          "Main Purpose: Collects structural operational parameters including farm holding size, land tenancy patterns, cropping intensity, and irrigation access."
+        ]
+      },
+      {
+        "title": "Liquidity Adjustment Facility (LAF)",
+        "bullets": [
+          "Introduced by the RBI based on the recommendations of the Narasimham Committee on Banking Sector Reforms (1998).",
+          "Key Mechanisms: Operates through Repo Rate (injection of liquidity) and Reverse Repo Rate / Standing Deposit Facility (absorption of liquidity).",
+          "Helps the central bank manage day-to-day liquidity mismatches and signal short-term interest rates in the interbank market."
+        ]
+      }
+    ]
   }
 ]
