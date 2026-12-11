@@ -13942,5 +13942,164 @@
         ]
       }
     ]
+  },
+  {
+    "date": "11 December 2026",
+    "vocab_words": [
+      {
+        "word": "AMELIORATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make something bad or unsatisfactory better",
+        "synonyms": [
+          "improve",
+          "enhance",
+          "ameliorate",
+          "amend"
+        ],
+        "antonyms": [
+          "worsen",
+          "aggravate",
+          "damage"
+        ],
+        "example_sentence": "The state government introduced targeted welfare grants to ameliorate the financial distress of rural families."
+      },
+      {
+        "word": "CACOPHONY",
+        "part_of_speech": "Noun",
+        "meaning": "A harsh, discordant mixture of sounds",
+        "synonyms": [
+          "din",
+          "clamor",
+          "noise",
+          "discord"
+        ],
+        "antonyms": [
+          "silence",
+          "harmony",
+          "peace"
+        ],
+        "example_sentence": "A cacophony of political protests echoed outside the assembly hall as legislators debated the controversial bill."
+      },
+      {
+        "word": "EPHEMERAL",
+        "part_of_speech": "Adjective",
+        "meaning": "Lasting for a very short time",
+        "synonyms": [
+          "transitory",
+          "fleeting",
+          "temporary",
+          "momentary"
+        ],
+        "antonyms": [
+          "permanent",
+          "enduring",
+          "eternal"
+        ],
+        "example_sentence": "Economists noted that short-term relief measures often provide only ephemeral benefits unless backed by structural reforms."
+      },
+      {
+        "word": "GREGARIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Fond of company; sociable",
+        "synonyms": [
+          "sociable",
+          "outgoing",
+          "companionable",
+          "convivial"
+        ],
+        "antonyms": [
+          "unsociable",
+          "reclusive",
+          "introverted"
+        ],
+        "example_sentence": "Despite the high-pressure environment, the diplomat maintained a gregarious demeanor during international summits."
+      },
+      {
+        "word": "SPURIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Not being what it purports to be; false or fake",
+        "synonyms": [
+          "bogus",
+          "fake",
+          "counterfeit",
+          "false"
+        ],
+        "antonyms": [
+          "genuine",
+          "authentic",
+          "legitimate"
+        ],
+        "example_sentence": "Auditors warned investors against relying on spurious investment figures presented in unregulated reports."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To clear the air",
+        "meaning": "To remove bad feelings, doubts, or tension between people by frank discussion",
+        "example_sentence": "The trade ministers met in Geneva to clear the air regarding tariff disagreements."
+      },
+      {
+        "idiom": "In hot water",
+        "meaning": "In trouble or facing severe difficulties",
+        "example_sentence": "The corporation found itself in hot water after auditors uncovered major discrepancies in its financial statements."
+      },
+      {
+        "idiom": "By leaps and bounds",
+        "meaning": "Rapidly or in large increments",
+        "example_sentence": "Digital payment adoption across semi-urban districts has grown by leaps and bounds over the past two years."
+      },
+      {
+        "idiom": "Through the grapevine",
+        "meaning": "By informal person-to-person communication or rumor",
+        "example_sentence": "Senior officials heard about the impending policy overhaul through the grapevine before formal circulars were issued."
+      },
+      {
+        "idiom": "Break the ice",
+        "meaning": "To initiate conversation or ease tension in an awkward situation",
+        "example_sentence": "The chairperson used a lighthearted remark to break the ice at the start of the crucial board meeting."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Seventh Schedule of the Indian Constitution",
+        "bullets": [
+          "Divided into three lists: Union List, State List, and Concurrent List.",
+          "Derived from the Government of India Act, 1935.",
+          "Determines the legislative jurisdiction of Parliament and State Legislatures."
+        ]
+      },
+      {
+        "title": "Article 169 of the Indian Constitution",
+        "bullets": [
+          "Empowers Parliament to create or abolish Legislative Councils (Vidhan Parishads) in states.",
+          "Requires a resolution passed by a majority of the total membership of the State Legislative Assembly.",
+          "Passed by a two-thirds majority of members present and voting."
+        ]
+      },
+      {
+        "title": "Federal Open Market Committee (FOMC)",
+        "bullets": [
+          "A committee within the U.S. Federal Reserve System.",
+          "Responsible for open market operations and setting the federal funds rate.",
+          "Consists of 12 voting members including Board of Governors and regional Reserve Bank presidents."
+        ]
+      },
+      {
+        "title": "International Film Festival of Kerala (IFFK)",
+        "bullets": [
+          "Established in 1996 and held annually in Thiruvananthapuram.",
+          "Organized by the Kerala State Chalachitra Academy under the Department of Cultural Affairs.",
+          "Recognized by the International Federation of Film Producers Associations (FIAPF)."
+        ]
+      },
+      {
+        "title": "Free Trade Agreements (FTAs) in India",
+        "bullets": [
+          "Bilateral or multilateral treaties designed to reduce or eliminate import and export barriers.",
+          "Regulated under India's foreign trade policy framework overseen by the Ministry of Commerce and Industry.",
+          "Aims to enhance export competitiveness and secure access to global supply chains."
+        ]
+      }
+    ]
   }
 ]
