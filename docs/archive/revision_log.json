@@ -14101,5 +14101,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "12 December 2026",
+    "vocab_words": [
+      {
+        "word": "ABERRATION",
+        "part_of_speech": "Noun",
+        "meaning": "A departure from what is normal, usual, or expected, typically an unwelcome one.",
+        "synonyms": [
+          "anomaly",
+          "deviation",
+          "irregularity"
+        ],
+        "antonyms": [
+          "normality",
+          "conformity"
+        ],
+        "example_sentence": "The sudden spike in headline inflation was considered an aberration driven by short-term vegetable supply shocks."
+      },
+      {
+        "word": "FASTIDIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Very attentive to and concerned about accuracy, detail, and cleanliness.",
+        "synonyms": [
+          "meticulous",
+          "scrupulous",
+          "punctilious"
+        ],
+        "antonyms": [
+          "careless",
+          "lax"
+        ],
+        "example_sentence": "The central bank maintained a fastidious approach toward reviewing liquidity ratios across non-banking lenders."
+      },
+      {
+        "word": "IMPUGN",
+        "part_of_speech": "Verb",
+        "meaning": "To dispute the truth, validity, or honesty of a statement or motive.",
+        "synonyms": [
+          "challenge",
+          "contest",
+          "question"
+        ],
+        "antonyms": [
+          "endorse",
+          "substantiate"
+        ],
+        "example_sentence": "Opposition members attempted to impugn the methodology used in calculating the national employment census."
+      },
+      {
+        "word": "TENABLE",
+        "part_of_speech": "Adjective",
+        "meaning": "Able to be maintained or defended against attack or objection.",
+        "synonyms": [
+          "defensible",
+          "justifiable",
+          "sustainable"
+        ],
+        "antonyms": [
+          "untenable",
+          "indefensible"
+        ],
+        "example_sentence": "Given the widening fiscal deficit, maintaining extensive subsidies without rationalisation is no longer tenable."
+      },
+      {
+        "word": "COGENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Clear, logical, and convincing in argument.",
+        "synonyms": [
+          "compelling",
+          "persuasive",
+          "lucid"
+        ],
+        "antonyms": [
+          "unconvincing",
+          "vague"
+        ],
+        "example_sentence": "The Chief Economic Adviser presented a cogent case for extending bilateral trade exemptions."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Back to the drawing board",
+        "meaning": "Starting over again from the beginning because a previous plan failed.",
+        "example_sentence": "When trade negotiators rejected the proposed tariffs, both delegations went back to the drawing board."
+      },
+      {
+        "idiom": "Barking up the wrong tree",
+        "meaning": "Pursuing a mistaken line of thought or course of action.",
+        "example_sentence": "Investigators are barking up the wrong tree by blaming external factors for the structural domestic shortfall."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To face a difficult or unpleasant situation with courage and fortitude.",
+        "example_sentence": "The government had to bite the bullet and phase out fuel subsidies to curb fiscal slippage."
+      },
+      {
+        "idiom": "Steal someone's thunder",
+        "meaning": "To take the credit, attention, or praise away from someone else by pre-empting their achievement.",
+        "example_sentence": "The regional bank stole the market leader's thunder by launching paperless loans a week earlier."
+      },
+      {
+        "idiom": "Spill the beans",
+        "meaning": "To reveal a secret or disclose confidential information prematurely.",
+        "example_sentence": "An inadvertent leak from the committee spilled the beans on the upcoming repo rate adjustment."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Asian Development Bank (ADB)",
+        "bullets": [
+          "Founded on 19 December 1966 with 31 charter members; current membership stands at 69 economies (49 from Asia-Pacific).",
+          "Headquartered in Mandaluyong, Metro Manila, Philippines; traditionally headed by a Japanese national.",
+          "Publishes flagship economic reports including the 'Asian Development Outlook' (ADO)."
+        ]
+      },
+      {
+        "title": "Double Taxation Avoidance Agreement (DTAA)",
+        "bullets": [
+          "Administered under Section 90 and Section 90A of the Income-tax Act, 1961, to prevent taxpayers from being taxed twice on the same income.",
+          "Follows model conventions established either by the OECD (residence-based) or the United Nations (source-based).",
+          "Integrates the Multilateral Instrument (MLI) to curb Base Erosion and Profit Shifting (BEPS)."
+        ]
+      },
+      {
+        "title": "Members of Parliament Local Area Development Scheme (MPLADS)",
+        "bullets": [
+          "Formulated in December 1993, initially under the Ministry of Rural Development, transferred to MoSPI in October 1994.",
+          "Non-lapsable grant of \u20b95 crore per annum per MP in two instalments; at least 15% must be spent on SC-inhabited areas and 7.5% on ST areas.",
+          "Lok Sabha MPs recommend works within their constituency; Rajya Sabha MPs within their state of election; nominated MPs nationwide."
+        ]
+      },
+      {
+        "title": "Central Pay Commission (CPC)",
+        "bullets": [
+          "Constitutional mechanism set up by the Department of Expenditure, Ministry of Finance, under Article 309 of the Constitution.",
+          "Appointed roughly every ten years; the 1st CPC was appointed in 1946, while the 7th CPC was chaired by Justice A.K. Mathur (implemented in 2016).",
+          "Formulates recommendations for Central Government civil employees, industrial workers, and defence forces."
+        ]
+      },
+      {
+        "title": "Central Board of Direct Taxes (CBDT)",
+        "bullets": [
+          "Statutory body operating under the Central Board of Revenue Act, 1963, functioning under the Department of Revenue, Ministry of Finance.",
+          "Headed by a Chairperson and six Members holding the rank of Special Secretary to the Government of India.",
+          "Administers direct tax enactments including the Income-tax Act, 1961, and the Prohibition of Benami Property Transactions Act, 1988."
+        ]
+      }
+    ]
   }
 ]

@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "RECALCITRANT",
-    "LACUNA",
-    "OSTENSIBLE",
-    "AMELIORATE",
     "ADUMBRATE",
     "PROCLIVITY",
     "PEREMPTORY",
@@ -59,13 +55,13 @@
     "CACOPHONY",
     "EPHEMERAL",
     "GREGARIOUS",
-    "SPURIOUS"
+    "SPURIOUS",
+    "ABERRATION",
+    "FASTIDIOUS",
+    "IMPUGN",
+    "TENABLE"
   ],
   "idiom": [
-    "To clear the air",
-    "To rest on one's laurels",
-    "To grease someone's palm",
-    "Back to the drawing board",
     "Bolt from the blue",
     "Burn the candle at both ends",
     "See eye to eye",
@@ -121,13 +117,13 @@
     "In hot water",
     "By leaps and bounds",
     "Through the grapevine",
-    "Break the ice"
+    "Break the ice",
+    "Barking up the wrong tree",
+    "Bite the bullet",
+    "Steal someone's thunder",
+    "Spill the beans"
   ],
   "gk_booster": [
-    "Foreign Direct Investment (FDI) Regulation in India",
-    "National Food Security Act (NFSA), 2013",
-    "Office of the United States Trade Representative (USTR)",
-    "Cash Reserve Ratio (CRR) in Indian Banking",
     "Food Safety and Standards Authority of India (FSSAI)",
     "Indian Naval Academy (INA), Ezhimala",
     "Consumer Price Index (CPI) Inflation in India",
@@ -183,6 +179,10 @@
     "Seventh Schedule of the Indian Constitution",
     "Article 169 of the Indian Constitution",
     "International Film Festival of Kerala (IFFK)",
-    "Free Trade Agreements (FTAs) in India"
+    "Free Trade Agreements (FTAs) in India",
+    "Asian Development Bank (ADB)",
+    "Double Taxation Avoidance Agreement (DTAA)",
+    "Members of Parliament Local Area Development Scheme (MPLADS)",
+    "Central Pay Commission (CPC)"
   ]
 }
