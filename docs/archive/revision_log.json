@@ -14250,5 +14250,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "13 December 2026",
+    "vocab_words": [
+      {
+        "word": "AMELIORATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make something bad or unsatisfactory better.",
+        "synonyms": [
+          "improve",
+          "mitigate",
+          "enhance"
+        ],
+        "antonyms": [
+          "worsen",
+          "aggravate"
+        ],
+        "example_sentence": "Policy interventions are urgently required to ameliorate the rising burden of healthcare costs on ordinary households."
+      },
+      {
+        "word": "SAGACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Having or showing keen mental discernment and good judgment; wise.",
+        "synonyms": [
+          "astute",
+          "discerning",
+          "judicious"
+        ],
+        "antonyms": [
+          "foolish",
+          "obtuse"
+        ],
+        "example_sentence": "The committee made sagacious recommendations regarding monetary policy adjustments."
+      },
+      {
+        "word": "EPITOME",
+        "part_of_speech": "Noun",
+        "meaning": "A person or thing that is a perfect example of a particular quality or type.",
+        "synonyms": [
+          "paragon",
+          "embodiment",
+          "quintessence"
+        ],
+        "antonyms": [
+          "flaw",
+          "antithesis"
+        ],
+        "example_sentence": "The Lok Adalat system serves as the epitome of swift and amicable dispute resolution."
+      },
+      {
+        "word": "ALACRITY",
+        "part_of_speech": "Noun",
+        "meaning": "Brisk and cheerful readiness.",
+        "synonyms": [
+          "eagerness",
+          "promptness",
+          "zeal"
+        ],
+        "antonyms": [
+          "apathy",
+          "reluctance"
+        ],
+        "example_sentence": "The administrative machinery executed the developmental project with remarkable alacrity."
+      },
+      {
+        "word": "TENUOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Very weak or slight.",
+        "synonyms": [
+          "flimsy",
+          "fragile",
+          "slender"
+        ],
+        "antonyms": [
+          "substantial",
+          "strong"
+        ],
+        "example_sentence": "The link between tax cuts and substantial wage growth remains tenuous."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To read between the lines",
+        "meaning": "To understand the hidden meaning or underlying significance of something rather than just the literal sense.",
+        "example_sentence": "Aspirants must learn to read between the lines of economic reports to comprehend inflation trends fully."
+      },
+      {
+        "idiom": "Back to the drawing board",
+        "meaning": "An instruction to start planning something again from the beginning because the previous attempt failed.",
+        "example_sentence": "When initial fiscal targets fell short, policymakers had to go back to the drawing board."
+      },
+      {
+        "idiom": "Burning the candle at both ends",
+        "meaning": "Working excessively hard or overextending oneself physically and mentally.",
+        "example_sentence": "Preparing for competitive exams often feels like burning the candle at both ends."
+      },
+      {
+        "idiom": "Spick and span",
+        "meaning": "Neat, clean, and well-organized.",
+        "example_sentence": "Railway stations across the country are striving to keep platforms spick and span under cleanliness missions."
+      },
+      {
+        "idiom": "A wolf in sheep's clothing",
+        "meaning": "A person or thing that appears harmless or friendly but is actually hostile or dangerous.",
+        "example_sentence": "Investors must be wary of fraudulent schemes that look like secure investments but act as a wolf in sheep's clothing."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Lok Adalat System in India",
+        "bullets": [
+          "Legal backing provided under the Legal Services Authorities Act, 1987.",
+          "Awards made by Lok Adalats are deemed to be decrees of a civil court and are final and binding.",
+          "No appeal lies against the award passed by a Lok Adalat."
+        ]
+      },
+      {
+        "title": "Jamnagar Refinery Complex",
+        "bullets": [
+          "Located in Gujarat, it is the largest and most complex grassroots refining hub in the world.",
+          "Operated by Reliance Industries Limited (RIL).",
+          "A major contributor to India's petroleum product exports to international markets including Europe and North America."
+        ]
+      },
+      {
+        "title": "South Central Railway (SCR)",
+        "bullets": [
+          "One of the 19 zones of Indian Railways.",
+          "Headquartered at Secunderabad, Telangana.",
+          "Crucial railway artery connecting southern and central parts of the Indian subcontinent."
+        ]
+      },
+      {
+        "title": "Project Elephant",
+        "bullets": [
+          "Launched in February 1992 by the Government of India as a centrally sponsored scheme.",
+          "Aims to protect elephants, their habitat, and corridors, addressing man-animal conflict.",
+          "The Asian elephant (Elephas maximus) is listed as Endangered on the IUCN Red List and under Schedule I of the Wildlife Protection Act, 1972."
+        ]
+      },
+      {
+        "title": "Srisailam Temple & Geography",
+        "bullets": [
+          "Dedicated to Lord Mallikarjuna Swamy and Goddess Bhramaramba, situated in the Nallamala hill ranges.",
+          "One of the twelve Jyotirlingas of Lord Shiva and one of the eighteen Maha Shakti Peethas.",
+          "Located on the banks of the Krishna River, near the border of Andhra Pradesh and Telangana."
+        ]
+      }
+    ]
   }
 ]

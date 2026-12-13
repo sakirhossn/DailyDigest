@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "ADUMBRATE",
-    "PROCLIVITY",
-    "PEREMPTORY",
-    "PERNICIOUS",
     "ESCHEW",
     "RECALCITRANCE",
     "EPITOME",
@@ -59,13 +55,13 @@
     "ABERRATION",
     "FASTIDIOUS",
     "IMPUGN",
-    "TENABLE"
+    "TENABLE",
+    "AMELIORATE",
+    "SAGACIOUS",
+    "ALACRITY",
+    "TENUOUS"
   ],
   "idiom": [
-    "Bolt from the blue",
-    "Burn the candle at both ends",
-    "See eye to eye",
-    "To weather the storm",
     "Cutting corners",
     "In the pipeline",
     "To miss the boat",
@@ -121,14 +117,13 @@
     "Barking up the wrong tree",
     "Bite the bullet",
     "Steal someone's thunder",
-    "Spill the beans"
+    "Spill the beans",
+    "To read between the lines",
+    "Back to the drawing board",
+    "Burning the candle at both ends",
+    "A wolf in sheep's clothing"
   ],
   "gk_booster": [
-    "Food Safety and Standards Authority of India (FSSAI)",
-    "Indian Naval Academy (INA), Ezhimala",
-    "Consumer Price Index (CPI) Inflation in India",
-    "Bilateral Trade Agreements",
-    "Comptroller and Auditor General of India (CAG)",
     "Delimitation Commission of India",
     "Components and Management of India's Forex Reserves",
     "Loan to Value (LTV) Ratio Framework in Banking",
@@ -183,6 +178,11 @@
     "Asian Development Bank (ADB)",
     "Double Taxation Avoidance Agreement (DTAA)",
     "Members of Parliament Local Area Development Scheme (MPLADS)",
-    "Central Pay Commission (CPC)"
+    "Central Pay Commission (CPC)",
+    "Lok Adalat System in India",
+    "Jamnagar Refinery Complex",
+    "South Central Railway (SCR)",
+    "Project Elephant",
+    "Srisailam Temple & Geography"
   ]
 }
