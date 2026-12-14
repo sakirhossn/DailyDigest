@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "ESCHEW",
-    "RECALCITRANCE",
-    "EPITOME",
-    "ANODYNE",
-    "DELETERIOUS",
     "DISCONCERTING",
     "PALLIATIVE",
     "COGENT",
@@ -59,13 +54,14 @@
     "AMELIORATE",
     "SAGACIOUS",
     "ALACRITY",
-    "TENUOUS"
+    "TENUOUS",
+    "EQUANIMITY",
+    "PROFLIGATE",
+    "SURREPTITIOUS",
+    "RECALCITRANT",
+    "INTREPID"
   ],
   "idiom": [
-    "Cutting corners",
-    "In the pipeline",
-    "To miss the boat",
-    "Spanner in the works",
     "Up in the air",
     "To move the goalposts",
     "A storm in a teacup",
@@ -121,14 +117,13 @@
     "To read between the lines",
     "Back to the drawing board",
     "Burning the candle at both ends",
-    "A wolf in sheep's clothing"
+    "A wolf in sheep's clothing",
+    "Call a spade a spade",
+    "Face the music",
+    "Bite off more than one can chew",
+    "Burn bridges"
   ],
   "gk_booster": [
-    "Delimitation Commission of India",
-    "Components and Management of India's Forex Reserves",
-    "Loan to Value (LTV) Ratio Framework in Banking",
-    "National Institute of Mental Health and Neuro Sciences (NIMHANS)",
-    "Article 82 of the Indian Constitution",
     "Reserve Bank of India (RBI) Regulations on NBFCs",
     "Directorate General of Hydrocarbons (DGH)",
     "Election Commission of India (ECI)",
@@ -183,6 +178,11 @@
     "Jamnagar Refinery Complex",
     "South Central Railway (SCR)",
     "Project Elephant",
-    "Srisailam Temple & Geography"
+    "Srisailam Temple & Geography",
+    "Jawahar Navodaya Vidyalayas (JNVs)",
+    "Consumer Price Index (CPI) in India",
+    "Fiscal Responsibility and Budget Management (FRBM) Act, 2003",
+    "CSIR-National Geophysical Research Institute (CSIR-NGRI)",
+    "Red Gram / Tur (Pigeon Pea) Cultivation in India"
   ]
 }

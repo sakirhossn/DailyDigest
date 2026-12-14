@@ -14399,5 +14399,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "14 December 2026",
+    "vocab_words": [
+      {
+        "word": "EQUANIMITY",
+        "part_of_speech": "Noun",
+        "meaning": "Mental calmness, composure, and evenness of temper, especially in a difficult situation",
+        "synonyms": [
+          "composure",
+          "serenity",
+          "sangfroid"
+        ],
+        "antonyms": [
+          "agitation",
+          "anxiety",
+          "discomposure"
+        ],
+        "example_sentence": "Central bank governors must maintain equanimity when volatile commodity markets drive inflation outside the target range."
+      },
+      {
+        "word": "PROFLIGATE",
+        "part_of_speech": "Adjective",
+        "meaning": "Recklessly extravagant or wasteful in the use of resources",
+        "synonyms": [
+          "spendthrift",
+          "improvident",
+          "extravagant"
+        ],
+        "antonyms": [
+          "frugal",
+          "parsimonious",
+          "thrifty"
+        ],
+        "example_sentence": "The industry body cautioned the government against profligate revenue subsidies that drain funds from vital capital projects."
+      },
+      {
+        "word": "SURREPTITIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Kept secret, especially because it would not be approved of",
+        "synonyms": [
+          "clandestine",
+          "covert",
+          "furtive"
+        ],
+        "antonyms": [
+          "blatant",
+          "overt",
+          "open"
+        ],
+        "example_sentence": "Customs officials detected surreptitious attempts to smuggle non-notified precious metals under the disguise of capital equipment."
+      },
+      {
+        "word": "RECALCITRANT",
+        "part_of_speech": "Adjective",
+        "meaning": "Obstinately uncooperative and defiant toward authority, rules, or discipline",
+        "synonyms": [
+          "intractable",
+          "refractory",
+          "unruly"
+        ],
+        "antonyms": [
+          "amenable",
+          "compliant",
+          "docile"
+        ],
+        "example_sentence": "Transport regulators are devising stricter penal codes for recalcitrant drivers who deliberately bypass automated fare meters."
+      },
+      {
+        "word": "INTREPID",
+        "part_of_speech": "Adjective",
+        "meaning": "Fearless, resolute, and adventurous",
+        "synonyms": [
+          "undaunted",
+          "valiant",
+          "audacious"
+        ],
+        "antonyms": [
+          "timid",
+          "cowardly",
+          "pusillanimous"
+        ],
+        "example_sentence": "The intrepid geophysicists conducted deep seismic soundings across the remote, inhospitable terrain of the rift valley."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Throw down the gauntlet",
+        "meaning": "To issue a formal challenge or invitation to compete/fight",
+        "example_sentence": "By unilaterally reducing tariffs, the emerging trade bloc has thrown down the gauntlet to traditional protectionist economies."
+      },
+      {
+        "idiom": "Call a spade a spade",
+        "meaning": "To speak frankly and describe something truthfully, even if it is unpleasant",
+        "example_sentence": "The economic auditor called a spade a spade, highlighting that unchecked operational expenses were eroding the bank's capital buffers."
+      },
+      {
+        "idiom": "Face the music",
+        "meaning": "To accept unpleasant consequences or criticism for one's actions",
+        "example_sentence": "After neglecting compliance audits for three successive quarters, the non-banking financial company had to face the music before the regulator."
+      },
+      {
+        "idiom": "Bite off more than one can chew",
+        "meaning": "To take on a commitment or responsibility that is far too large to handle",
+        "example_sentence": "The mid-sized logistics firm bit off more than it could chew by signing multi-country freight contracts without sufficient fleet capacity."
+      },
+      {
+        "idiom": "Burn bridges",
+        "meaning": "To destroy one's relationships or options irrevocably, making retreat impossible",
+        "example_sentence": "Trade negotiators were advised to avoid burning bridges during bilateral discussions, keeping diplomatic backchannels open."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Jawahar Navodaya Vidyalayas (JNVs)",
+        "bullets": [
+          "Conceived under the National Policy on Education (NPE) 1986 to provide quality modern education to talented children predominantly from rural areas.",
+          "Managed by the Navodaya Vidyalaya Samiti (NVS), an autonomous organisation under the Department of School Education and Literacy, Ministry of Education.",
+          "Operates as co-educational, fully residential schools affiliated with CBSE, following a Three-Language Formula with student migration between Hindi and non-Hindi speaking states."
+        ]
+      },
+      {
+        "title": "Consumer Price Index (CPI) in India",
+        "bullets": [
+          "Compiled and released on the 12th of every month by the National Statistical Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI).",
+          "The current series uses 2012 as the base year; the CPI-Combined basket gives the highest weightage (~45.86%) to 'Food and Beverages'.",
+          "Adopted in 2014 following Urjit Patel Committee recommendations as the key nominal anchor for the Reserve Bank of India's Monetary Policy Framework."
+        ]
+      },
+      {
+        "title": "Fiscal Responsibility and Budget Management (FRBM) Act, 2003",
+        "bullets": [
+          "Enacted in August 2003 to institutionalize financial discipline, reduce fiscal deficits, and improve macroeconomic management.",
+          "The N.K. Singh Committee (2016) reviewed the Act and recommended a dual target: reducing debt-to-GDP ratio to 60% (40% Centre, 20% States) and fiscal deficit to 3% of GDP.",
+          "Contains an 'Escape Clause' allowing deviation from fiscal deficit targets up to 0.5% of GDP under exceptional circumstances such as war, national calamity, or severe agricultural collapse."
+        ]
+      },
+      {
+        "title": "CSIR-National Geophysical Research Institute (CSIR-NGRI)",
+        "bullets": [
+          "Established in 1961 as a premier constituent research laboratory of the Council of Scientific and Industrial Research (CSIR).",
+          "Located in Hyderabad, Telangana; specializes in exploration geophysics, seismology, lithosphere dynamics, and groundwater hydrology.",
+          "Functions under the administrative aegis of the Union Ministry of Science and Technology, playing a vital role in national earthquake hazard assessment."
+        ]
+      },
+      {
+        "title": "Red Gram / Tur (Pigeon Pea) Cultivation in India",
+        "bullets": [
+          "Belongs to the legume family (Cajanus cajan) and is primarily grown as a Kharif pulse crop in tropical and subtropical regions.",
+          "Major producing states include Maharashtra, Karnataka, Madhya Pradesh, and Uttar Pradesh.",
+          "Kalaburagi (Gulbarga) district in Karnataka is widely known as the 'Tur Bowl of Karnataka' and holds a Geographical Indication (GI) tag for Kalaburagi Red Gram."
+        ]
+      }
+    ]
   }
 ]
