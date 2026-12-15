@@ -14553,5 +14553,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "15 December 2026",
+    "vocab_words": [
+      {
+        "word": "OBDURATE",
+        "part_of_speech": "Adjective",
+        "meaning": "Stubbornly refusing to change one's opinion, course of action, or stance despite persuasion.",
+        "synonyms": [
+          "intransigent",
+          "unyielding",
+          "obstinate"
+        ],
+        "antonyms": [
+          "pliant",
+          "amenable",
+          "tractable"
+        ],
+        "example_sentence": "The trade delegates remained obdurate throughout the dispute, refusing to lower tariff walls on sensitive agricultural products."
+      },
+      {
+        "word": "PELLUCID",
+        "part_of_speech": "Adjective",
+        "meaning": "Translucently clear in style or meaning; easily understood.",
+        "synonyms": [
+          "lucid",
+          "limpid",
+          "crystalline"
+        ],
+        "antonyms": [
+          "opaque",
+          "convoluted",
+          "ambiguous"
+        ],
+        "example_sentence": "The governor presented a pellucid assessment of monetary transmission mechanisms during the post-policy press conference."
+      },
+      {
+        "word": "TRUNCATE",
+        "part_of_speech": "Verb",
+        "meaning": "To shorten the duration or extent of something by cutting off a part.",
+        "synonyms": [
+          "abbreviate",
+          "curtail",
+          "prune"
+        ],
+        "antonyms": [
+          "elongate",
+          "extend",
+          "prolong"
+        ],
+        "example_sentence": "Supply chain disruptions compelled the automobile firm to truncate its quarterly vehicle production targets."
+      },
+      {
+        "word": "INVEIGH",
+        "part_of_speech": "Verb",
+        "meaning": "To speak or write about something with severe hostility, anger, or strong disapproval.",
+        "synonyms": [
+          "fulminate",
+          "rail",
+          "denounce"
+        ],
+        "antonyms": [
+          "laud",
+          "extol",
+          "endorse"
+        ],
+        "example_sentence": "Opposition lawmakers continued to inveigh against the proposed fiscal consolidation amendments in Parliament."
+      },
+      {
+        "word": "ACERBIC",
+        "part_of_speech": "Adjective",
+        "meaning": "Sharp, biting, or forthright in temper, tone, or verbal expression.",
+        "synonyms": [
+          "caustic",
+          "scathing",
+          "mordant"
+        ],
+        "antonyms": [
+          "suave",
+          "affable",
+          "bland"
+        ],
+        "example_sentence": "The auditor's report contained acerbic criticism of procedural lapses detected across state procurement divisions."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Hit the nail on the head",
+        "meaning": "To describe an exact problem or situation with precision and accuracy.",
+        "example_sentence": "The economic analyst hit the nail on the head when attributing the import surge directly to soaring international energy prices."
+      },
+      {
+        "idiom": "Leave no stone unturned",
+        "meaning": "To try every possible course of action or utilize every available resource to accomplish a goal.",
+        "example_sentence": "The rescue teams left no stone unturned as specialized equipment was deployed to locate miners in the Asansol coalfield."
+      },
+      {
+        "idiom": "Throw in the towel",
+        "meaning": "To concede defeat or abandon a struggle after persistent efforts.",
+        "example_sentence": "Despite steep margin calls, the startup founders refused to throw in the towel before securing private equity backing."
+      },
+      {
+        "idiom": "Take with a pinch of salt",
+        "meaning": "To view or accept a statement with skepticism, restraint, or reservation.",
+        "example_sentence": "Prudent market investors took the unverified corporate earnings rumors with a pinch of salt."
+      },
+      {
+        "idiom": "Once in a blue moon",
+        "meaning": "Happening very rarely or on exceptional occasions.",
+        "example_sentence": "Both retail and wholesale price indices cross double-digit thresholds only once in a blue moon during severe global shocks."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Food Safety and Standards Authority of India (FSSAI)",
+        "bullets": [
+          "Established under the Food Safety and Standards Act, 2006, replacing multiple legacy food laws such as the Prevention of Food Adulteration Act, 1954.",
+          "Headquartered in New Delhi, operating as an autonomous statutory authority under the administrative control of the Ministry of Health and Family Welfare.",
+          "Entrusted with laying down science-based standards for food articles and regulating their manufacture, storage, distribution, sale, and import."
+        ]
+      },
+      {
+        "title": "Wholesale Price Index (WPI) in India",
+        "bullets": [
+          "Compiled and published on a monthly basis by the Office of the Economic Adviser, Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry.",
+          "Calculated with 2011-12 as its base year, capturing domestic factory gate and wholesale commodity transaction prices.",
+          "Comprises three broad commodity groups: Primary Articles (22.62% weight), Fuel & Power (13.15% weight), and Manufactured Products (64.23% weight)."
+        ]
+      },
+      {
+        "title": "Raniganj Coalfield & Directorate General of Mines Safety (DGMS)",
+        "bullets": [
+          "Raniganj Coalfield in the Damodar River basin of West Bengal marks the birthplace of commercial coal mining in India, initiated by Summer and Heatly in 1774.",
+          "The Directorate General of Mines Safety (DGMS) is the premier Indian technical regulatory agency for safety, health, and welfare in mines, headquartered in Dhanbad, Jharkhand.",
+          "Operates as an attached subordinate office under the Ministry of Labour and Employment, enforcing compliance under the Mines Act, 1952."
+        ]
+      },
+      {
+        "title": "J. Chokka Rao Devadula Lift Irrigation Scheme",
+        "bullets": [
+          "Constructed to lift water from the Godavari River near Gangaram village in Jayashankar Bhupalpally district of Telangana.",
+          "Designed to irrigate upland, drought-prone tracts across Warangal, Hanamkonda, Jangaon, Karimnagar, and Suryapet districts.",
+          "One of the largest lift irrigation undertakings in Asia, lifting water over a static head of over 300 meters across multiple pumping stages."
+        ]
+      },
+      {
+        "title": "Goods and Services Tax (GST) Council",
+        "bullets": [
+          "Formed under Article 279A of the Indian Constitution, inserted through the 101st Constitutional Amendment Act, 2016.",
+          "Chaired by the Union Finance Minister, with Union Minister of State for Finance and state Finance/Taxation Ministers as members.",
+          "Every decision requires a three-fourths majority of weighted votes: the Central Government holds one-third of the total votes cast, while all State Governments combined hold two-thirds."
+        ]
+      }
+    ]
   }
 ]

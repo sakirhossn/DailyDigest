@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "DISCONCERTING",
-    "PALLIATIVE",
-    "COGENT",
-    "ABROGATE",
-    "INVIDIOUS",
     "EXCORIATE",
     "MUNIFICENT",
     "COLLATERAL",
@@ -59,14 +54,14 @@
     "PROFLIGATE",
     "SURREPTITIOUS",
     "RECALCITRANT",
-    "INTREPID"
+    "INTREPID",
+    "OBDURATE",
+    "PELLUCID",
+    "TRUNCATE",
+    "INVEIGH",
+    "ACERBIC"
   ],
   "idiom": [
-    "Up in the air",
-    "To move the goalposts",
-    "A storm in a teacup",
-    "To break the ice",
-    "To burn bridges",
     "Under a cloud",
     "To burn the midnight oil",
     "At the eleventh hour",
@@ -121,13 +116,14 @@
     "Call a spade a spade",
     "Face the music",
     "Bite off more than one can chew",
-    "Burn bridges"
+    "Burn bridges",
+    "Hit the nail on the head",
+    "Leave no stone unturned",
+    "Throw in the towel",
+    "Take with a pinch of salt",
+    "Once in a blue moon"
   ],
   "gk_booster": [
-    "Reserve Bank of India (RBI) Regulations on NBFCs",
-    "Directorate General of Hydrocarbons (DGH)",
-    "Election Commission of India (ECI)",
-    "World Trade Organization (WTO)",
     "National Statistical Office (NSO)",
     "Article 142 of the Indian Constitution",
     "Environment (Protection) Act, 1986",
@@ -183,6 +179,10 @@
     "Consumer Price Index (CPI) in India",
     "Fiscal Responsibility and Budget Management (FRBM) Act, 2003",
     "CSIR-National Geophysical Research Institute (CSIR-NGRI)",
-    "Red Gram / Tur (Pigeon Pea) Cultivation in India"
+    "Red Gram / Tur (Pigeon Pea) Cultivation in India",
+    "Food Safety and Standards Authority of India (FSSAI)",
+    "Wholesale Price Index (WPI) in India",
+    "Raniganj Coalfield & Directorate General of Mines Safety (DGMS)",
+    "J. Chokka Rao Devadula Lift Irrigation Scheme"
   ]
 }
