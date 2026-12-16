@@ -14707,5 +14707,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "16 December 2026",
+    "vocab_words": [
+      {
+        "word": "SUBSTANTIATE",
+        "part_of_speech": "Verb",
+        "meaning": "To provide evidence to support or prove the truth of an assertion.",
+        "synonyms": [
+          "corroborate",
+          "validate",
+          "authenticate"
+        ],
+        "antonyms": [
+          "disprove",
+          "refute"
+        ],
+        "example_sentence": "The applicant must substantiate all personal information submitted during the passport background check."
+      },
+      {
+        "word": "DISPARATE",
+        "part_of_speech": "Adjective",
+        "meaning": "Things so unlike that there is no basis for comparison; fundamentally distinct.",
+        "synonyms": [
+          "divergent",
+          "heterogeneous",
+          "dissimilar"
+        ],
+        "antonyms": [
+          "homogeneous",
+          "similar"
+        ],
+        "example_sentence": "Negotiators worked to reconcile the disparate economic priorities of both trading nations."
+      },
+      {
+        "word": "BUOYANT",
+        "part_of_speech": "Adjective",
+        "meaning": "Characterized by high economic activity, optimism, or resilience.",
+        "synonyms": [
+          "thriving",
+          "vibrant",
+          "upbeat"
+        ],
+        "antonyms": [
+          "sluggish",
+          "depressed"
+        ],
+        "example_sentence": "Buoyant domestic demand pushed the business activity index to a seven-month high."
+      },
+      {
+        "word": "EXPLICIT",
+        "part_of_speech": "Adjective",
+        "meaning": "Stated clearly and in detail, leaving no room for confusion or doubt.",
+        "synonyms": [
+          "unambiguous",
+          "unequivocal",
+          "direct"
+        ],
+        "antonyms": [
+          "ambiguous",
+          "implicit"
+        ],
+        "example_sentence": "The court issued explicit guidelines requiring financial institutions to make e-KYC accessible to visually impaired persons."
+      },
+      {
+        "word": "CONSCIENTIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Wishing to do one's work or duty well and thoroughly.",
+        "synonyms": [
+          "meticulous",
+          "diligent",
+          "scrupulous"
+        ],
+        "antonyms": [
+          "careless",
+          "negligent"
+        ],
+        "example_sentence": "The ministry called for a conscientious review of safety protocols across all underground mining operations."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "At loggerheads",
+        "meaning": "In violent dispute or strong disagreement.",
+        "example_sentence": "The regulatory authority and trade unions were at loggerheads over safety guidelines for industrial labor."
+      },
+      {
+        "idiom": "Turn a blind eye",
+        "meaning": "To deliberately ignore something that is wrong or illegal.",
+        "example_sentence": "Inspectors must not turn a blind eye to procedural lapses in public infrastructure projects."
+      },
+      {
+        "idiom": "Add fuel to the fire",
+        "meaning": "To make a difficult or bad situation even worse.",
+        "example_sentence": "Rising input costs could add fuel to the fire of agricultural inflation next season."
+      },
+      {
+        "idiom": "Through thick and thin",
+        "meaning": "Under all conditions, no matter how difficult or challenging.",
+        "example_sentence": "Small scale exporters managed to maintain their order supplies through thick and thin during global supply chain disruptions."
+      },
+      {
+        "idiom": "The elephant in the room",
+        "meaning": "A major problem or controversial issue that everyone is aware of but avoids discussing.",
+        "example_sentence": "Agricultural tariff protection remained the elephant in the room during high-level bilateral trade negotiations."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Indian Council of Agricultural Research (ICAR)",
+        "bullets": [
+          "Established on 16 July 1929 as a registered society under the Societies Registration Act, 1860, following recommendations of the Royal Commission on Agriculture.",
+          "Headquartered in New Delhi, it functions under the Department of Agricultural Research and Education (DARE), Ministry of Agriculture and Farmers Welfare.",
+          "Coordinates agricultural research and education throughout India through projects like the All India Coordinated Rice Improvement Project (AICRIP)."
+        ]
+      },
+      {
+        "title": "Kuttanad Region & Below Sea-Level Farming",
+        "bullets": [
+          "Located across Alappuzha, Kottayam, and Pathanamthitta districts in Kerala, known as the 'Rice Bowl of Kerala'.",
+          "It is one of the few places in the world where farming is practiced 1.2 to 3 meters below sea level using an intricate system of dikes and bunds.",
+          "Recognized by the UN Food and Agriculture Organization (FAO) as a Globally Important Agricultural Heritage System (GIAHS)."
+        ]
+      },
+      {
+        "title": "Purchasing Managers' Index (PMI)",
+        "bullets": [
+          "An economic indicator derived from monthly surveys of private sector companies assessing business conditions.",
+          "A baseline score of 50 separates economic expansion (above 50) from economic contraction (below 50).",
+          "In India, PMI surveys for manufacturing and services are published by S&P Global / HSBC."
+        ]
+      },
+      {
+        "title": "Periodic Labour Force Survey (PLFS)",
+        "bullets": [
+          "Launched by the National Sample Survey Office (NSSO) under the Ministry of Statistics and Programme Implementation (MoSPI) in April 2017.",
+          "Measures Key Employment and Unemployment Indicators such as Labour Force Participation Rate (LFPR), Worker Population Ratio (WPR), and Unemployment Rate (UR).",
+          "Estimates rural and urban employment statistics through quarterly (urban) and annual (rural + urban) reports."
+        ]
+      },
+      {
+        "title": "Dravidian Temple Architecture & Parthasarathy Temple",
+        "bullets": [
+          "Parthasarathy Temple is an 8th-century Hindu Vaishnavite temple located in Triplicane, Chennai, built originally by the Pallava dynasty.",
+          "The temple showcases distinct Dravidian architecture featuring prominent Gopurams (monumental entrance towers) and detailed stone carvings.",
+          "Glorified in the *Divya Prabandham*, the early medieval Tamil canon of the Azhwar saints."
+        ]
+      }
+    ]
   }
 ]

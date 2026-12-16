@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "EXCORIATE",
-    "MUNIFICENT",
-    "COLLATERAL",
-    "SCRUTINY",
-    "RELAXATION",
     "VOLATILITY",
     "PUNITIVE",
     "COGNIZANCE",
@@ -59,10 +54,14 @@
     "PELLUCID",
     "TRUNCATE",
     "INVEIGH",
-    "ACERBIC"
+    "ACERBIC",
+    "SUBSTANTIATE",
+    "DISPARATE",
+    "BUOYANT",
+    "EXPLICIT",
+    "CONSCIENTIOUS"
   ],
   "idiom": [
-    "Under a cloud",
     "To burn the midnight oil",
     "At the eleventh hour",
     "Steal a march on",
@@ -121,14 +120,10 @@
     "Leave no stone unturned",
     "Throw in the towel",
     "Take with a pinch of salt",
-    "Once in a blue moon"
+    "Once in a blue moon",
+    "The elephant in the room"
   ],
   "gk_booster": [
-    "National Statistical Office (NSO)",
-    "Article 142 of the Indian Constitution",
-    "Environment (Protection) Act, 1986",
-    "Goods and Services Tax (GST) Council",
-    "Fiscal Deficit and Government Borrowings",
     "Central Board of Direct Taxes (CBDT)",
     "Gross Fixed Capital Formation (GFCF)",
     "Article 81 of the Indian Constitution (Composition of Lok Sabha)",
@@ -183,6 +178,11 @@
     "Food Safety and Standards Authority of India (FSSAI)",
     "Wholesale Price Index (WPI) in India",
     "Raniganj Coalfield & Directorate General of Mines Safety (DGMS)",
-    "J. Chokka Rao Devadula Lift Irrigation Scheme"
+    "J. Chokka Rao Devadula Lift Irrigation Scheme",
+    "Indian Council of Agricultural Research (ICAR)",
+    "Kuttanad Region & Below Sea-Level Farming",
+    "Purchasing Managers' Index (PMI)",
+    "Periodic Labour Force Survey (PLFS)",
+    "Dravidian Temple Architecture & Parthasarathy Temple"
   ]
 }
