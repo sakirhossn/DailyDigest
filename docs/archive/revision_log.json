@@ -14856,5 +14856,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "17 December 2026",
+    "vocab_words": [
+      {
+        "word": "IMPETUS",
+        "part_of_speech": "Noun",
+        "meaning": "Something that makes a process or activity happen or happen more quickly; a force or stimulus.",
+        "synonyms": [
+          "catalyst",
+          "incentive",
+          "stimulus"
+        ],
+        "antonyms": [
+          "deterrent",
+          "hindrance"
+        ],
+        "example_sentence": "The signing of the bilateral agreement provided fresh impetus to export-oriented manufacturing."
+      },
+      {
+        "word": "STRINGENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Strict, precise, and exacting rules, regulations, or conditions.",
+        "synonyms": [
+          "rigorous",
+          "strict",
+          "exacting"
+        ],
+        "antonyms": [
+          "lenient",
+          "lax"
+        ],
+        "example_sentence": "The ministry ordered stringent safety audits across all underground mining complexes."
+      },
+      {
+        "word": "INNOCUOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Not harmful or offensive; harmless in effect.",
+        "synonyms": [
+          "harmless",
+          "inoffensive",
+          "benign"
+        ],
+        "antonyms": [
+          "deleterious",
+          "harmful"
+        ],
+        "example_sentence": "What appeared to be an innocuous clause in the trade draft eventually required extensive renegotiation."
+      },
+      {
+        "word": "CAPRICIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Given to sudden and unaccountable changes of mood or behavior; unpredictable.",
+        "synonyms": [
+          "fickle",
+          "erratic",
+          "whimsical"
+        ],
+        "antonyms": [
+          "consistent",
+          "predictable"
+        ],
+        "example_sentence": "Exporters expressed concern over capricious tariff shifts by international trade partners."
+      },
+      {
+        "word": "HARBINGER",
+        "part_of_speech": "Noun",
+        "meaning": "A person or thing that announces or signals the approach of another.",
+        "synonyms": [
+          "herald",
+          "precursor",
+          "indicator"
+        ],
+        "antonyms": [
+          "consequence",
+          "aftermath"
+        ],
+        "example_sentence": "Unusual ocean surface warming in late autumn is often considered a harbinger of a severe El Ni\u00f1o phase."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "At loggerheads",
+        "meaning": "In violent dispute or strong disagreement with someone.",
+        "example_sentence": "The trade union and management remained at loggerheads over wage structure revisions."
+      },
+      {
+        "idiom": "Turn a blind eye",
+        "meaning": "To consciously ignore or pretend not to notice something wrong or unlawful.",
+        "example_sentence": "Inspectors who turn a blind eye to safety violations put mine workers at severe risk."
+      },
+      {
+        "idiom": "Up in arms",
+        "meaning": "Angry and protestive about a specific issue or decision.",
+        "example_sentence": "Local farmers were up in arms over the proposed acquisition of agricultural lands."
+      },
+      {
+        "idiom": "On the fence",
+        "meaning": "Undecided or neutral regarding two opposing sides or choices.",
+        "example_sentence": "Several small nations remained on the fence during international carbon tariff negotiations."
+      },
+      {
+        "idiom": "Feather one's nest",
+        "meaning": "To enrich oneself by taking unfair advantage of one's position or public resources.",
+        "example_sentence": "Public officials must use allocated funds for community welfare rather than to feather their own nests."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Horizon Europe Programme",
+        "bullets": [
+          "Flagship scientific research and innovation initiative of the European Union for 2021\u20132027 with a budget of \u20ac93.5 billion.",
+          "Succeeds the Horizon 2020 programme, focusing on climate change, digital transformation, and sustainable development goals.",
+          "Allows non-EU third countries to join as Associated Members to participate in collaborative research projects."
+        ]
+      },
+      {
+        "title": "National Health Mission (NHM) & ASHA Framework",
+        "bullets": [
+          "Launched in 2013 by subsuming National Rural Health Mission (NRHM, 2005) and National Urban Health Mission (NUHM, 2013).",
+          "ASHA (Accredited Social Health Activist) acts as the first point of contact for health care services at the village level.",
+          "Functions under the Union Ministry of Health and Family Welfare with a incentive-based funding pattern shared between Centre and States."
+        ]
+      },
+      {
+        "title": "The Mines Act, 1952",
+        "bullets": [
+          "Principal legislation regulating labor safety, working conditions, and welfare provisions in mines across India.",
+          "Applies to all minerals including coal, metallic ores, atomic minerals, and industrial minerals.",
+          "Enforced by the Directorate General of Mines Safety (DGMS) under the Ministry of Labour and Employment."
+        ]
+      },
+      {
+        "title": "El Ni\u00f1o-Southern Oscillation (ENSO)",
+        "bullets": [
+          "Irregular periodic variation in winds and sea surface temperatures over the tropical eastern Pacific Ocean.",
+          "El Ni\u00f1o represents the warm phase (suppressing Indian monsoon rainfall), while La Ni\u00f1a represents the cool phase (enhancing monsoon rainfall).",
+          "Monitored globally using the Oceanic Ni\u00f1o Index (ONI) maintained by international meteorological agencies."
+        ]
+      },
+      {
+        "title": "Tiruppavai and Alvar Bhakti Tradition",
+        "bullets": [
+          "Tiruppavai is a collection of 30 Tamil devotional stanzas composed by Andal (the only female Alvar saint).",
+          "Forms part of the Naalayira Divya Prabhandham, a sacred canon of 12 South Indian Vaishnavite poet-saints (Alvars).",
+          "Traditionally recited during the Tamil month of Margazhi (Dhanur Masam) in South Indian temples."
+        ]
+      }
+    ]
   }
 ]

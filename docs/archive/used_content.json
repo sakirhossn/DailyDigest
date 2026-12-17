@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "VOLATILITY",
-    "PUNITIVE",
-    "COGNIZANCE",
-    "DISPENSATION",
     "OBFUSCATE",
     "TRACTABLE",
     "INDOLENT",
@@ -59,12 +55,13 @@
     "DISPARATE",
     "BUOYANT",
     "EXPLICIT",
-    "CONSCIENTIOUS"
+    "CONSCIENTIOUS",
+    "STRINGENT",
+    "INNOCUOUS",
+    "CAPRICIOUS",
+    "HARBINGER"
   ],
   "idiom": [
-    "To burn the midnight oil",
-    "At the eleventh hour",
-    "Steal a march on",
     "To clear the decks",
     "Fish in troubled waters",
     "Leap in the dark",
@@ -121,14 +118,12 @@
     "Throw in the towel",
     "Take with a pinch of salt",
     "Once in a blue moon",
-    "The elephant in the room"
+    "The elephant in the room",
+    "Up in arms",
+    "On the fence",
+    "Feather one's nest"
   ],
   "gk_booster": [
-    "Central Board of Direct Taxes (CBDT)",
-    "Gross Fixed Capital Formation (GFCF)",
-    "Article 81 of the Indian Constitution (Composition of Lok Sabha)",
-    "Special Forex Windows & Swap Arrangements of RBI",
-    "Representation of the People Act, 1950",
     "National Critical Mineral Mission",
     "Aviation Turbine Fuel (ATF) Pricing in India",
     "Article 85 of the Indian Constitution",
@@ -183,6 +178,11 @@
     "Kuttanad Region & Below Sea-Level Farming",
     "Purchasing Managers' Index (PMI)",
     "Periodic Labour Force Survey (PLFS)",
-    "Dravidian Temple Architecture & Parthasarathy Temple"
+    "Dravidian Temple Architecture & Parthasarathy Temple",
+    "Horizon Europe Programme",
+    "National Health Mission (NHM) & ASHA Framework",
+    "The Mines Act, 1952",
+    "El Ni\u00f1o-Southern Oscillation (ENSO)",
+    "Tiruppavai and Alvar Bhakti Tradition"
   ]
 }
