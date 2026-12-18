@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "OBFUSCATE",
-    "TRACTABLE",
-    "INDOLENT",
-    "PARSIMONIOUS",
-    "MITIGATE",
     "DISINGENUOUS",
     "TACITURN",
     "INCIPIENT",
@@ -59,11 +54,14 @@
     "STRINGENT",
     "INNOCUOUS",
     "CAPRICIOUS",
-    "HARBINGER"
+    "HARBINGER",
+    "PUGNACIOUS",
+    "ESCHEW",
+    "SANCTIMONIOUS",
+    "PERUSE",
+    "INVIDIOUS"
   ],
   "idiom": [
-    "To clear the decks",
-    "Fish in troubled waters",
     "Leap in the dark",
     "On thin ice",
     "Through thick and thin",
@@ -121,14 +119,11 @@
     "The elephant in the room",
     "Up in arms",
     "On the fence",
-    "Feather one's nest"
+    "Feather one's nest",
+    "At sixes and sevens",
+    "A clean bill of health"
   ],
   "gk_booster": [
-    "National Critical Mineral Mission",
-    "Aviation Turbine Fuel (ATF) Pricing in India",
-    "Article 85 of the Indian Constitution",
-    "Monetary Policy Committee (MPC) Statutory Framework",
-    "Purchasing Managers' Index (PMI) Framework",
     "Santiniketan (Birbhum, West Bengal)",
     "Arignar Anna Zoological Park (Vandalur Zoo)",
     "Reserve Bank of India (RBI) Monetary Policy Committee",
@@ -183,6 +178,11 @@
     "National Health Mission (NHM) & ASHA Framework",
     "The Mines Act, 1952",
     "El Ni\u00f1o-Southern Oscillation (ENSO)",
-    "Tiruppavai and Alvar Bhakti Tradition"
+    "Tiruppavai and Alvar Bhakti Tradition",
+    "National Commission for Scheduled Tribes (NCST)",
+    "Eklavya Model Residential Schools (EMRS)",
+    "World Customs Organization (WCO)",
+    "Krishna River and Vijayawada Geography",
+    "General Agreement on Tariffs and Trade (GATT) Article I: MFN Principle"
   ]
 }

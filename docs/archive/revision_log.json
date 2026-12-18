@@ -15005,5 +15005,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "18 December 2026",
+    "vocab_words": [
+      {
+        "word": "PUGNACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Eager or quick to argue, quarrel, or fight.",
+        "synonyms": [
+          "combative",
+          "belligerent",
+          "truculent"
+        ],
+        "antonyms": [
+          "peaceable",
+          "conciliatory"
+        ],
+        "example_sentence": "The trade representative avoided a pugnacious stance during the multilateral tariff negotiations."
+      },
+      {
+        "word": "ESCHEW",
+        "part_of_speech": "Verb",
+        "meaning": "Deliberately avoid using; abstain from.",
+        "synonyms": [
+          "renounce",
+          "shun",
+          "forgo"
+        ],
+        "antonyms": [
+          "embrace",
+          "adopt"
+        ],
+        "example_sentence": "Developing economies must eschew short-term protectionism in favor of robust multilateral trade agreements."
+      },
+      {
+        "word": "SANCTIMONIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Making a show of being morally superior to other people.",
+        "synonyms": [
+          "hypocritical",
+          "pietistic",
+          "self-righteous"
+        ],
+        "antonyms": [
+          "modest",
+          "sincere"
+        ],
+        "example_sentence": "The diplomat dismissed the sanctimonious lectures on emissions reduction from countries with high historical footprints."
+      },
+      {
+        "word": "PERUSE",
+        "part_of_speech": "Verb",
+        "meaning": "To read or examine something thoroughly and carefully.",
+        "synonyms": [
+          "scrutinize",
+          "inspect",
+          "audit"
+        ],
+        "antonyms": [
+          "skim",
+          "glance"
+        ],
+        "example_sentence": "The standing committee convened to peruse the clauses of the Free Trade Agreement before ratification."
+      },
+      {
+        "word": "INVIDIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Likely to arouse resentment, anger, or envy in others; unfairly discriminating.",
+        "synonyms": [
+          "discriminatory",
+          "detrimental",
+          "pejorative"
+        ],
+        "antonyms": [
+          "laudable",
+          "fair"
+        ],
+        "example_sentence": "Imposing asymmetric environmental compliance penalties places an invidious burden on developing market exporters."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Cut the Gordian knot",
+        "meaning": "To solve a complex or intractable problem in a quick, decisive, and unconventional manner.",
+        "example_sentence": "By introducing blanket duty waivers for labour-intensive goods, negotiators cut the Gordian knot of the prolonged bilateral trade standoff."
+      },
+      {
+        "idiom": "At sixes and sevens",
+        "meaning": "In a state of total confusion, disorder, or disarray.",
+        "example_sentence": "The logistical operations were at sixes and sevens following the sudden cyclone warning across the coastal belt."
+      },
+      {
+        "idiom": "Play devil's advocate",
+        "meaning": "To argue against a popular cause or proposal purely to test the strength of the argument.",
+        "example_sentence": "During the macroeconomic policy simulation, the deputy governor decided to play devil's advocate against rate cuts."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To study or work hard until late into the night.",
+        "example_sentence": "The legal drafting committee had to burn the midnight oil to finalize the FTA schedules before the summit."
+      },
+      {
+        "idiom": "A clean bill of health",
+        "meaning": "A report or declaration that confirms an organization, person, or system is functioning safely and properly.",
+        "example_sentence": "The auditor granted the public sector lender a clean bill of health after verifying its non-performing asset recoveries."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "National Commission for Scheduled Tribes (NCST)",
+        "bullets": [
+          "Constitutional status established by bifurcating the National Commission for SCs and STs through the 89th Constitutional Amendment Act, 2003 (Article 338A).",
+          "Consists of a Chairperson, a Vice-Chairperson, and three full-time members appointed by the President of India under warrant and seal.",
+          "Endowed with the civil court powers of summoning persons, requiring discovery and production of documents, and requisitioning public records."
+        ]
+      },
+      {
+        "title": "Eklavya Model Residential Schools (EMRS)",
+        "bullets": [
+          "Launched in 1997-98 under the Ministry of Tribal Affairs to impart quality middle and higher education to ST students in remote areas.",
+          "Established under Article 275(1) of the Constitution of India, which provides special central grants-in-aid to States for tribal welfare.",
+          "Managed at the national tier through the National Education Society for Tribal Students (NESTS), an autonomous society registered under the Societies Registration Act."
+        ]
+      },
+      {
+        "title": "World Customs Organization (WCO)",
+        "bullets": [
+          "Established in 1952 as the Customs Co-operation Council (CCC), headquartered in Brussels, Belgium.",
+          "Maintains the Harmonized Commodity Description and Coding System (HS Code), used internationally to classify traded commodities for customs tariffs.",
+          "Comprises 186 customs administrations globally, representing roughly 98% of world trade."
+        ]
+      },
+      {
+        "title": "Krishna River and Vijayawada Geography",
+        "bullets": [
+          "The Krishna River rises at Mahabaleshwar in Maharashtra and drains into the Bay of Bengal at Hamsaladeevi in Andhra Pradesh.",
+          "The city of Vijayawada sits on the banks of the Krishna, home to the historic Prakasam Barrage constructed across the river.",
+          "Major tributaries include the Bhima, Tungabhadra, Ghataprabha, Malaprabha, and Musi rivers."
+        ]
+      },
+      {
+        "title": "General Agreement on Tariffs and Trade (GATT) Article I: MFN Principle",
+        "bullets": [
+          "Originates from the 1947 GATT treaty, later incorporated into the World Trade Organization (WTO) charter established by the Marrakesh Agreement (1995).",
+          "Mandates unconditional non-discrimination: any concession or tariff reduction granted to one member country must immediately apply to all WTO members.",
+          "Key exceptions include Regional Trade Agreements / Free Trade Agreements under GATT Article XXIV and the Generalized System of Preferences (GSP) under the 1979 Enabling Clause."
+        ]
+      }
+    ]
   }
 ]
