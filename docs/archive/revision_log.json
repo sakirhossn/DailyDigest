@@ -15154,5 +15154,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "19 December 2026",
+    "vocab_words": [
+      {
+        "word": "COGENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Clear, logical, convincing, and directly relevant.",
+        "synonyms": [
+          "compelling",
+          "persuasive",
+          "lucid"
+        ],
+        "antonyms": [
+          "unconvincing",
+          "weak",
+          "incoherent"
+        ],
+        "example_sentence": "The governor presented a cogent argument in the committee minutes for preemptive policy tightening."
+      },
+      {
+        "word": "FASTIDIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Very attentive to and concerned about accuracy and detail; hard to please.",
+        "synonyms": [
+          "meticulous",
+          "scrupulous",
+          "punctilious"
+        ],
+        "antonyms": [
+          "careless",
+          "lax",
+          "negligent"
+        ],
+        "example_sentence": "UIDAI carried out a fastidious reconciliation of death registries to purge obsolete identification records."
+      },
+      {
+        "word": "EGREGIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Outstandingly bad; shocking or flagrant.",
+        "synonyms": [
+          "glaring",
+          "heinous",
+          "outrageous"
+        ],
+        "antonyms": [
+          "minor",
+          "marvelous",
+          "praiseworthy"
+        ],
+        "example_sentence": "The audit uncovered an egregious diversion of subsidies through deactivated identity numbers."
+      },
+      {
+        "word": "TRACTABLE",
+        "part_of_speech": "Adjective",
+        "meaning": "Easy to control, manage, or influence.",
+        "synonyms": [
+          "malleable",
+          "amenable",
+          "compliant"
+        ],
+        "antonyms": [
+          "intractable",
+          "defiant",
+          "unmanageable"
+        ],
+        "example_sentence": "Easing freight insurance premiums made operating costs far more tractable for cross-border exporters."
+      },
+      {
+        "word": "PERSPICACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Having a ready insight into and clear understanding of complex matters.",
+        "synonyms": [
+          "astute",
+          "discerning",
+          "insightful"
+        ],
+        "antonyms": [
+          "obtuse",
+          "ignorant",
+          "unperceptive"
+        ],
+        "example_sentence": "Trade negotiators were perspicacious in securing reciprocal tariff concessions across global markets."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "At the drop of a hat",
+        "meaning": "Without any hesitation, immediately or on the slightest prompt.",
+        "example_sentence": "The rapid-action disaster response team was prepared to deploy at the drop of a hat."
+      },
+      {
+        "idiom": "Cut corners",
+        "meaning": "To do something in the easiest, cheapest, or fastest way, often compromising quality or safety.",
+        "example_sentence": "Industrial mining operators cannot afford to cut corners when installing ventilation and gas-monitoring equipment."
+      },
+      {
+        "idiom": "Turn a blind eye",
+        "meaning": "To deliberately choose to ignore something that is wrong or illegal.",
+        "example_sentence": "Regulatory bodies must not turn a blind eye to persistent compliance gaps in corporate cyber security."
+      },
+      {
+        "idiom": "Jump on the bandwagon",
+        "meaning": "To join a popular trend, movement, or activity to share in its success.",
+        "example_sentence": "Several manufacturing firms decided to jump on the bandwagon of bilateral preferential tariff schemes."
+      },
+      {
+        "idiom": "Through thick and thin",
+        "meaning": "Supporting someone or persevering through both difficult and favorable circumstances.",
+        "example_sentence": "The domestic handicraft cooperative remained resilient through thick and thin during international supply chain disruptions."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Unique Identification Authority of India (UIDAI)",
+        "bullets": [
+          "Founded initially under an executive notification in 2009 and granted statutory authority under the Aadhaar Act, 2016.",
+          "Operates under the administrative jurisdiction of the Ministry of Electronics and Information Technology (MeitY), New Delhi.",
+          "Issues a unique 12-digit biometric and demographic identity number; under Section 4, Aadhaar is proof of identity, not of citizenship or domicile."
+        ]
+      },
+      {
+        "title": "Monetary Policy Committee (MPC) Framework",
+        "bullets": [
+          "Constituted under Section 45ZB of the Reserve Bank of India Act, 1934, following the 2016 Urjit Patel Committee recommendations.",
+          "Consists of six members: the RBI Governor (Chairperson, ex-officio), Deputy Governor in charge of monetary policy, one RBI officer, and three Central Government nominees.",
+          "Operates with a flexible inflation targeting mandate of 4% headline Consumer Price Index (CPI) with a tolerance band of +/- 2%."
+        ]
+      },
+      {
+        "title": "Mahad Satyagraha of 1927",
+        "bullets": [
+          "Pioneered by Dr. B.R. Ambedkar on 20 March 1927 at the public Chavadar Lake in Mahad, Kolaba (now Raigad district), Maharashtra.",
+          "Followed on 25 December 1927 by the symbolic burning of the Manusmriti to protest institutionalized social inequality.",
+          "March 20 is celebrated across India as 'Social Empowerment Day' (Samajik Adhikarita Divas) in honor of the civil rights movement."
+        ]
+      },
+      {
+        "title": "Bank of Japan (BOJ)",
+        "bullets": [
+          "Established on 10 October 1882 following the Bank of Japan Act of 1882; headquarters located in Nihonbashi, Chuo, Tokyo.",
+          "Historically the first major central bank to pioneer Quantitative Easing (QE) in 2001 and negative interest rates (-0.1%) alongside Yield Curve Control (YCC).",
+          "The policy-setting body is the Policy Board, headed by the Governor of the Bank of Japan."
+        ]
+      },
+      {
+        "title": "Wayanad Wildlife Sanctuary",
+        "bullets": [
+          "Established in 1973 in the Wayanad district of Kerala, drained by tributaries of the Kabini River.",
+          "Part of the Nilgiri Biosphere Reserve and an essential elephant corridor connecting Bandipur (Karnataka) and Mudumalai (Tamil Nadu).",
+          "Home to South India's largest contiguous population of Asiatic Elephants and Bengal Tigers under Project Tiger and Project Elephant."
+        ]
+      }
+    ]
   }
 ]

@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "DISINGENUOUS",
-    "TACITURN",
-    "INCIPIENT",
-    "VOCIFEROUS",
     "RESURGENT",
     "PROTRACTED",
     "FACILITATE",
@@ -59,11 +55,13 @@
     "ESCHEW",
     "SANCTIMONIOUS",
     "PERUSE",
-    "INVIDIOUS"
+    "INVIDIOUS",
+    "COGENT",
+    "EGREGIOUS",
+    "TRACTABLE",
+    "PERSPICACIOUS"
   ],
   "idiom": [
-    "Leap in the dark",
-    "On thin ice",
     "Through thick and thin",
     "Call it a day",
     "Turn over a new leaf",
@@ -121,14 +119,11 @@
     "On the fence",
     "Feather one's nest",
     "At sixes and sevens",
-    "A clean bill of health"
+    "A clean bill of health",
+    "At the drop of a hat",
+    "Jump on the bandwagon"
   ],
   "gk_booster": [
-    "Santiniketan (Birbhum, West Bengal)",
-    "Arignar Anna Zoological Park (Vandalur Zoo)",
-    "Reserve Bank of India (RBI) Monetary Policy Committee",
-    "Coal India Limited (CIL)",
-    "Article 368 of the Constitution of India",
     "Geographic Information Systems (GIS) in Governance",
     "Delimitation of Constituencies in India",
     "State Legislative Ratification of Constitutional Bills",
@@ -183,6 +178,11 @@
     "Eklavya Model Residential Schools (EMRS)",
     "World Customs Organization (WCO)",
     "Krishna River and Vijayawada Geography",
-    "General Agreement on Tariffs and Trade (GATT) Article I: MFN Principle"
+    "General Agreement on Tariffs and Trade (GATT) Article I: MFN Principle",
+    "Unique Identification Authority of India (UIDAI)",
+    "Monetary Policy Committee (MPC) Framework",
+    "Mahad Satyagraha of 1927",
+    "Bank of Japan (BOJ)",
+    "Wayanad Wildlife Sanctuary"
   ]
 }
