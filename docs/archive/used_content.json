@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "RESURGENT",
-    "PROTRACTED",
-    "FACILITATE",
     "PRUDENT",
     "ACQUIESCE",
     "TENTATIVE",
@@ -59,11 +56,12 @@
     "COGENT",
     "EGREGIOUS",
     "TRACTABLE",
-    "PERSPICACIOUS"
+    "PERSPICACIOUS",
+    "TEMERITY",
+    "BANAL",
+    "RETICENT"
   ],
   "idiom": [
-    "Through thick and thin",
-    "Call it a day",
     "Turn over a new leaf",
     "Keep at arm's length",
     "Pedal to the metal",
@@ -121,14 +119,11 @@
     "At sixes and sevens",
     "A clean bill of health",
     "At the drop of a hat",
-    "Jump on the bandwagon"
+    "Jump on the bandwagon",
+    "Cry over spilled milk",
+    "Cross the Rubicon"
   ],
   "gk_booster": [
-    "Geographic Information Systems (GIS) in Governance",
-    "Delimitation of Constituencies in India",
-    "State Legislative Ratification of Constitutional Bills",
-    "Article 316 of the Constitution of India",
-    "Archaeological Survey of India (ASI)",
     "Pradhan Mantri Ujjwala Yojana (PMUY)",
     "Polavaram Irrigation Project & Godavari River",
     "Comprehensive Economic Partnership Agreement (CEPA)",
@@ -183,6 +178,11 @@
     "Monetary Policy Committee (MPC) Framework",
     "Mahad Satyagraha of 1927",
     "Bank of Japan (BOJ)",
-    "Wayanad Wildlife Sanctuary"
+    "Wayanad Wildlife Sanctuary",
+    "FDI Limits in Indian Banking Sector",
+    "Contempt of Court: Constitutional Framework",
+    "Black Sea and the Montreux Convention of 1936",
+    "Aero India & Defence Exhibition Organisation (DEO)",
+    "Dredging Corporation of India (DCI)"
   ]
 }

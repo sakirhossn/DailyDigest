@@ -15308,5 +15308,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "20 December 2026",
+    "vocab_words": [
+      {
+        "word": "TEMERITY",
+        "part_of_speech": "Noun",
+        "meaning": "Excessive confidence or boldness; audacity.",
+        "synonyms": [
+          "audacity",
+          "effrontery",
+          "presumption"
+        ],
+        "antonyms": [
+          "diffidence",
+          "timidity",
+          "meekness"
+        ],
+        "example_sentence": "The unauthorized vessel had the temerity to cross into restricted territorial waters despite explicit naval warnings."
+      },
+      {
+        "word": "BANAL",
+        "part_of_speech": "Adjective",
+        "meaning": "Lacking originality, freshness, or novelty; trite and commonplace.",
+        "synonyms": [
+          "hackneyed",
+          "platitudinous",
+          "mundane"
+        ],
+        "antonyms": [
+          "original",
+          "innovative",
+          "profound"
+        ],
+        "example_sentence": "Instead of presenting innovative economic reforms, the committee offered banal slogans that failed to convince stakeholders."
+      },
+      {
+        "word": "IMPUGN",
+        "part_of_speech": "Verb",
+        "meaning": "To dispute the truth, validity, or integrity of a statement or motive.",
+        "synonyms": [
+          "challenge",
+          "dispute",
+          "censure"
+        ],
+        "antonyms": [
+          "corroborate",
+          "vindicate",
+          "uphold"
+        ],
+        "example_sentence": "Counsel attempted to impugn the credibility of the statutory auditor during the judicial tribunal hearing."
+      },
+      {
+        "word": "RETICENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Not revealing one's thoughts or feelings readily; reserved or restrained.",
+        "synonyms": [
+          "taciturn",
+          "uncommunicative",
+          "diffident"
+        ],
+        "antonyms": [
+          "loquacious",
+          "expansive",
+          "garrulous"
+        ],
+        "example_sentence": "Central bank governors are traditionally reticent about future interest rate trajectories until official policy reviews conclude."
+      },
+      {
+        "word": "FASTIDIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Very attentive to and concerned about accuracy and detail.",
+        "synonyms": [
+          "meticulous",
+          "scrupulous",
+          "punctilious"
+        ],
+        "antonyms": [
+          "careless",
+          "slipshod",
+          "lax"
+        ],
+        "example_sentence": "Aeronautical engineers require fastidious inspection procedures before clearing military jet engines for supersonic trials."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To read, study, or work late into the night.",
+        "example_sentence": "The diplomatic teams had to burn the midnight oil to finalize the bilateral trade treaty before the summit concluded."
+      },
+      {
+        "idiom": "Cut corners",
+        "meaning": "To do something in the easiest, cheapest, or fastest way, often sacrificing quality or safety standards.",
+        "example_sentence": "Infrastructure contractors who cut corners on structural concrete risk catastrophic bridge collapses during monsoons."
+      },
+      {
+        "idiom": "Through thick and thin",
+        "meaning": "Under all conditions, no matter how challenging or unfavorable.",
+        "example_sentence": "Public sector commercial banks have supported rural credit expansion through thick and thin across consecutive agricultural cycles."
+      },
+      {
+        "idiom": "Cry over spilled milk",
+        "meaning": "To dwell uselessly on a loss or mistake that has already happened and cannot be changed.",
+        "example_sentence": "Instead of crying over spilled milk after the initial bidding failure, the port authority revised its maritime procurement model."
+      },
+      {
+        "idiom": "Cross the Rubicon",
+        "meaning": "To take an irrevocable step or commit oneself to a decisive, irreversible course of action.",
+        "example_sentence": "By approving foreign ownership up to 49% in public sector lenders, the legislature will cross the Rubicon in banking sector reform."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "FDI Limits in Indian Banking Sector",
+        "bullets": [
+          "In Indian Private Sector Banks, Foreign Direct Investment (FDI) is permitted up to 74% (automatic route up to 49%, and government approval route beyond 49% up to 74%).",
+          "In Public Sector Banks (PSBs), the current statutory FDI ceiling is capped at 20% under the government approval route.",
+          "Foreign Portfolio Investors (FPIs) are subject to individual and aggregate caps monitored by SEBI and RBI under the Foreign Exchange Management Act (FEMA), 1999."
+        ]
+      },
+      {
+        "title": "Contempt of Court: Constitutional Framework",
+        "bullets": [
+          "Article 129 declares the Supreme Court of India as a 'Court of Record' with power to punish for contempt of itself.",
+          "Article 215 confers corresponding powers on High Courts as Courts of Record to punish for contempt.",
+          "The Contempt of Courts Act, 1971 classifies contempt into 'Civil Contempt' (willful disobedience of judgment/order) and 'Criminal Contempt' (scandalizing or prejudicing judicial proceedings)."
+        ]
+      },
+      {
+        "title": "Black Sea and the Montreux Convention of 1936",
+        "bullets": [
+          "The Montreux Convention Regarding the Regime of the Straits (1936) grants Turkey control over the Bosphorus and Dardanelles Straits.",
+          "It regulates maritime traffic and strictly limits the transit of non-littoral naval warships into the Black Sea during wartime.",
+          "The six littoral countries bordering the Black Sea are Turkey, Bulgaria, Romania, Ukraine, Russia, and Georgia."
+        ]
+      },
+      {
+        "title": "Aero India & Defence Exhibition Organisation (DEO)",
+        "bullets": [
+          "Aero India is a biennial air show and aviation exhibition hosted at Air Force Station Yelahanka, Bengaluru, Karnataka since its inception in 1996.",
+          "It is organized by the Defence Exhibition Organisation (DEO), established in 1981 under the Ministry of Defence.",
+          "DEO also organizes 'DefExpo', India's flagship international exhibition for land, naval, and internal homeland security systems."
+        ]
+      },
+      {
+        "title": "Dredging Corporation of India (DCI)",
+        "bullets": [
+          "Dredging Corporation of India Limited (DCI) was established in March 1976 under the Companies Act, 1956.",
+          "Its corporate headquarters is situated in Visakhapatnam, Andhra Pradesh, operating under the Ministry of Ports, Shipping and Waterways.",
+          "DCI executes capital dredging, maintenance dredging, and beach nourishment to ensure draft depths for international merchant vessels at Indian major ports."
+        ]
+      }
+    ]
   }
 ]
