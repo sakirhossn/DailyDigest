@@ -15462,5 +15462,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "21 December 2026",
+    "vocab_words": [
+      {
+        "word": "ACQUIESCENCE",
+        "part_of_speech": "Noun",
+        "meaning": "The reluctant acceptance of something without protest.",
+        "synonyms": [
+          "consent",
+          "assent",
+          "compliance"
+        ],
+        "antonyms": [
+          "defiance",
+          "resistance"
+        ],
+        "example_sentence": "The trade union gave its quiet acquiescence only after extensive negotiations with the ministry."
+      },
+      {
+        "word": "BEMUSE",
+        "part_of_speech": "Verb",
+        "meaning": "Puzzle, confuse, or bewilder someone.",
+        "synonyms": [
+          "confound",
+          "perplex",
+          "baffle"
+        ],
+        "antonyms": [
+          "clarify",
+          "illuminate"
+        ],
+        "example_sentence": "The complex clauses within the proposed banking amendment bill bemused several retail investors."
+      },
+      {
+        "word": "CACOPHONY",
+        "part_of_speech": "Noun",
+        "meaning": "A harsh, discordant mixture of sounds.",
+        "synonyms": [
+          "din",
+          "clamor",
+          "racket"
+        ],
+        "antonyms": [
+          "silence",
+          "harmony"
+        ],
+        "example_sentence": "The parliamentary session descended into a cacophony as opposition members demanded immediate intervention."
+      },
+      {
+        "word": "DELETERIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Causing harm or damage.",
+        "synonyms": [
+          "detrimental",
+          "pernicious",
+          "harmful"
+        ],
+        "antonyms": [
+          "beneficial",
+          "salubrious"
+        ],
+        "example_sentence": "Unchecked inflationary spirals can have a deleterious impact on long-term capital formation."
+      },
+      {
+        "word": "EPHEMERAL",
+        "part_of_speech": "Adjective",
+        "meaning": "Lasting for a very short time.",
+        "synonyms": [
+          "transitory",
+          "fleeting",
+          "evanescent"
+        ],
+        "antonyms": [
+          "permanent",
+          "enduring"
+        ],
+        "example_sentence": "Market reactions to quarterly fiscal adjustments are often ephemeral rather than structural."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To add fuel to the fire",
+        "meaning": "To make a bad situation even worse.",
+        "example_sentence": "Announcing abrupt regulatory changes during a fiscal downturn only adds fuel to the fire."
+      },
+      {
+        "idiom": "A blessing in disguise",
+        "meaning": "Something that seems bad or unlucky at first, but results in something good later.",
+        "example_sentence": "The strict lending norms introduced last year turned out to be a blessing in disguise for asset quality."
+      },
+      {
+        "idiom": "Between a rock and a hard place",
+        "meaning": "Stuck in a difficult situation where every available option is undesirable.",
+        "example_sentence": "Rising inflation rates and slowing growth left central bankers caught between a rock and a hard place."
+      },
+      {
+        "idiom": "Cut to the chase",
+        "meaning": "To get to the point without wasting time.",
+        "example_sentence": "The finance minister cut to the chase by outlining immediate fiscal consolidation targets."
+      },
+      {
+        "idiom": "Play devil's advocate",
+        "meaning": "To argue against an idea simply to provoke discussion or test its validity.",
+        "example_sentence": "During the policy review meeting, senior economists played devil's advocate regarding the proposed rate hike."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Monetary Policy Committee (MPC) in India",
+        "bullets": [
+          "Constitutional/Legal Basis: Section 45ZB of the Reserve Bank of India Act, 1934.",
+          "Composition: Six members\u2014three from the RBI (including the Governor as Chairperson) and three external members appointed by the Central Government.",
+          "Decision Making: Decisions are taken by a majority vote, with the RBI Governor holding a casting vote in the event of a tie."
+        ]
+      },
+      {
+        "title": "National Commission for Scheduled Tribes (NCST)",
+        "bullets": [
+          "Constitutional Basis: Established under Article 338A of the Indian Constitution, inserted via the 89th Constitutional Amendment Act, 2003.",
+          "Mandate: To monitor and investigate all matters relating to constitutional and legal safeguards provided for Scheduled Tribes.",
+          "Composition: Consists of a Chairperson, a Vice-Chairperson, and three other members appointed by the President."
+        ]
+      },
+      {
+        "title": "Unified Payments Interface (UPI)",
+        "bullets": [
+          "Developer: Built and operated by the National Payments Corporation of India (NPCI).",
+          "Function: An advanced instant real-time payment system that facilitates inter-bank peer-to-peer and person-to-merchant transactions.",
+          "Global Outreach: Increasingly integrated with international financial systems across Asia and Europe."
+        ]
+      },
+      {
+        "title": "Lakshadweep Islands Geography",
+        "bullets": [
+          "Location: An archipelago of 36 coral islands situated in the Arabian Sea off the southwestern coast of India.",
+          "Capital: Kavaratti serves as the administrative headquarters.",
+          "Channel Separation: The Nine Degree Channel separates Minicoy island from the main Lakshadweep archipelago."
+        ]
+      },
+      {
+        "title": "Comprehensive Economic Partnership Agreement (CEPA)",
+        "bullets": [
+          "Definition: A comprehensive free trade pact that covers negotiation of trade in services, investment, intellectual property rights, and economic cooperation.",
+          "Scope: Broader than a traditional Free Trade Agreement (FTA) which primarily focuses on reduction of customs duties on goods.",
+          "Significance: Enhances bilateral strategic linkages and market integration between partner nations."
+        ]
+      }
+    ]
   }
 ]

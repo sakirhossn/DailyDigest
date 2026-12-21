@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "PRUDENT",
-    "ACQUIESCE",
-    "TENTATIVE",
     "EXEMPLARY",
     "ENIGMATIC",
     "IMPETUS",
@@ -59,12 +56,12 @@
     "PERSPICACIOUS",
     "TEMERITY",
     "BANAL",
-    "RETICENT"
+    "RETICENT",
+    "ACQUIESCENCE",
+    "BEMUSE",
+    "DELETERIOUS"
   ],
   "idiom": [
-    "Turn over a new leaf",
-    "Keep at arm's length",
-    "Pedal to the metal",
     "Tip of the iceberg",
     "Writing on the wall",
     "On the horizon",
@@ -121,12 +118,12 @@
     "At the drop of a hat",
     "Jump on the bandwagon",
     "Cry over spilled milk",
-    "Cross the Rubicon"
+    "Cross the Rubicon",
+    "To add fuel to the fire",
+    "Between a rock and a hard place",
+    "Cut to the chase"
   ],
   "gk_booster": [
-    "Pradhan Mantri Ujjwala Yojana (PMUY)",
-    "Polavaram Irrigation Project & Godavari River",
-    "Comprehensive Economic Partnership Agreement (CEPA)",
     "Ganga Water Treaty",
     "Sagarmala Programme",
     "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
@@ -183,6 +180,9 @@
     "Contempt of Court: Constitutional Framework",
     "Black Sea and the Montreux Convention of 1936",
     "Aero India & Defence Exhibition Organisation (DEO)",
-    "Dredging Corporation of India (DCI)"
+    "Dredging Corporation of India (DCI)",
+    "Monetary Policy Committee (MPC) in India",
+    "Unified Payments Interface (UPI)",
+    "Lakshadweep Islands Geography"
   ]
 }
