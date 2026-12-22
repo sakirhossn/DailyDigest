@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "EXEMPLARY",
-    "ENIGMATIC",
-    "IMPETUS",
-    "OBVIATE",
-    "RECIPROCITY",
     "PALLIATE",
     "PERTINACIOUS",
     "OSCILLATE",
@@ -59,11 +54,14 @@
     "RETICENT",
     "ACQUIESCENCE",
     "BEMUSE",
-    "DELETERIOUS"
+    "DELETERIOUS",
+    "MANDATORY",
+    "PROLIFERATE",
+    "PRUDENT",
+    "MITIGATE",
+    "LUMBER"
   ],
   "idiom": [
-    "Tip of the iceberg",
-    "Writing on the wall",
     "On the horizon",
     "The acid test",
     "Cut the Gordian knot",
@@ -121,14 +119,11 @@
     "Cross the Rubicon",
     "To add fuel to the fire",
     "Between a rock and a hard place",
-    "Cut to the chase"
+    "Cut to the chase",
+    "Ahead of the curve",
+    "Under the weather"
   ],
   "gk_booster": [
-    "Ganga Water Treaty",
-    "Sagarmala Programme",
-    "Code of Criminal Procedure (CrPC) / Bharatiya Nagarik Suraksha Sanhita (BNSS)",
-    "Health Facility Register (HFR)",
-    "Central Board of Indirect Taxes and Customs (CBIC)",
     "Jojari River & Luni River System",
     "PM e-Drive Scheme",
     "Federal Open Market Committee (FOMC)",
@@ -183,6 +178,11 @@
     "Dredging Corporation of India (DCI)",
     "Monetary Policy Committee (MPC) in India",
     "Unified Payments Interface (UPI)",
-    "Lakshadweep Islands Geography"
+    "Lakshadweep Islands Geography",
+    "Article 115: Supplementary Demands for Grants",
+    "Constitutional Basis of GST in India",
+    "Index of Core Industries (ICI)",
+    "Coal Gasification Technology",
+    "Rare-Earth Elements (REEs)"
   ]
 }

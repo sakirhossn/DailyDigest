@@ -15611,5 +15611,158 @@
         ]
       }
     ]
+  },
+  {
+    "date": "22 December 2026",
+    "vocab_words": [
+      {
+        "word": "MANDATORY",
+        "part_of_speech": "Adjective",
+        "meaning": "Required by law or rules; compulsory.",
+        "synonyms": [
+          "compulsory",
+          "obligatory",
+          "imperative"
+        ],
+        "antonyms": [
+          "optional",
+          "voluntary"
+        ],
+        "example_sentence": "Compliance with the revised tax filing regulations is mandatory for all registered businesses."
+      },
+      {
+        "word": "PROLIFERATE",
+        "part_of_speech": "Verb",
+        "meaning": "To increase rapidly in number; multiply.",
+        "synonyms": [
+          "multiply",
+          "burgeon",
+          "propagate"
+        ],
+        "antonyms": [
+          "decrease",
+          "dwindle",
+          "contract"
+        ],
+        "example_sentence": "New digital payment platforms continue to proliferate across semi-urban markets."
+      },
+      {
+        "word": "PRUDENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Acting with or showing care and thought for the future.",
+        "synonyms": [
+          "judicious",
+          "wise",
+          "circumspect"
+        ],
+        "antonyms": [
+          "reckless",
+          "impulsive",
+          "foolish"
+        ],
+        "example_sentence": "Maintaining adequate fiscal reserves is a prudent strategy during periods of global economic volatility."
+      },
+      {
+        "word": "MITIGATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make less severe, serious, or painful.",
+        "synonyms": [
+          "alleviate",
+          "lessen",
+          "ameliorate"
+        ],
+        "antonyms": [
+          "aggravate",
+          "intensify",
+          "worsen"
+        ],
+        "example_sentence": "Policy interventions were introduced to mitigate the adverse impact of energy price shocks."
+      },
+      {
+        "word": "LUMBER",
+        "part_of_speech": "Verb",
+        "meaning": "To move in a slow, heavy, awkward way.",
+        "synonyms": [
+          "plod",
+          "trudge",
+          "stumble"
+        ],
+        "antonyms": [
+          "glide",
+          "dart",
+          "swiftly move"
+        ],
+        "example_sentence": "Important policy reforms often lumber through bureaucratic approval channels."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Ahead of the curve",
+        "meaning": "More advanced or progressive than competitors or general trends.",
+        "example_sentence": "Adopting automated compliance systems early keeps modern financial institutions ahead of the curve."
+      },
+      {
+        "idiom": "A drop in the ocean",
+        "meaning": "A very small amount compared with what is needed or expected.",
+        "example_sentence": "The initial relief fund was merely a drop in the ocean considering the massive infrastructural damage."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Aspirants must consistently burn the midnight oil to master the vast syllabus for competitive exams."
+      },
+      {
+        "idiom": "Play devil's advocate",
+        "meaning": "To express an opinion that one does not necessarily hold, in order to provoke debate or test arguments.",
+        "example_sentence": "During committee discussions, senior officials played devil's advocate to uncover potential flaws in the proposed trade framework."
+      },
+      {
+        "idiom": "Under the weather",
+        "meaning": "Feeling slightly ill or low in energy.",
+        "example_sentence": "Feeling somewhat under the weather, she decided to catch up on her study notes from home."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Article 115: Supplementary Demands for Grants",
+        "bullets": [
+          "Governs the presentation of supplementary, additional, or excess grants in Parliament.",
+          "Ensures executive accountability when expenditure exceeds the authorized budget allocation.",
+          "Requires parliamentary approval akin to the annual Union Budget process."
+        ]
+      },
+      {
+        "title": "Constitutional Basis of GST in India",
+        "bullets": [
+          "Introduced via the 101st Constitutional Amendment Act, 2016.",
+          "Inserted Article 246A, empowering Parliament and State Legislatures to make laws regarding GST.",
+          "Established the GST Council under Article 279A as a joint forum of the Centre and States."
+        ]
+      },
+      {
+        "title": "Index of Core Industries (ICI)",
+        "bullets": [
+          "Measures output across key infrastructure sectors representing nearly 40% of the Index of Industrial Production (IIP).",
+          "Tracks nine core industries: Refinery Products, Electricity, Steel, Coal, Crude Oil, Natural Gas, Cement, Fertilizers, and sometimes allied sectors.",
+          "Published monthly by the Office of the Economic Adviser, Department for Promotion of Industry and Internal Trade (DPIIT)."
+        ]
+      },
+      {
+        "title": "Coal Gasification Technology",
+        "bullets": [
+          "A thermochemical process turning coal into syngas containing carbon monoxide, hydrogen, and carbon dioxide.",
+          "Considered a cleaner alternative to direct coal burning for power generation and chemical synthesis.",
+          "Aims to reduce India's import dependency on natural gas, methanol, and ammonia."
+        ]
+      },
+      {
+        "title": "Rare-Earth Elements (REEs)",
+        "bullets": [
+          "A set of 17 metallic elements comprising 15 lanthanides plus scandium and yttrium.",
+          "Essential components for high-tech applications, defense systems, electric vehicle motors, and permanent magnets.",
+          "Characterized by complex extraction, refining processes, and geopolitical concentration in supply chains."
+        ]
+      }
+    ]
   }
 ]
