@@ -15764,5 +15764,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "23 December 2026",
+    "vocab_words": [
+      {
+        "word": "PALLIATIVE",
+        "part_of_speech": "Adjective",
+        "meaning": "Serving to relieve or soothe symptoms without curing the underlying cause.",
+        "synonyms": [
+          "alleviative",
+          "soothing",
+          "mitigatory"
+        ],
+        "antonyms": [
+          "aggravating",
+          "exacerbating"
+        ],
+        "example_sentence": "The committee's short-term fiscal measures proved merely palliative rather than a structural remedy for inflation."
+      },
+      {
+        "word": "OBFUSCATE",
+        "part_of_speech": "Verb",
+        "meaning": "To render obscure, unclear, or unintelligible.",
+        "synonyms": [
+          "confuse",
+          "blur",
+          "muddle"
+        ],
+        "antonyms": [
+          "clarify",
+          "illuminate"
+        ],
+        "example_sentence": "The defendant attempted to obfuscate the financial audit by submitting convoluted ledger entries."
+      },
+      {
+        "word": "AUSTERE",
+        "part_of_speech": "Adjective",
+        "meaning": "Severe or strict in manner, attitude, or appearance; lacking luxuries or comforts.",
+        "synonyms": [
+          "ascetic",
+          "spartan",
+          "unadorned"
+        ],
+        "antonyms": [
+          "luxurious",
+          "ornate"
+        ],
+        "example_sentence": "The central bank maintained an austere monetary stance to curb runaway inflationary pressures."
+      },
+      {
+        "word": "SALUBRIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Health-giving; pleasant, wholesome, and beneficial to health.",
+        "synonyms": [
+          "healthful",
+          "beneficial",
+          "wholesome"
+        ],
+        "antonyms": [
+          "pernicious",
+          "unhealthy"
+        ],
+        "example_sentence": "The hill station is renowned for its salubrious climate that attracts tourists year-round."
+      },
+      {
+        "word": "INEQUITY",
+        "part_of_speech": "Noun",
+        "meaning": "Lack of fairness or justice; unfair circumstances or treatment.",
+        "synonyms": [
+          "unfairness",
+          "disparity",
+          "injustice"
+        ],
+        "antonyms": [
+          "fairness",
+          "equity"
+        ],
+        "example_sentence": "Policymakers focused on bridging structural inequities within rural and urban healthcare funding."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "A storm in a teacup",
+        "meaning": "A great fuss or commotion over a trivial matter.",
+        "example_sentence": "The minor discrepancy in the preliminary report turned out to be merely a storm in a teacup."
+      },
+      {
+        "idiom": "To play second fiddle",
+        "meaning": "To hold a subordinate position or play a secondary role to someone else.",
+        "example_sentence": "Regional parties refused to play second fiddle during negotiations for the coalition government."
+      },
+      {
+        "idiom": "A snake in the grass",
+        "meaning": "A treacherous, deceitful person who pretends to be a friend.",
+        "example_sentence": "Investors realized too late that the rogue broker was a snake in the grass who embezzled their deposits."
+      },
+      {
+        "idiom": "To grease someone's palm",
+        "meaning": "To bribe someone in order to secure an unfair advantage or favor.",
+        "example_sentence": "The vigilance bureau arrested the municipal official trying to grease his palm for approving building licenses."
+      },
+      {
+        "idiom": "Through the grapevine",
+        "meaning": "By means of informal gossip, rumor, or word-of-mouth communication.",
+        "example_sentence": "Employees learned about the upcoming corporate restructuring through the office grapevine before any official announcement."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "National Agricultural Cooperative Marketing Federation of India (NAFED)",
+        "bullets": [
+          "Established on October 2, 1958 under the Multi State Cooperative Societies Act.",
+          "Headquartered in New Delhi, India.",
+          "Prime apex organization of marketing cooperatives for agricultural produce in India."
+        ]
+      },
+      {
+        "title": "Central Bureau of Investigation (CBI)",
+        "bullets": [
+          "Established in 1963 by a resolution of the Ministry of Home Affairs, Government of India.",
+          "Derives its power to investigate crimes from the Delhi Special Police Establishment Act, 1946.",
+          "Headquarters: New Delhi, India."
+        ]
+      },
+      {
+        "title": "Insolvency and Bankruptcy Board of India (IBBI)",
+        "bullets": [
+          "Established on October 1, 2016 under the Insolvency and Bankruptcy Code, 2016.",
+          "Headquarters: New Delhi, India.",
+          "Regulator overseeing insolvency proceedings, insolvency professionals, and agencies in India."
+        ]
+      },
+      {
+        "title": "Goods and Services Tax Council (GST Council)",
+        "bullets": [
+          "Constituted under Article 279A of the Indian Constitution, inserted via the 101st Constitutional Amendment Act, 2016.",
+          "Chaired by the Union Finance Minister, with state finance ministers as members.",
+          "Secretariat: New Delhi, India."
+        ]
+      },
+      {
+        "title": "Indo-Myanmar Border and Free Movement Regime (FMR)",
+        "bullets": [
+          "India and Myanmar share an international land boundary of approximately 1,643 kilometers.",
+          "Touches four northeastern Indian states: Arunachal Pradesh, Nagaland, Manipur, and Mizoram.",
+          "Secured strategically by the Assam Rifles, India's oldest paramilitary force."
+        ]
+      }
+    ]
   }
 ]

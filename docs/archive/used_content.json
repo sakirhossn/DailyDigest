@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "PALLIATE",
-    "PERTINACIOUS",
-    "OSCILLATE",
-    "HEDONISTIC",
-    "DEPLORABLE",
     "EXACERBATE",
     "IMPUNITY",
     "DELINEATE",
@@ -59,13 +54,14 @@
     "PROLIFERATE",
     "PRUDENT",
     "MITIGATE",
-    "LUMBER"
+    "LUMBER",
+    "PALLIATIVE",
+    "OBFUSCATE",
+    "AUSTERE",
+    "SALUBRIOUS",
+    "INEQUITY"
   ],
   "idiom": [
-    "On the horizon",
-    "The acid test",
-    "Cut the Gordian knot",
-    "Throw down the gauntlet",
     "Play devil's advocate",
     "A slippery slope",
     "To test the waters",
@@ -121,14 +117,13 @@
     "Between a rock and a hard place",
     "Cut to the chase",
     "Ahead of the curve",
-    "Under the weather"
+    "Under the weather",
+    "A storm in a teacup",
+    "To play second fiddle",
+    "A snake in the grass",
+    "To grease someone's palm"
   ],
   "gk_booster": [
-    "Jojari River & Luni River System",
-    "PM e-Drive Scheme",
-    "Federal Open Market Committee (FOMC)",
-    "Agriculture Census in India",
-    "Liquidity Adjustment Facility (LAF)",
     "Seventh Schedule of the Indian Constitution",
     "Article 169 of the Indian Constitution",
     "International Film Festival of Kerala (IFFK)",
@@ -183,6 +178,11 @@
     "Constitutional Basis of GST in India",
     "Index of Core Industries (ICI)",
     "Coal Gasification Technology",
-    "Rare-Earth Elements (REEs)"
+    "Rare-Earth Elements (REEs)",
+    "National Agricultural Cooperative Marketing Federation of India (NAFED)",
+    "Central Bureau of Investigation (CBI)",
+    "Insolvency and Bankruptcy Board of India (IBBI)",
+    "Goods and Services Tax Council (GST Council)",
+    "Indo-Myanmar Border and Free Movement Regime (FMR)"
   ]
 }
