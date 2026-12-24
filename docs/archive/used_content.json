@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "EXACERBATE",
-    "IMPUNITY",
-    "DELINEATE",
     "PERVASIVE",
     "CACOPHONY",
     "EPHEMERAL",
@@ -59,12 +56,12 @@
     "OBFUSCATE",
     "AUSTERE",
     "SALUBRIOUS",
-    "INEQUITY"
+    "INEQUITY",
+    "EXCULPATE",
+    "GAINSAY",
+    "ESOTERIC"
   ],
   "idiom": [
-    "Play devil's advocate",
-    "A slippery slope",
-    "To test the waters",
     "The lion's share",
     "A drop in the ocean",
     "Turn a blind eye",
@@ -121,13 +118,12 @@
     "A storm in a teacup",
     "To play second fiddle",
     "A snake in the grass",
-    "To grease someone's palm"
+    "To grease someone's palm",
+    "To spill the beans",
+    "To weather the storm",
+    "To bark up the wrong tree"
   ],
   "gk_booster": [
-    "Seventh Schedule of the Indian Constitution",
-    "Article 169 of the Indian Constitution",
-    "International Film Festival of Kerala (IFFK)",
-    "Free Trade Agreements (FTAs) in India",
     "Asian Development Bank (ADB)",
     "Double Taxation Avoidance Agreement (DTAA)",
     "Members of Parliament Local Area Development Scheme (MPLADS)",
@@ -183,6 +179,10 @@
     "Central Bureau of Investigation (CBI)",
     "Insolvency and Bankruptcy Board of India (IBBI)",
     "Goods and Services Tax Council (GST Council)",
-    "Indo-Myanmar Border and Free Movement Regime (FMR)"
+    "Indo-Myanmar Border and Free Movement Regime (FMR)",
+    "National Commission for Minorities (NCM)",
+    "PM Surya Ghar: Muft Bijli Yojana",
+    "Goods and Services Tax (GST) Amendment Bills",
+    "Ministry of Cooperation"
   ]
 }

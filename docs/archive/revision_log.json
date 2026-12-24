@@ -15913,5 +15913,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "24 December 2026",
+    "vocab_words": [
+      {
+        "word": "EXCULPATE",
+        "part_of_speech": "Verb",
+        "meaning": "To clear from alleged fault or guilt; to prove innocent.",
+        "synonyms": [
+          "absolve",
+          "vindicate",
+          "exonerate"
+        ],
+        "antonyms": [
+          "incriminate",
+          "blame",
+          "convict"
+        ],
+        "example_sentence": "The newly discovered forensic evidence served to completely exculpate the accused officer."
+      },
+      {
+        "word": "ALACRITY",
+        "part_of_speech": "Noun",
+        "meaning": "Brisk and cheerful readiness; promptness in response.",
+        "synonyms": [
+          "eagerness",
+          "celerity",
+          "enthusiasm"
+        ],
+        "antonyms": [
+          "apathy",
+          "lethargy",
+          "reluctance"
+        ],
+        "example_sentence": "The administrative staff accepted the new compliance guidelines with admirable alacrity."
+      },
+      {
+        "word": "GAINSAY",
+        "part_of_speech": "Verb",
+        "meaning": "To deny, dispute, or contradict something; to speak against.",
+        "synonyms": [
+          "refute",
+          "controvert",
+          "repudiate"
+        ],
+        "antonyms": [
+          "confirm",
+          "admit",
+          "corroborate"
+        ],
+        "example_sentence": "No expert economist could gainsay the positive impact of declining bank loan write-offs on financial stability."
+      },
+      {
+        "word": "RECALCITRANT",
+        "part_of_speech": "Adjective",
+        "meaning": "Having an uncooperative attitude toward authority or discipline.",
+        "synonyms": [
+          "refractory",
+          "intractable",
+          "obstinate"
+        ],
+        "antonyms": [
+          "compliant",
+          "amenable",
+          "docile"
+        ],
+        "example_sentence": "The tax authorities implemented stricter mechanisms to deal with recalcitrant defaulters."
+      },
+      {
+        "word": "ESOTERIC",
+        "part_of_speech": "Adjective",
+        "meaning": "Understood by or meant for only the select few who have specialized knowledge.",
+        "synonyms": [
+          "arcane",
+          "obscure",
+          "recondite"
+        ],
+        "antonyms": [
+          "exoteric",
+          "common",
+          "familiar"
+        ],
+        "example_sentence": "The auditor deciphered the esoteric financial clauses embedded in the corporate balance sheet."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To spill the beans",
+        "meaning": "To reveal a secret or confidential information prematurely or unintentionally.",
+        "example_sentence": "The junior officer accidentally spilled the beans regarding the upcoming policy overhaul during the briefing."
+      },
+      {
+        "idiom": "A bone of contention",
+        "meaning": "A subject or matter over which there is continuing disagreement or argument.",
+        "example_sentence": "Jurisdictional overlap between municipal and state transport authorities remains a major bone of contention."
+      },
+      {
+        "idiom": "To weather the storm",
+        "meaning": "To survive or successfully endure a period of severe difficulty or crisis.",
+        "example_sentence": "Public sector banks managed to weather the storm of soaring bad loans through timely recapitalization and better recoveries."
+      },
+      {
+        "idiom": "Through the grapevine",
+        "meaning": "By means of informal communication, gossip, or word of mouth.",
+        "example_sentence": "He heard about the impending bureaucratic transfers through the grapevine before official notifications were issued."
+      },
+      {
+        "idiom": "To bark up the wrong tree",
+        "meaning": "To pursue a mistaken line of inquiry or make a completely wrong assumption.",
+        "example_sentence": "Investigators looking into the financial irregularities realized they were barking up the wrong tree when audit trails pointed elsewhere."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "National Commission for Minorities (NCM)",
+        "bullets": [
+          "Statutory body established under the National Commission for Minorities Act, 1992.",
+          "Comprises a Chairperson, a Vice-Chairperson, and five members representing notified minority communities.",
+          "Headquarters is located in New Delhi, functioning under the Union Ministry of Minority Affairs."
+        ]
+      },
+      {
+        "title": "PM Surya Ghar: Muft Bijli Yojana",
+        "bullets": [
+          "Central sector scheme launched to install rooftop solar systems in 1 crore households across India.",
+          "Implemented by the Ministry of New and Renewable Energy (MNRE).",
+          "Provides direct financial subsidies credited directly to consumers' bank accounts to offset installation costs."
+        ]
+      },
+      {
+        "title": "Coal Gasification Technology",
+        "bullets": [
+          "Thermochemical process converting coal, air, and steam into synthesis gas (syngas).",
+          "Syngas is a versatile mixture primarily consisting of hydrogen and carbon monoxide, usable for chemicals and power generation.",
+          "Acts as a cleaner alternative by capturing emissions and reducing India's import dependency on natural gas and petrochemicals."
+        ]
+      },
+      {
+        "title": "Goods and Services Tax (GST) Amendment Bills",
+        "bullets": [
+          "Introduced in Parliament to amend statutes for lowering compliance burdens and rationalizing tax administration.",
+          "Key measures often involve adjusting the composition schemes, prosecution limits, and compounding provisions.",
+          "Governed structurally by recommendations from the constitutional GST Council chaired by the Union Finance Minister."
+        ]
+      },
+      {
+        "title": "Ministry of Cooperation",
+        "bullets": [
+          "Formed in July 2021 with the motto 'Sahakar se Samriddhi' (Prosperity through Cooperation).",
+          "Provides a separate administrative, legal, and policy framework for strengthening cooperative societies across India.",
+          "Currently headed by the Union Minister for Cooperation, Amit Shah."
+        ]
+      }
+    ]
   }
 ]
