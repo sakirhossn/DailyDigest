@@ -16067,5 +16067,156 @@
         ]
       }
     ]
+  },
+  {
+    "date": "25 December 2026",
+    "vocab_words": [
+      {
+        "word": "INCURSION",
+        "part_of_speech": "Noun",
+        "meaning": "A sudden invasion, attack, or encroachment into a territory or domain.",
+        "synonyms": [
+          "intrusion",
+          "invasion",
+          "encroachment"
+        ],
+        "antonyms": [
+          "retreat",
+          "evacuation"
+        ],
+        "example_sentence": "Recent cyber incursions into banking networks forced technical teams to overhaul firewall parameters."
+      },
+      {
+        "word": "PERVASIVE",
+        "part_of_speech": "Adjective",
+        "meaning": "Spreading widely throughout an area or a group of people, especially of an unwelcome influence.",
+        "synonyms": [
+          "ubiquitous",
+          "omnipresent",
+          "widespread"
+        ],
+        "antonyms": [
+          "rare",
+          "limited",
+          "localized"
+        ],
+        "example_sentence": "The pervasive nature of food inflation in rural markets continues to impact household savings."
+      },
+      {
+        "word": "IMPASSE",
+        "part_of_speech": "Noun",
+        "meaning": "A situation in which no progress is possible, especially because of a disagreement.",
+        "synonyms": [
+          "deadlock",
+          "stalemate",
+          "standstill"
+        ],
+        "antonyms": [
+          "breakthrough",
+          "resolution"
+        ],
+        "example_sentence": "The proposed group insolvency framework aims to resolve the legal impasse created by dissenting creditors."
+      },
+      {
+        "word": "RECALCITRANT",
+        "part_of_speech": "Adjective",
+        "meaning": "Having an obstinately uncooperative attitude toward authority or discipline.",
+        "synonyms": [
+          "obstinate",
+          "defiant",
+          "unyielding"
+        ],
+        "antonyms": [
+          "compliant",
+          "docile",
+          "submissive"
+        ],
+        "example_sentence": "Enforcement agencies initiated severe recovery proceedings against recalcitrant tax evaders."
+      },
+      {
+        "word": "PROCLIVITY",
+        "part_of_speech": "Noun",
+        "meaning": "A tendency to choose or do something regularly; an inclination or predisposition.",
+        "synonyms": [
+          "inclination",
+          "propensity",
+          "predisposition"
+        ],
+        "antonyms": [
+          "aversion",
+          "disinclination"
+        ],
+        "example_sentence": "The government's policy displays a strong proclivity toward accelerating indigenous R&D in green technology."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Civil service aspirants often burn the midnight oil during the final months of exam preparation."
+      },
+      {
+        "idiom": "Throw cold water on",
+        "meaning": "To discourage or express disapproval of a plan or idea.",
+        "example_sentence": "The cyber audit threw cold water on the bank's plans to launch the digital portal without rigorous safety checks."
+      },
+      {
+        "idiom": "Steal a march on",
+        "meaning": "To gain an advantage over a competitor by acting secretly or promptly.",
+        "example_sentence": "Domestic automakers hope to steal a march on foreign rivals by investing early in lithium-ion battery technology."
+      },
+      {
+        "idiom": "Turn a blind eye",
+        "meaning": "To deliberately ignore something that you know is wrong or unacceptable.",
+        "example_sentence": "Regulatory bodies cannot turn a blind eye to compliance lapses in data security protocols."
+      },
+      {
+        "idiom": "On the anvil",
+        "meaning": "In the process of being made, planned, or discussed.",
+        "example_sentence": "Crucial reforms in corporate group bankruptcy procedure are currently on the anvil."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), 2005",
+        "bullets": [
+          "Enacted under Article 41 (Right to work) of the Directive Principles of State Policy, guaranteeing at least 100 days of unskilled manual work per rural household.",
+          "Nodal Ministry: Ministry of Rural Development; section 3(4) empowers the Centre to increase employment days during notified natural disasters.",
+          "Wage payments are mandatorily disbursed through Direct Benefit Transfer (DBT) linked with Aadhaar Payments Bridge System (APBS)."
+        ]
+      },
+      {
+        "title": "National Human Rights Commission (NHRC)",
+        "bullets": [
+          "Established as a statutory body on October 12, 1993, under the Protection of Human Rights Act (PHRA), 1993 (amended in 2019).",
+          "Comprises a Chairperson (retired Chief Justice of India or Judge of the Supreme Court) and members appointed by the President on recommendations of a 6-member committee.",
+          "Possesses powers of a Civil Court trying a suit under the Code of Civil Procedure, 1908, but its recommendations are advisory in nature."
+        ]
+      },
+      {
+        "title": "Trinidad and Tobago: Key Geographic & Political Trivia",
+        "bullets": [
+          "Archipelagic nation situated in the southern Caribbean Sea, located just off the northeastern coast of Venezuela.",
+          "Capital: Port of Spain; Currency: Trinidad and Tobago Dollar (TTD).",
+          "Famous for the Pitch Lake (the world's largest natural deposit of asphalt) and its rich oil and natural gas export economy."
+        ]
+      },
+      {
+        "title": "Indian Computer Emergency Response Team (CERT-In)",
+        "bullets": [
+          "Established in 2004 under Section 70B of the Information Technology Act, 2000, functioning under the Ministry of Electronics and Information Technology (MeitY).",
+          "Designated national nodal agency for responding to computer security incidents, threat collection, analysis, and issuing cyber advisories.",
+          "Mandates all organizations to report cyber security incidents to CERT-In within 6 hours of detection."
+        ]
+      },
+      {
+        "title": "Centre for Economics and Business Research (Cebr)",
+        "bullets": [
+          "Leading independent UK-based economic consultancy founded in 1993 by Douglas McWilliams.",
+          "Publishes the annual World Economic League Table (WELT), which tracks macroeconomic indicators and projects global long-term growth trends.",
+          "Headquartered in London, United Kingdom."
+        ]
+      }
+    ]
   }
 ]
