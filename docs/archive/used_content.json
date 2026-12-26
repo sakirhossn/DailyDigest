@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "GREGARIOUS",
-    "SPURIOUS",
-    "ABERRATION",
-    "FASTIDIOUS",
     "IMPUGN",
     "TENABLE",
     "AMELIORATE",
@@ -59,12 +55,13 @@
     "ESOTERIC",
     "INCURSION",
     "IMPASSE",
-    "PROCLIVITY"
+    "PROCLIVITY",
+    "CENSURE",
+    "EXPEDITE",
+    "PERTINENT",
+    "UBIQUITOUS"
   ],
   "idiom": [
-    "Cut corners",
-    "Add fuel to the fire",
-    "The tip of the iceberg",
     "Beat around the bush",
     "At loggerheads",
     "Off the beaten track",
@@ -121,13 +118,12 @@
     "To bark up the wrong tree",
     "Throw cold water on",
     "Steal a march on",
-    "On the anvil"
+    "On the anvil",
+    "Call it a day",
+    "Read between the lines",
+    "Through thick and thin"
   ],
   "gk_booster": [
-    "Jamnagar Refinery Complex",
-    "South Central Railway (SCR)",
-    "Project Elephant",
-    "Srisailam Temple & Geography",
     "Jawahar Navodaya Vidyalayas (JNVs)",
     "Consumer Price Index (CPI) in India",
     "Fiscal Responsibility and Budget Management (FRBM) Act, 2003",
@@ -183,6 +179,10 @@
     "National Human Rights Commission (NHRC)",
     "Trinidad and Tobago: Key Geographic & Political Trivia",
     "Indian Computer Emergency Response Team (CERT-In)",
-    "Centre for Economics and Business Research (Cebr)"
+    "Centre for Economics and Business Research (Cebr)",
+    "Securities and Exchange Board of India (SEBI)",
+    "Oil Marketing Companies (OMCs) in India",
+    "Current Account Deficit (CAD) & External Sector",
+    "Ministry of New and Renewable Energy (MNRE)"
   ]
 }

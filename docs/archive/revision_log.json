@@ -16218,5 +16218,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "26 December 2026",
+    "vocab_words": [
+      {
+        "word": "AMELIORATE",
+        "part_of_speech": "Verb",
+        "meaning": "To make something bad or unsatisfactory better.",
+        "synonyms": [
+          "improve",
+          "enhance",
+          "ameliorate"
+        ],
+        "antonyms": [
+          "worsen",
+          "aggravate",
+          "deteriorate"
+        ],
+        "example_sentence": "The new financial reforms are expected to ameliorate the liquidity crunch in the banking sector."
+      },
+      {
+        "word": "CENSURE",
+        "part_of_speech": "Verb",
+        "meaning": "To express severe formal disapproval of someone or something.",
+        "synonyms": [
+          "condemn",
+          "rebuke",
+          "reprimand"
+        ],
+        "antonyms": [
+          "praise",
+          "commend",
+          "endorse"
+        ],
+        "example_sentence": "The regulatory authority chose to censure the firm for failing to disclose material financial risks."
+      },
+      {
+        "word": "EXPEDITE",
+        "part_of_speech": "Verb",
+        "meaning": "To make an action or process happen sooner or be accomplished more quickly.",
+        "synonyms": [
+          "accelerate",
+          "speed up",
+          "quickening"
+        ],
+        "antonyms": [
+          "delay",
+          "hinder",
+          "slow down"
+        ],
+        "example_sentence": "The government has taken steps to expedite infrastructure project clearances across various states."
+      },
+      {
+        "word": "PERTINENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Relevant or applicable to a particular matter; apposite.",
+        "synonyms": [
+          "relevant",
+          "germane",
+          "apposite"
+        ],
+        "antonyms": [
+          "irrelevant",
+          "extraneous",
+          "unrelated"
+        ],
+        "example_sentence": "The advocate submitted pertinent documents to support the constitutional validity of the enactment."
+      },
+      {
+        "word": "UBIQUITOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Present, appearing, or found everywhere.",
+        "synonyms": [
+          "omnipresent",
+          "universal",
+          "pervasive"
+        ],
+        "antonyms": [
+          "rare",
+          "scarce",
+          "infrequent"
+        ],
+        "example_sentence": "Digital payment gateways have become ubiquitous in daily retail transactions across India."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Break the ice",
+        "meaning": "To do or say something to relieve tension or get a conversation started in a social or professional setting.",
+        "example_sentence": "The chairperson cracked a lighthearted joke at the beginning of the board meeting to break the ice."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Aspirants preparing for competitive exams often burn the midnight oil to master complex subjects."
+      },
+      {
+        "idiom": "Call it a day",
+        "meaning": "To stop working on something or conclude an activity for the time being.",
+        "example_sentence": "After reviewing the fiscal deficit data for hours, the committee decided to call it a day."
+      },
+      {
+        "idiom": "Read between the lines",
+        "meaning": "To understand the hidden meaning or underlying intent of something written or spoken rather than taking it at face value.",
+        "example_sentence": "Economists had to read between the lines of the central bank's monetary policy statement to gauge future interest rate cuts."
+      },
+      {
+        "idiom": "Through thick and thin",
+        "meaning": "Under all circumstances, no matter how difficult or challenging the situation may be.",
+        "example_sentence": "Public sector banks have supported domestic credit growth through thick and thin economic cycles."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Securities and Exchange Board of India (SEBI)",
+        "bullets": [
+          "Established on April 12, 1992, under the SEBI Act, 1992.",
+          "Headquarters is located in Mumbai, Maharashtra.",
+          "Functions as the statutory regulatory body protecting investor interests in securities markets."
+        ]
+      },
+      {
+        "title": "Goods and Services Tax Council (GST Council)",
+        "bullets": [
+          "Constituted under Article 279A of the Indian Constitution, added via the 101st Amendment Act, 2016.",
+          "Chaired by the Union Minister of Finance, with State Finance Ministers as members.",
+          "Acts as a federal forum to make recommendations on GST rates, exemptions, and thresholds."
+        ]
+      },
+      {
+        "title": "Oil Marketing Companies (OMCs) in India",
+        "bullets": [
+          "Dominated by three major public sector enterprises: Indian Oil Corporation, BPCL, and HPCL.",
+          "Responsible for refining crude petroleum and distributing petroleum products across retail networks.",
+          "Regulated under the administrative control of the Ministry of Petroleum and Natural Gas."
+        ]
+      },
+      {
+        "title": "Current Account Deficit (CAD) & External Sector",
+        "bullets": [
+          "Measures the difference between a nation's savings and its investment, reflecting net trade in goods and services.",
+          "Comprises merchandise trade, services trade, investment income, and unilateral transfers.",
+          "Monitored closely by the Reserve Bank of India to manage foreign exchange reserves and currency stability."
+        ]
+      },
+      {
+        "title": "Ministry of New and Renewable Energy (MNRE)",
+        "bullets": [
+          "The nodal ministry at the central level for all matters relating to new and renewable energy in India.",
+          "Spearheads national missions like solar rooftop expansions and green hydrogen initiatives.",
+          "Headquarters: New Delhi."
+        ]
+      }
+    ]
   }
 ]
