@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "IMPUGN",
-    "TENABLE",
-    "AMELIORATE",
     "SAGACIOUS",
     "ALACRITY",
     "TENUOUS",
@@ -59,10 +56,12 @@
     "CENSURE",
     "EXPEDITE",
     "PERTINENT",
-    "UBIQUITOUS"
+    "UBIQUITOUS",
+    "ENERVATE",
+    "TACITURN",
+    "INCHOATE"
   ],
   "idiom": [
-    "Beat around the bush",
     "At loggerheads",
     "Off the beaten track",
     "To bear the brunt",
@@ -121,13 +120,10 @@
     "On the anvil",
     "Call it a day",
     "Read between the lines",
-    "Through thick and thin"
+    "Through thick and thin",
+    "Play devil's advocate"
   ],
   "gk_booster": [
-    "Jawahar Navodaya Vidyalayas (JNVs)",
-    "Consumer Price Index (CPI) in India",
-    "Fiscal Responsibility and Budget Management (FRBM) Act, 2003",
-    "CSIR-National Geophysical Research Institute (CSIR-NGRI)",
     "Red Gram / Tur (Pigeon Pea) Cultivation in India",
     "Food Safety and Standards Authority of India (FSSAI)",
     "Wholesale Price Index (WPI) in India",
@@ -183,6 +179,10 @@
     "Securities and Exchange Board of India (SEBI)",
     "Oil Marketing Companies (OMCs) in India",
     "Current Account Deficit (CAD) & External Sector",
-    "Ministry of New and Renewable Energy (MNRE)"
+    "Ministry of New and Renewable Energy (MNRE)",
+    "Directorate General of Mines Safety (DGMS)",
+    "Land Ports Authority of India (LPAI)",
+    "LiDAR (Light Detection and Ranging) Technology",
+    "SVAMITVA Scheme"
   ]
 }

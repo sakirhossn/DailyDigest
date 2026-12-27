@@ -16372,5 +16372,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "27 December 2026",
+    "vocab_words": [
+      {
+        "word": "ENERVATE",
+        "part_of_speech": "Verb",
+        "meaning": "To cause someone or something to feel drained of energy or vitality; weaken.",
+        "synonyms": [
+          "debilitate",
+          "exhaust",
+          "fatigue"
+        ],
+        "antonyms": [
+          "invigorate",
+          "energize"
+        ],
+        "example_sentence": "Protracted administrative delays can enervate the operational efficiency of regulatory enforcement agencies."
+      },
+      {
+        "word": "TACITURN",
+        "part_of_speech": "Adjective",
+        "meaning": "Reserved or uncommunicative in speech; saying little.",
+        "synonyms": [
+          "reticent",
+          "uncommunicative",
+          "reserved"
+        ],
+        "antonyms": [
+          "loquacious",
+          "talkative"
+        ],
+        "example_sentence": "The committee chairman remained taciturn regarding the preliminary findings of the industrial safety probe."
+      },
+      {
+        "word": "CAPRICIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Given to sudden and unaccountable changes of mood or behavior; unpredictable.",
+        "synonyms": [
+          "fickle",
+          "mercurial",
+          "volatile"
+        ],
+        "antonyms": [
+          "stable",
+          "consistent"
+        ],
+        "example_sentence": "Capricious weather patterns across agricultural belts have intensified seasonal vegetable price volatility."
+      },
+      {
+        "word": "SAGACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Having or showing keen mental discernment and good judgment; shrewd.",
+        "synonyms": [
+          "astute",
+          "discerning",
+          "prudent"
+        ],
+        "antonyms": [
+          "foolish",
+          "naive"
+        ],
+        "example_sentence": "A sagacious central banker adjusts liquidity buffers well before core inflation expectations become unanchored."
+      },
+      {
+        "word": "INCHOATE",
+        "part_of_speech": "Adjective",
+        "meaning": "Just begun and so not fully formed or developed; rudimentary.",
+        "synonyms": [
+          "embryonic",
+          "nascent",
+          "rudimentary"
+        ],
+        "antonyms": [
+          "mature",
+          "developed"
+        ],
+        "example_sentence": "The nation's domestic supply chain for high-precision drone avionics remains in an inchoate stage."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "The parliamentary drafting team had to burn the midnight oil to submit the statutory review before the session ended."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To decide to do something difficult or unpleasant that has been avoided.",
+        "example_sentence": "The government must bite the bullet and accelerate regulatory vacancies to maintain safety audits across national mines."
+      },
+      {
+        "idiom": "Break the ice",
+        "meaning": "To do or say something that relieves tension or gets conversation started in a formal setting.",
+        "example_sentence": "The bilateral dialogue on geospatial data exchange helped break the ice between the two ministries."
+      },
+      {
+        "idiom": "Leave no stone unturned",
+        "meaning": "To do everything possible in order to achieve or find something.",
+        "example_sentence": "Forensic rescue teams left no stone unturned to identify underground vulnerabilities following the blast."
+      },
+      {
+        "idiom": "Play devil's advocate",
+        "meaning": "To argue against an idea solely for the sake of exploring its weaknesses or generating debate.",
+        "example_sentence": "During the macroeconomic review, one member played devil's advocate to test the resilience of the growth forecasts."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Directorate General of Mines Safety (DGMS)",
+        "bullets": [
+          "Statutory regulatory agency under the Ministry of Labour and Employment, Government of India.",
+          "Headquartered in Dhanbad (Jharkhand), known as the Coal Capital of India.",
+          "Administers safety provisions under the Mines Act of 1952, Coal Mines Regulations, and Metalliferous Mines Regulations."
+        ]
+      },
+      {
+        "title": "Land Ports Authority of India (LPAI)",
+        "bullets": [
+          "Established under the Land Ports Authority of India Act, 2010, functioning under the Ministry of Home Affairs.",
+          "Responsible for building and managing Integrated Check Posts (ICPs) along India\u2019s international land borders.",
+          "Petrapole ICP (West Bengal), situated opposite Benapole (Bangladesh), is the busiest land port managed by LPAI."
+        ]
+      },
+      {
+        "title": "Consumer Price Index (CPI) in India",
+        "bullets": [
+          "CPI (Combined) is published every month by the National Statistics Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI).",
+          "The current base year for all-India CPI series is 2012 = 100.",
+          "Food and beverages carry the highest weighting (approximately 45.86%) in the CPI (Combined) basket."
+        ]
+      },
+      {
+        "title": "LiDAR (Light Detection and Ranging) Technology",
+        "bullets": [
+          "Remote sensing method that uses pulsed laser light to measure variable distances to the Earth to generate precise 3D elevation models.",
+          "Widely deployed in topographic mapping, highway infrastructure surveys, and cadastral mapping under India's SVAMITVA scheme.",
+          "Comprises four primary components: laser source, scanner/photodetector, GPS receiver, and Inertial Measurement Unit (IMU)."
+        ]
+      },
+      {
+        "title": "SVAMITVA Scheme",
+        "bullets": [
+          "Central Sector Scheme launched by Prime Minister Narendra Modi on National Panchayati Raj Day (April 24, 2020).",
+          "Nodal Ministry: Ministry of Panchayati Raj; Survey of India acts as the technology partner for drone-based mapping.",
+          "Aims to provide an integrated property validation solution for rural India through the issuance of 'Property Cards' to village household owners."
+        ]
+      }
+    ]
   }
 ]
