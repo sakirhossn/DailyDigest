@@ -1,6 +1,5 @@
 {
   "vocab": [
-    "SAGACIOUS",
     "ALACRITY",
     "TENUOUS",
     "EQUANIMITY",
@@ -59,10 +58,10 @@
     "UBIQUITOUS",
     "ENERVATE",
     "TACITURN",
-    "INCHOATE"
+    "INCHOATE",
+    "AMELIORATE"
   ],
   "idiom": [
-    "At loggerheads",
     "Off the beaten track",
     "To bear the brunt",
     "Pass the buck",
@@ -121,14 +120,10 @@
     "Call it a day",
     "Read between the lines",
     "Through thick and thin",
-    "Play devil's advocate"
+    "Play devil's advocate",
+    "Turn the tables"
   ],
   "gk_booster": [
-    "Red Gram / Tur (Pigeon Pea) Cultivation in India",
-    "Food Safety and Standards Authority of India (FSSAI)",
-    "Wholesale Price Index (WPI) in India",
-    "Raniganj Coalfield & Directorate General of Mines Safety (DGMS)",
-    "J. Chokka Rao Devadula Lift Irrigation Scheme",
     "Indian Council of Agricultural Research (ICAR)",
     "Kuttanad Region & Below Sea-Level Farming",
     "Purchasing Managers' Index (PMI)",
@@ -183,6 +178,11 @@
     "Directorate General of Mines Safety (DGMS)",
     "Land Ports Authority of India (LPAI)",
     "LiDAR (Light Detection and Ranging) Technology",
-    "SVAMITVA Scheme"
+    "SVAMITVA Scheme",
+    "Petrapole-Benapole Integrated Check Post (ICP)",
+    "Pradhan Mantri Rashtriya Bal Puraskar (PMRBP)",
+    "Mekedatu Balancing Reservoir Project & Cauvery River",
+    "Tax Deducted at Source (TDS) Framework in India",
+    "Saraswat Cooperative Bank"
   ]
 }

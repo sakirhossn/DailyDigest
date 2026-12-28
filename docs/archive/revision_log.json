@@ -16521,5 +16521,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "28 December 2026",
+    "vocab_words": [
+      {
+        "word": "Recalcitrant",
+        "part_of_speech": "Adjective",
+        "meaning": "Having an obstinately uncooperative attitude toward authority or discipline.",
+        "synonyms": [
+          "obstinate",
+          "refractory",
+          "unyielding"
+        ],
+        "antonyms": [
+          "compliant",
+          "tractable"
+        ],
+        "example_sentence": "The committee criticized the recalcitrant firm for failing to adhere to mandatory environmental compliance standards."
+      },
+      {
+        "word": "Cogent",
+        "part_of_speech": "Adjective",
+        "meaning": "Clear, logical, and convincing to the intellect.",
+        "synonyms": [
+          "compelling",
+          "persuasive",
+          "lucid"
+        ],
+        "antonyms": [
+          "unconvincing",
+          "specious"
+        ],
+        "example_sentence": "The trade representative presented a cogent argument for tariff reductions during bilateral FTA negotiations."
+      },
+      {
+        "word": "Ameliorate",
+        "part_of_speech": "Verb",
+        "meaning": "To make a bad or unsatisfactory situation better.",
+        "synonyms": [
+          "enhance",
+          "alleviate",
+          "mitigate"
+        ],
+        "antonyms": [
+          "aggravate",
+          "worsen"
+        ],
+        "example_sentence": "Targeted budgetary allocations aim to ameliorate living conditions in economically vulnerable rural areas."
+      },
+      {
+        "word": "Pugnacious",
+        "part_of_speech": "Adjective",
+        "meaning": "Eager or quick to argue, quarrel, or fight.",
+        "synonyms": [
+          "belligerent",
+          "combative",
+          "quarrelsome"
+        ],
+        "antonyms": [
+          "peaceful",
+          "conciliatory"
+        ],
+        "example_sentence": "The state adopted a pugnacious stance during inter-state river water dispute negotiations."
+      },
+      {
+        "word": "Equanimity",
+        "part_of_speech": "Noun",
+        "meaning": "Mental calmness and composure, especially in a difficult situation.",
+        "synonyms": [
+          "serenity",
+          "poise",
+          "aplomb"
+        ],
+        "antonyms": [
+          "agitation",
+          "anxiety"
+        ],
+        "example_sentence": "Central bank governors must handle volatile economic cycles with professional equanimity."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Turn the tables",
+        "meaning": "To reverse a situation so as to gain a decisive advantage over a rival.",
+        "example_sentence": "With a strong export growth strategy, domestic manufacturers hope to turn the tables on foreign importers."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To study or work late into the night.",
+        "example_sentence": "Ministry officials are burning the midnight oil to finalize key tax proposals before the annual budget presentation."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To face a difficult or unpleasant situation with courage and resolve.",
+        "example_sentence": "The industry must bite the bullet and invest in domestic high-tech component manufacturing despite high initial costs."
+      },
+      {
+        "idiom": "Hit the nail on the head",
+        "meaning": "To describe exactly a situation or problem.",
+        "example_sentence": "The parliamentary report hit the nail on the head by identifying structural bottlenecks in cross-border trade flow."
+      },
+      {
+        "idiom": "Through the grapevine",
+        "meaning": "To learn about information via informal gossip or unconfirmed reports.",
+        "example_sentence": "Traders heard through the grapevine that import tariffs on vital electronics raw materials might be reduced."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Petrapole-Benapole Integrated Check Post (ICP)",
+        "bullets": [
+          "Located in the North 24 Parganas district of West Bengal, serving as the primary land customs station between India and Bangladesh.",
+          "Operationalized under the Land Ports Authority of India (LPAI) Act, 2010.",
+          "Handles over 30% of total bilateral trade volume between India and Bangladesh."
+        ]
+      },
+      {
+        "title": "Pradhan Mantri Rashtriya Bal Puraskar (PMRBP)",
+        "bullets": [
+          "Instituted by the Ministry of Women and Child Development to recognize exceptional abilities and outstanding achievement among children aged 5 to 18.",
+          "Conferred under six categories: Bravery, Culture, Innovation, Scholastic, Social Service, and Sports.",
+          "Prizes are presented annually by the President of India at Rashtrapati Bhavan."
+        ]
+      },
+      {
+        "title": "Mekedatu Balancing Reservoir Project & Cauvery River",
+        "bullets": [
+          "Mekedatu (meaning 'goat's leap') is located at the confluence of the Cauvery and its tributary, the Arkavathi River, in Karnataka.",
+          "Cauvery River originates at Talakaveri in the Brahmagiri Range of the Western Ghats in Karnataka.",
+          "Major tributaries of Cauvery include Harangi, Hemavati, Arkavathi, Kabini, Bhavani, Lakshmana Tirtha, and Noyyal."
+        ]
+      },
+      {
+        "title": "Tax Deducted at Source (TDS) Framework in India",
+        "bullets": [
+          "Governed by the provisions of Chapter XVII-B of the Income Tax Act, 1961.",
+          "Requires the payer (deductor) to deduct a prescribed percentage of tax before making specified payments (such as salary, rent, commission, or professional fees) to the payee (deductee).",
+          "Managed digitally through the TRACES portal operated by the Income Tax Department."
+        ]
+      },
+      {
+        "title": "Saraswat Cooperative Bank",
+        "bullets": [
+          "Headquartered in Mumbai, Maharashtra; established in 1918 as Saraswat Co-operative Banking Society.",
+          "Holds the distinction of being the largest Urban Cooperative Bank (UCB) in India by total business and asset size.",
+          "Regulated by the Reserve Bank of India under the Banking Regulation Act, 1949 (As Applicable to Co-operative Societies)."
+        ]
+      }
+    ]
   }
 ]
