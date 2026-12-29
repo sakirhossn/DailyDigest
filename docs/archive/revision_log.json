@@ -16670,5 +16670,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "29 December 2026",
+    "vocab_words": [
+      {
+        "word": "Paucity",
+        "part_of_speech": "Noun",
+        "meaning": "The presence of something in only small or insufficient quantities or amounts; scarcity.",
+        "synonyms": [
+          "scarcity",
+          "dearth",
+          "shortage"
+        ],
+        "antonyms": [
+          "abundance",
+          "surplus",
+          "plenty"
+        ],
+        "example_sentence": "A severe paucity of rainfall during the monsoon season led to acute water stress across agricultural regions."
+      },
+      {
+        "word": "Alacrity",
+        "part_of_speech": "Noun",
+        "meaning": "Brisk and cheerful readiness or promptness in response.",
+        "synonyms": [
+          "eagerness",
+          "promptness",
+          "celerity"
+        ],
+        "antonyms": [
+          "apathy",
+          "reluctance",
+          "sluggishness"
+        ],
+        "example_sentence": "The administrative machinery executed the relief measures with remarkable alacrity."
+      },
+      {
+        "word": "Mollify",
+        "part_of_speech": "Verb",
+        "meaning": "To appease the anger or anxiety of someone; to reduce the severity of something.",
+        "synonyms": [
+          "pacify",
+          "appease",
+          "placate"
+        ],
+        "antonyms": [
+          "provoke",
+          "exasperate",
+          "agitate"
+        ],
+        "example_sentence": "The government introduced targeted welfare packages to mollify discontent among vulnerable households."
+      },
+      {
+        "word": "Pervasive",
+        "part_of_speech": "Adjective",
+        "meaning": "Spreading widely throughout an area or a group of people, especially an unwelcome influence or physical effect.",
+        "synonyms": [
+          "ubiquitous",
+          "omnipresent",
+          "widespread"
+        ],
+        "antonyms": [
+          "localized",
+          "limited",
+          "rare"
+        ],
+        "example_sentence": "The pervasive nature of regulatory compliance hurdles continues to complicate cross-border business operations."
+      },
+      {
+        "word": "Vellicate",
+        "part_of_speech": "Verb",
+        "meaning": "To twitch or cause to twitch; to stimulate or affect sharply.",
+        "synonyms": [
+          "twitch",
+          "palpitate",
+          "convulse"
+        ],
+        "antonyms": [
+          "stablize",
+          "calm",
+          "steady"
+        ],
+        "example_sentence": "Financial markets began to vellicate nervously in response to volatile industrial output figures."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To hit the nail on the head",
+        "meaning": "To find exactly the right answer or describe a situation accurately.",
+        "example_sentence": "The McKinsey report hit the nail on the head regarding the need for tax simplification to attract foreign capital."
+      },
+      {
+        "idiom": "A blessing in disguise",
+        "meaning": "Something that seems bad or unlucky at first, but results in something good happening later.",
+        "example_sentence": "The stringent export compliance norms proved to be a blessing in disguise by forcing firms to upgrade product quality standards."
+      },
+      {
+        "idiom": "Beat around the bush",
+        "meaning": "To avoid speaking directly about a subject or to stall before getting to the main point.",
+        "example_sentence": "Instead of beating around the bush, the regulatory authority clearly outlined the compliance violations."
+      },
+      {
+        "idiom": "Spill the beans",
+        "meaning": "To disclose a secret or confidential information prematurely.",
+        "example_sentence": "Court documents spilled the beans regarding internal safety compromises within prominent artificial intelligence laboratories."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Economists and policy researchers burned the midnight oil to finalize the pre-budget analytical reports."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Index of Industrial Production (IIP)",
+        "bullets": [
+          "Measures short-term changes in the volume of production of industrial products in an economy during a given period.",
+          "Calculated and published monthly by the National Statistical Office (NSO), Ministry of Statistics and Programme Implementation.",
+          "Comprises eight core industries along with manufacturing, mining, and electricity sectors."
+        ]
+      },
+      {
+        "title": "National Institute of Public Finance and Policy (NIPFP)",
+        "bullets": [
+          "An autonomous research institute registered under the Societies Registration Act, established in 1976.",
+          "Headquartered in New Delhi, functioning as a premier think tank for public finance and economic policy.",
+          "Financed jointly by the Ministry of Finance, Planning Commission, and several state governments."
+        ]
+      },
+      {
+        "title": "Indian Computer Emergency Response Team (CERT-In)",
+        "bullets": [
+          "Operationalized in 2004 under the Information Technology (IT) Act, 2000.",
+          "Functions as the national nodal agency for dealing with cybersecurity threats like hacking and phishing.",
+          "Operates under the administrative control of the Ministry of Electronics and Information Technology (MeitY)."
+        ]
+      },
+      {
+        "title": "Foreign Exchange Management Act (FEMA), 1999",
+        "bullets": [
+          "Enacted to consolidate and amend the law relating to foreign exchange with the objective of facilitating external trade and payments.",
+          "Replaced the archaic Foreign Exchange Regulation Act (FERA) of 1973.",
+          "Administered by the Reserve Bank of India for regulatory matters and the Enforcement Directorate for enforcement."
+        ]
+      },
+      {
+        "title": "Competition Commission of India (CCI)",
+        "bullets": [
+          "Established in March 2009 under the Competition Act, 2002, replacing the Monopolies and Restrictive Trade Practices Act.",
+          "Headquartered in New Delhi, consisting of a chairperson and six members appointed by the Central Government.",
+          "Mandated to eliminate practices having adverse effect on competition, promote fair competition, and protect consumer interests."
+        ]
+      }
+    ]
   }
 ]
