@@ -16824,5 +16824,159 @@
         ]
       }
     ]
+  },
+  {
+    "date": "30 December 2026",
+    "vocab_words": [
+      {
+        "word": "EPHEMERAL",
+        "part_of_speech": "Adjective",
+        "meaning": "Lasting for a very short time; transient.",
+        "synonyms": [
+          "transitory",
+          "fleeting",
+          "evanescent"
+        ],
+        "antonyms": [
+          "permanent",
+          "enduring",
+          "perennial"
+        ],
+        "example_sentence": "The stock market rally proved to be ephemeral as global inflation fears resurfaced."
+      },
+      {
+        "word": "CACOPHONY",
+        "part_of_speech": "Noun",
+        "meaning": "A harsh, discordant mixture of sounds.",
+        "synonyms": [
+          "din",
+          "clamor",
+          "discord"
+        ],
+        "antonyms": [
+          "harmony",
+          "silence",
+          "euphony"
+        ],
+        "example_sentence": "The cacophony inside the parliamentary chamber drowned out the speaker's closing remarks."
+      },
+      {
+        "word": "TENACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Tending to keep a firm hold of something; clinging persistently.",
+        "synonyms": [
+          "resolute",
+          "persistent",
+          "dogged"
+        ],
+        "antonyms": [
+          "yielding",
+          "unsteadfast",
+          "docile"
+        ],
+        "example_sentence": "Her tenacious pursuit of research excellence earned her international acclaim."
+      },
+      {
+        "word": "SPURIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Not being what it purports to be; false or fake.",
+        "synonyms": [
+          "bogus",
+          "fraudulent",
+          "counterfeit"
+        ],
+        "antonyms": [
+          "authentic",
+          "genuine",
+          "legitimate"
+        ],
+        "example_sentence": "The cyber cell traced the source of the spurious text messages warning of banking shutdowns."
+      },
+      {
+        "word": "GREGARIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Fond of company; sociable.",
+        "synonyms": [
+          "sociable",
+          "outgoing",
+          "convivial"
+        ],
+        "antonyms": [
+          "introverted",
+          "reclusive",
+          "antisocial"
+        ],
+        "example_sentence": "Literary festivals provide a vibrant platform for gregarious authors to share ideas with global audiences."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "A blessing in disguise",
+        "meaning": "An apparent misfortune that eventually results in something good happening.",
+        "example_sentence": "Missing the early morning train proved to be a blessing in disguise because it saved him from getting stuck in a massive traffic accident."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Competitive exam aspirants often have to burn the midnight oil to cover vast current affairs syllabi."
+      },
+      {
+        "idiom": "Miss the boat",
+        "meaning": "To miss an opportunity; to be too slow to take advantage of a chance.",
+        "example_sentence": "Investors who failed to diversify their portfolios early on missed the boat during the tech boom."
+      },
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To force yourself to do something difficult or unpleasant, or to be brave in a difficult situation.",
+        "example_sentence": "The central bank had to bite the bullet and implement stringent curbs to rein in cyber payment frauds."
+      },
+      {
+        "idiom": "Barking up the wrong tree",
+        "meaning": "Looking in the wrong place or accusing the wrong person.",
+        "example_sentence": "Blaming the administrative staff for data breaches is barking up the wrong tree when vulnerabilities lie in legacy software."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Adjournment Sine Die in Indian Parliament",
+        "bullets": [
+          "Signifies termination of a parliamentary sitting for an indefinite period.",
+          "The power to adjourn sine die rests exclusively with the Presiding Officer (Speaker of Lok Sabha or Chairman of Rajya Sabha).",
+          "Distinct from 'prorogation', which terminates a session of the House upon recommendation by the President."
+        ]
+      },
+      {
+        "title": "Rule 267 of Rajya Sabha Rules",
+        "bullets": [
+          "Permits suspension of listed business to debate matters of urgent national importance.",
+          "Requires written notice and explicit consent from the Chairman of the Rajya Sabha.",
+          "Serves as an extraordinary mechanism distinct from standard zero-hour or question-hour protocols."
+        ]
+      },
+      {
+        "title": "ICAR-National Institute of High Security Animal Diseases (NIHSAD)",
+        "bullets": [
+          "Premier research institution based in Bhopal, Madhya Pradesh.",
+          "Operates under the Indian Council of Agricultural Research (ICAR).",
+          "Acts as the national reference laboratory for diagnosing dangerous epizootics like Avian Influenza (H5N1)."
+        ]
+      },
+      {
+        "title": "Payment and Settlement Systems Act, 2007",
+        "bullets": [
+          "Legislative framework that empowers the Reserve Bank of India to regulate and supervise payment systems in India.",
+          "Authorizes RBI to set up and operate domestic settlement networks and penalize fraudulent transactions.",
+          "Crucial for ensuring safety and efficiency in digital transactions across commercial banks."
+        ]
+      },
+      {
+        "title": "Indian Bureau of Mines (IBM)",
+        "bullets": [
+          "Multi-disciplinary government organization under the Ministry of Mines.",
+          "Established in March 1948 with headquarters located in Nagpur, Maharashtra.",
+          "Responsible for inspection of mines, studying mining economics, and enforcing mineral conservation regulations."
+        ]
+      }
+    ]
   }
 ]

@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "SURREPTITIOUS",
-    "RECALCITRANT",
-    "INTREPID",
-    "OBDURATE",
-    "PELLUCID",
     "TRUNCATE",
     "INVEIGH",
     "ACERBIC",
@@ -59,10 +54,14 @@
     "PAUCITY",
     "MOLLIFY",
     "PERVASIVE",
-    "VELLICATE"
+    "VELLICATE",
+    "EPHEMERAL",
+    "CACOPHONY",
+    "TENACIOUS",
+    "SPURIOUS",
+    "GREGARIOUS"
   ],
   "idiom": [
-    "Pass the buck",
     "Burn the midnight oil",
     "A blessing in disguise",
     "Spick and span",
@@ -121,14 +120,10 @@
     "Play devil's advocate",
     "Turn the tables",
     "To hit the nail on the head",
-    "Beat around the bush"
+    "Beat around the bush",
+    "Miss the boat"
   ],
   "gk_booster": [
-    "Dravidian Temple Architecture & Parthasarathy Temple",
-    "Horizon Europe Programme",
-    "National Health Mission (NHM) & ASHA Framework",
-    "The Mines Act, 1952",
-    "El Ni\u00f1o-Southern Oscillation (ENSO)",
     "Tiruppavai and Alvar Bhakti Tradition",
     "National Commission for Scheduled Tribes (NCST)",
     "Eklavya Model Residential Schools (EMRS)",
@@ -183,6 +178,11 @@
     "Index of Industrial Production (IIP)",
     "National Institute of Public Finance and Policy (NIPFP)",
     "Foreign Exchange Management Act (FEMA), 1999",
-    "Competition Commission of India (CCI)"
+    "Competition Commission of India (CCI)",
+    "Adjournment Sine Die in Indian Parliament",
+    "Rule 267 of Rajya Sabha Rules",
+    "ICAR-National Institute of High Security Animal Diseases (NIHSAD)",
+    "Payment and Settlement Systems Act, 2007",
+    "Indian Bureau of Mines (IBM)"
   ]
 }
