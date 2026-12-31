@@ -1,9 +1,5 @@
 {
   "vocab": [
-    "TRUNCATE",
-    "INVEIGH",
-    "ACERBIC",
-    "SUBSTANTIATE",
     "DISPARATE",
     "BUOYANT",
     "EXPLICIT",
@@ -59,13 +55,13 @@
     "CACOPHONY",
     "TENACIOUS",
     "SPURIOUS",
-    "GREGARIOUS"
+    "GREGARIOUS",
+    "FROSTERS",
+    "QUANDARY",
+    "EXEMPLIFY",
+    "TENTATIVE"
   ],
   "idiom": [
-    "Burn the midnight oil",
-    "A blessing in disguise",
-    "Spick and span",
-    "A bone of contention",
     "By and large",
     "Keep one's head above water",
     "In hot water",
@@ -121,14 +117,13 @@
     "Turn the tables",
     "To hit the nail on the head",
     "Beat around the bush",
-    "Miss the boat"
+    "Miss the boat",
+    "To clear the air",
+    "Out of the woods",
+    "A drop in the ocean",
+    "To turn a blind eye"
   ],
   "gk_booster": [
-    "Tiruppavai and Alvar Bhakti Tradition",
-    "National Commission for Scheduled Tribes (NCST)",
-    "Eklavya Model Residential Schools (EMRS)",
-    "World Customs Organization (WCO)",
-    "Krishna River and Vijayawada Geography",
     "General Agreement on Tariffs and Trade (GATT) Article I: MFN Principle",
     "Unique Identification Authority of India (UIDAI)",
     "Monetary Policy Committee (MPC) Framework",
@@ -183,6 +178,11 @@
     "Rule 267 of Rajya Sabha Rules",
     "ICAR-National Institute of High Security Animal Diseases (NIHSAD)",
     "Payment and Settlement Systems Act, 2007",
-    "Indian Bureau of Mines (IBM)"
+    "Indian Bureau of Mines (IBM)",
+    "Delimitation Commission of India",
+    "Reserve Bank of India (RBI)",
+    "National Mineral Policy",
+    "European Free Trade Association (EFTA)",
+    "Virtual Digital Assets (VDAs) & Taxation"
   ]
 }

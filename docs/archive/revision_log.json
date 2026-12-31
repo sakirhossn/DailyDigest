@@ -16978,5 +16978,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "31 December 2026",
+    "vocab_words": [
+      {
+        "word": "FROSTERS",
+        "part_of_speech": "Noun",
+        "meaning": "People or things that cause frost, or metaphorically, elements that cool enthusiasm or create a barrier.",
+        "synonyms": [
+          "chill",
+          "damper",
+          "deterrent"
+        ],
+        "antonyms": [
+          "catalyst",
+          "stimulant"
+        ],
+        "example_sentence": "New regulatory hurdles served as unexpected frosters on market sentiment."
+      },
+      {
+        "word": "QUANDARY",
+        "part_of_speech": "Noun",
+        "meaning": "A state of perplexity or uncertainty over what to do in a difficult situation.",
+        "synonyms": [
+          "dilemma",
+          "predicament",
+          "impasse"
+        ],
+        "antonyms": [
+          "certainty",
+          "solution"
+        ],
+        "example_sentence": "Regulators faced a major quandary balancing innovation with investor security."
+      },
+      {
+        "word": "PRUDENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Acting with or showing care and thought for the future.",
+        "synonyms": [
+          "judicious",
+          "wise",
+          "circumspect"
+        ],
+        "antonyms": [
+          "reckless",
+          "imprudent"
+        ],
+        "example_sentence": "Banks maintained a prudent stance amidst global macroeconomic volatility."
+      },
+      {
+        "word": "EXEMPLIFY",
+        "part_of_speech": "Verb",
+        "meaning": "To be a typical example of something.",
+        "synonyms": [
+          "typify",
+          "demonstrate",
+          "illustrate"
+        ],
+        "antonyms": [
+          "misrepresent",
+          "obscure"
+        ],
+        "example_sentence": "The recent data breaches exemplify the urgent need for robust cybersecurity frameworks."
+      },
+      {
+        "word": "TENTATIVE",
+        "part_of_speech": "Adjective",
+        "meaning": "Not certain or fixed; provisional.",
+        "synonyms": [
+          "provisional",
+          "conditional",
+          "interim"
+        ],
+        "antonyms": [
+          "definite",
+          "confirmed"
+        ],
+        "example_sentence": "The committee reached a tentative agreement on reviewing the framework."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "To clear the air",
+        "meaning": "To remove bad feelings, doubts, or tension between people through open discussion.",
+        "example_sentence": "The high-level meeting helped to clear the air regarding trade discrepancies."
+      },
+      {
+        "idiom": "Out of the woods",
+        "meaning": "Out of danger or difficulty.",
+        "example_sentence": "Although financial indicators have improved, the banking sector is not yet completely out of the woods."
+      },
+      {
+        "idiom": "Back to the drawing board",
+        "meaning": "To start planning something all over again because the previous plan failed.",
+        "example_sentence": "When the initial policy proposal was rejected, policymakers went back to the drawing board."
+      },
+      {
+        "idiom": "A drop in the ocean",
+        "meaning": "A very small amount compared with what is needed or expected.",
+        "example_sentence": "The recovered fraud amount was merely a drop in the ocean compared to total digital transactions."
+      },
+      {
+        "idiom": "To turn a blind eye",
+        "meaning": "To pretend not to notice something, usually something illegal or wrong.",
+        "example_sentence": "Authorities cannot afford to turn a blind eye to rising digital payment frauds."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Delimitation Commission of India",
+        "bullets": [
+          "Established under the provisions of the Delimitation Commission Act enacted by Parliament.",
+          "Appointed by the President of India and works in collaboration with the Election Commission of India.",
+          "Its primary constitutional role is to readjust parliamentary and assembly constituency limits following a census."
+        ]
+      },
+      {
+        "title": "Reserve Bank of India (RBI)",
+        "bullets": [
+          "Central banking institution established on April 1, 1935, based on the recommendations of the Hilton Young Commission.",
+          "Nationalized in the year 1949 under the Reserve Bank (Transfer to Public Ownership) Act.",
+          "Serves as the banker to the government, lender of last resort, and controller of monetary policy."
+        ]
+      },
+      {
+        "title": "National Mineral Policy",
+        "bullets": [
+          "Formulated to ensure systematic exploitation of mineral resources while protecting environmental and social standards.",
+          "Governed alongside statutory frameworks like the Mines and Minerals (Development and Regulation) Act.",
+          "Focuses on transparency, auction-based allocation, and sustainable mining practices."
+        ]
+      },
+      {
+        "title": "European Free Trade Association (EFTA)",
+        "bullets": [
+          "Intergovernmental organization set up for the promotion of free trade and economic integration.",
+          "Comprises four European countries: Iceland, Liechtenstein, Norway, and Switzerland.",
+          "Operates independently of the European Union (EU) while maintaining robust trade bilateral agreements."
+        ]
+      },
+      {
+        "title": "Virtual Digital Assets (VDAs) & Taxation",
+        "bullets": [
+          "Included under Indian tax laws via specific amendments to track cryptocurrency and token transfers.",
+          "Subject to a flat tax rate on transfer gains along with provisions for Tax Deducted at Source (TDS).",
+          "Regulated primarily through anti-money laundering frameworks and financial intelligence units."
+        ]
+      }
+    ]
   }
 ]
