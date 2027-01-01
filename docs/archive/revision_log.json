@@ -17127,5 +17127,154 @@
         ]
       }
     ]
+  },
+  {
+    "date": "01 January 2027",
+    "vocab_words": [
+      {
+        "word": "OBDURATE",
+        "part_of_speech": "Adjective",
+        "meaning": "Stubbornly refusing to change one's opinion or course of action.",
+        "synonyms": [
+          "intransigent",
+          "unyielding",
+          "adamant"
+        ],
+        "antonyms": [
+          "pliant",
+          "amenable"
+        ],
+        "example_sentence": "Despite repeated regulatory warnings, the technology firm remained obdurate regarding user privacy audits."
+      },
+      {
+        "word": "SAGACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Having or showing keen mental discernment, good judgment, and wisdom.",
+        "synonyms": [
+          "astute",
+          "perspicacious",
+          "discerning"
+        ],
+        "antonyms": [
+          "foolish",
+          "vacuous"
+        ],
+        "example_sentence": "The central bank's sagacious monetary policy prevented runaway inflation during volatile market cycles."
+      },
+      {
+        "word": "EQUANIMITY",
+        "part_of_speech": "Noun",
+        "meaning": "Mental calmness, composure, and evenness of temper, especially in a difficult situation.",
+        "synonyms": [
+          "serenity",
+          "composure",
+          "sangfroid"
+        ],
+        "antonyms": [
+          "agitation",
+          "anxiety"
+        ],
+        "example_sentence": "The disaster response commander maintained remarkable equanimity throughout the treacherous rescue operation."
+      },
+      {
+        "word": "RECONDITE",
+        "part_of_speech": "Adjective",
+        "meaning": "Dealing with something little known, obscure, or difficult to understand.",
+        "synonyms": [
+          "abstruse",
+          "arcane",
+          "cryptic"
+        ],
+        "antonyms": [
+          "straightforward",
+          "simple"
+        ],
+        "example_sentence": "The drafting committee sought to eliminate recondite legal jargon to make telecommunication rules accessible to citizens."
+      },
+      {
+        "word": "ALACRITY",
+        "part_of_speech": "Noun",
+        "meaning": "Brisk and cheerful readiness or promptness in response.",
+        "synonyms": [
+          "promptness",
+          "eagerness",
+          "celerity"
+        ],
+        "antonyms": [
+          "lethargy",
+          "sluggishness"
+        ],
+        "example_sentence": "The mountain rescue teams responded with exemplary alacrity following the avalanche alert in Gurez."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To face a difficult or unpleasant situation with courage and fortitude.",
+        "example_sentence": "The telecom operator had to bite the bullet and invest heavily in upgrading hardware to comply with SIM-binding mandates."
+      },
+      {
+        "idiom": "Burn the midnight oil",
+        "meaning": "To work or study late into the night.",
+        "example_sentence": "Aspirants preparing for competitive exams often burn the midnight oil during the revision phase."
+      },
+      {
+        "idiom": "The lion's share",
+        "meaning": "The largest or principal portion of something.",
+        "example_sentence": "Rural infrastructure projects received the lion's share of funding in the state's annual budget allocation."
+      },
+      {
+        "idiom": "Throw in the towel",
+        "meaning": "To admit defeat or quit after trying hard.",
+        "example_sentence": "Despite extreme sub-zero blizzards, the search and rescue teams refused to throw in the towel."
+      },
+      {
+        "idiom": "At the eleventh hour",
+        "meaning": "At the latest possible time; just before the deadline.",
+        "example_sentence": "The ministry submitted the draft notification at the eleventh hour before the parliamentary recess commenced."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Telecommunications Act, 2023 & Broadcasting Governance",
+        "bullets": [
+          "Enacted in December 2023, the Act consolidated telecom regulation by repealing the Indian Telegraph Act (1885) and Indian Wireless Telegraphy Act (1933).",
+          "It provides a statutory framework for assignment of spectrum primarily via auction, while carving out administrative allocations for specified public, defence, and satellite services under the First Schedule.",
+          "Authorizes national security interventions and interception protocols strictly in line with fundamental rights guaranteed under Article 19(2) and Article 21 of the Indian Constitution."
+        ]
+      },
+      {
+        "title": "Gurez Valley and Kishanganga River",
+        "bullets": [
+          "Gurez is a high-altitude valley situated in Bandipora district of Jammu and Kashmir, approximately 8,000 feet above sea level.",
+          "The Kishanganga River flows westward through Gurez into Pakistan-occupied Kashmir, where it is known as the Neelum River before joining the Jhelum.",
+          "Gurez Valley is inhabited primarily by the Dard-Shin ethnic tribe, who speak the ancient Indo-Aryan language Shina."
+        ]
+      },
+      {
+        "title": "Defence Geoinformatics Research Establishment (DGRE)",
+        "bullets": [
+          "DGRE was created under the Defence Research and Development Organisation (DRDO) by merging the Snow and Avalanche Study Establishment (SASE), Manali and the Defence Terrain Research Laboratory (DTRL), Delhi.",
+          "Headquartered in Chandigarh, it spearheads avalanche forecasting, artificial avalanche triggering techniques, and snow-cover monitoring for the Indian Armed Forces.",
+          "It operates an extensive network of automated weather stations (AWS) across Siachen, Ladakh, and Kashmir ranges."
+        ]
+      },
+      {
+        "title": "National Programme for Prevention & Control of NCDs (NP-NCD)",
+        "bullets": [
+          "Launched originally in 2010 as NPCDCS, it was rechristened NP-NCD to provide a widened, comprehensive continuum of care under the National Health Mission (NHM).",
+          "Focuses on the four major non-communicable diseases: Cardiovascular Diseases (CVDs), Cancer, Chronic Respiratory Diseases, and Diabetes.",
+          "Integrates population-level screening at Ayushman Arogya Mandirs (formerly Ayushman Bharat Health & Wellness Centres) for individuals aged 30 and above."
+        ]
+      },
+      {
+        "title": "Telecom Disputes Settlement and Appellate Tribunal (TDSAT)",
+        "bullets": [
+          "Established by an amendment to the TRAI Act, 1997 in the year 2000, TDSAT adjudicates disputes between licensors, licensees, service providers, and consumers.",
+          "TDSAT's jurisdiction was subsequently expanded to include matters under the Cable Television Networks (Regulation) Act, 1995 and the Airports Economic Regulatory Authority of India (AERA) Act, 2008.",
+          "Headquartered in New Delhi, its orders can be challenged directly before the Supreme Court of India."
+        ]
+      }
+    ]
   }
 ]

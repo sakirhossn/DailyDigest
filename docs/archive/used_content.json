@@ -1,10 +1,5 @@
 {
   "vocab": [
-    "DISPARATE",
-    "BUOYANT",
-    "EXPLICIT",
-    "CONSCIENTIOUS",
-    "STRINGENT",
     "INNOCUOUS",
     "CAPRICIOUS",
     "HARBINGER",
@@ -59,12 +54,14 @@
     "FROSTERS",
     "QUANDARY",
     "EXEMPLIFY",
-    "TENTATIVE"
+    "TENTATIVE",
+    "OBDURATE",
+    "SAGACIOUS",
+    "EQUANIMITY",
+    "RECONDITE",
+    "ALACRITY"
   ],
   "idiom": [
-    "By and large",
-    "Keep one's head above water",
-    "In hot water",
     "By leaps and bounds",
     "Through the grapevine",
     "Break the ice",
@@ -121,14 +118,12 @@
     "To clear the air",
     "Out of the woods",
     "A drop in the ocean",
-    "To turn a blind eye"
+    "To turn a blind eye",
+    "Burn the midnight oil",
+    "The lion's share",
+    "At the eleventh hour"
   ],
   "gk_booster": [
-    "General Agreement on Tariffs and Trade (GATT) Article I: MFN Principle",
-    "Unique Identification Authority of India (UIDAI)",
-    "Monetary Policy Committee (MPC) Framework",
-    "Mahad Satyagraha of 1927",
-    "Bank of Japan (BOJ)",
     "Wayanad Wildlife Sanctuary",
     "FDI Limits in Indian Banking Sector",
     "Contempt of Court: Constitutional Framework",
@@ -183,6 +178,11 @@
     "Reserve Bank of India (RBI)",
     "National Mineral Policy",
     "European Free Trade Association (EFTA)",
-    "Virtual Digital Assets (VDAs) & Taxation"
+    "Virtual Digital Assets (VDAs) & Taxation",
+    "Telecommunications Act, 2023 & Broadcasting Governance",
+    "Gurez Valley and Kishanganga River",
+    "Defence Geoinformatics Research Establishment (DGRE)",
+    "National Programme for Prevention & Control of NCDs (NP-NCD)",
+    "Telecom Disputes Settlement and Appellate Tribunal (TDSAT)"
   ]
 }
