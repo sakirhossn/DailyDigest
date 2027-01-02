@@ -1,8 +1,5 @@
 {
   "vocab": [
-    "INNOCUOUS",
-    "CAPRICIOUS",
-    "HARBINGER",
     "PUGNACIOUS",
     "ESCHEW",
     "SANCTIMONIOUS",
@@ -59,12 +56,12 @@
     "SAGACIOUS",
     "EQUANIMITY",
     "RECONDITE",
-    "ALACRITY"
+    "ALACRITY",
+    "DISPARATE",
+    "TRUNCATE",
+    "FECKLESS"
   ],
   "idiom": [
-    "By leaps and bounds",
-    "Through the grapevine",
-    "Break the ice",
     "Barking up the wrong tree",
     "Bite the bullet",
     "Steal someone's thunder",
@@ -121,14 +118,12 @@
     "To turn a blind eye",
     "Burn the midnight oil",
     "The lion's share",
-    "At the eleventh hour"
+    "At the eleventh hour",
+    "Take with a grain of salt",
+    "A blessing in disguise",
+    "Burn the candle at both ends"
   ],
   "gk_booster": [
-    "Wayanad Wildlife Sanctuary",
-    "FDI Limits in Indian Banking Sector",
-    "Contempt of Court: Constitutional Framework",
-    "Black Sea and the Montreux Convention of 1936",
-    "Aero India & Defence Exhibition Organisation (DEO)",
     "Dredging Corporation of India (DCI)",
     "Monetary Policy Committee (MPC) in India",
     "Unified Payments Interface (UPI)",
@@ -183,6 +178,11 @@
     "Gurez Valley and Kishanganga River",
     "Defence Geoinformatics Research Establishment (DGRE)",
     "National Programme for Prevention & Control of NCDs (NP-NCD)",
-    "Telecom Disputes Settlement and Appellate Tribunal (TDSAT)"
+    "Telecom Disputes Settlement and Appellate Tribunal (TDSAT)",
+    "Goods and Services Tax (GST) Council",
+    "Petroleum and Natural Gas Regulatory Board (PNGRB)",
+    "National Mineral Development Corporation (NMDC)",
+    "Composition of India's Foreign Exchange Reserves",
+    "Legal Framework of Currency Issuance in India"
   ]
 }

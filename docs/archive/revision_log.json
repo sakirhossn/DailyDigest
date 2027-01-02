@@ -17276,5 +17276,164 @@
         ]
       }
     ]
+  },
+  {
+    "date": "02 January 2027",
+    "vocab_words": [
+      {
+        "word": "PERSPICACIOUS",
+        "part_of_speech": "Adjective",
+        "meaning": "Having keen mental perception, quick understanding, and shrewd discernment.",
+        "synonyms": [
+          "astute",
+          "discerning",
+          "sagacious",
+          "insightful"
+        ],
+        "antonyms": [
+          "obtuse",
+          "dense",
+          "unperceptive"
+        ],
+        "example_sentence": "The perspicacious financial analyst correctly anticipated the surge in indirect tax collections months before the quarterly data was published."
+      },
+      {
+        "word": "DISPARATE",
+        "part_of_speech": "Adjective",
+        "meaning": "Essentially different in kind, character, or quality; entirely distinct.",
+        "synonyms": [
+          "divergent",
+          "heterogeneous",
+          "incongruous",
+          "dissimilar"
+        ],
+        "antonyms": [
+          "homogeneous",
+          "uniform",
+          "identical"
+        ],
+        "example_sentence": "The ministry attempted to harmonize disparate labor regulations across states through uniform national codes."
+      },
+      {
+        "word": "TRUNCATE",
+        "part_of_speech": "Verb",
+        "meaning": "To shorten the duration or extent of something by cutting off a part.",
+        "synonyms": [
+          "abbreviate",
+          "curtail",
+          "prune",
+          "abridge"
+        ],
+        "antonyms": [
+          "lengthen",
+          "elongate",
+          "extend"
+        ],
+        "example_sentence": "Due to dense snowfall and avalanche threats in northern valleys, the transport agency had to truncate several transit routes."
+      },
+      {
+        "word": "COGENT",
+        "part_of_speech": "Adjective",
+        "meaning": "Clear, logical, and convincing in argument or presentation.",
+        "synonyms": [
+          "compelling",
+          "persuasive",
+          "lucid",
+          "sound"
+        ],
+        "antonyms": [
+          "unconvincing",
+          "weak",
+          "fallacious"
+        ],
+        "example_sentence": "The regulator put forward cogent reasons for penalizing concessionaires who failed to meet piped natural gas deployment targets."
+      },
+      {
+        "word": "FECKLESS",
+        "part_of_speech": "Adjective",
+        "meaning": "Lacking initiative, determination, or responsibility; inefficient or incompetent.",
+        "synonyms": [
+          "irresponsible",
+          "ineffectual",
+          "shiftless",
+          "careless"
+        ],
+        "antonyms": [
+          "competent",
+          "industrious",
+          "purposeful"
+        ],
+        "example_sentence": "The vigilance department cracked down on feckless officials who neglected inventory tracking in state custodial facilities."
+      }
+    ],
+    "idioms_of_the_day": [
+      {
+        "idiom": "Bite the bullet",
+        "meaning": "To face an inevitable, difficult, or unpleasant situation with courage and stoicism.",
+        "example_sentence": "Facing rising debt servicing costs, the municipal corporation decided to bite the bullet and rationalize property tax slabs."
+      },
+      {
+        "idiom": "Take with a grain of salt",
+        "meaning": "To accept something with skepticism or reservations, not regarding it as completely accurate.",
+        "example_sentence": "Aspirants should take unofficial exam notifications circulated on social media with a grain of salt until verified by the official commission portal."
+      },
+      {
+        "idiom": "Leave no stone unturned",
+        "meaning": "To do everything possible in order to achieve an objective or solve a problem.",
+        "example_sentence": "Disaster response forces left no stone unturned while conducting search and rescue operations across avalanche-hit mountainous zones."
+      },
+      {
+        "idiom": "A blessing in disguise",
+        "meaning": "An apparent misfortune or setback that eventually leads to a good and advantageous outcome.",
+        "example_sentence": "The sudden cancellation of the contract was a blessing in disguise, as it allowed the enterprise to pivot toward higher-margin domestic markets."
+      },
+      {
+        "idiom": "Burn the candle at both ends",
+        "meaning": "To overwork oneself by expending excessive physical or mental energy early and late in the day.",
+        "example_sentence": "Candidates preparing for civil services often burn the candle at both ends to complete their comprehensive revision before the preliminary exam."
+      }
+    ],
+    "static_gk_boosters": [
+      {
+        "title": "Goods and Services Tax (GST) Council",
+        "bullets": [
+          "Constitutional status: Created under Article 279A following the 101st Constitutional Amendment Act, 2016.",
+          "Composition: Chaired by the Union Finance Minister; members include the Union Minister of State in charge of Revenue/Finance and State Finance Ministers.",
+          "Voting Weightage: Central Government has one-third (33.33%) of total votes cast, while all State Governments combined possess two-thirds (66.67%). Decisions require a 75% weighted majority."
+        ]
+      },
+      {
+        "title": "Petroleum and Natural Gas Regulatory Board (PNGRB)",
+        "bullets": [
+          "Legal Basis: Constituted under the Petroleum and Natural Gas Regulatory Board Act, 2006; headquartered in New Delhi.",
+          "Core Mandate: Regulates refining, transportation, distribution, storage, marketing, and sale of petroleum products and natural gas while ensuring fair competition and open access.",
+          "Role in Energy Transition: Grants authorizations for City Gas Distribution (CGD) networks across Geographical Areas (GAs) to expand piped natural gas (PNG) and compressed natural gas (CNG)."
+        ]
+      },
+      {
+        "title": "National Mineral Development Corporation (NMDC)",
+        "bullets": [
+          "Founding & Category: Established in 1958; operates under the administrative jurisdiction of the Ministry of Steel, Government of India, holding Navratna status.",
+          "Headquarters & Hubs: Headquartered in Hyderabad, Telangana; operates major iron ore extraction complexes at Bailadila (Dantewada district, Chhattisgarh) and Donimalai (Ballari district, Karnataka).",
+          "Key Significance: Largest iron ore producer in India and one of the lowest-cost iron ore producers in the world; also operates India's only mechanized diamond mine at Panna, Madhya Pradesh."
+        ]
+      },
+      {
+        "title": "Composition of India's Foreign Exchange Reserves",
+        "bullets": [
+          "Four Core Components: Foreign Currency Assets (FCAs - the largest component), Gold Reserves, Special Drawing Rights (SDRs) allocated by the IMF, and Reserve Tranche Position (RTP) in the IMF.",
+          "Custodian & Authority: Managed by the Reserve Bank of India under the legal provisions of the RBI Act, 1934 and the Foreign Exchange Management Act (FEMA), 1999.",
+          "Strategic Purpose: Ensures external debt servicing, supports rupee stability against volatile capital outflows, and maintains import cover for international merchandise purchases."
+        ]
+      },
+      {
+        "title": "Legal Framework of Currency Issuance in India",
+        "bullets": [
+          "Statutory Mandate: Section 22 of the RBI Act, 1934 grants the Reserve Bank of India the exclusive authority to issue currency notes across all denominations except the one-rupee note.",
+          "One-Rupee Note Exception: Issued by the Ministry of Finance under the Coinage Act, bearing the signature of the Finance Secretary of India.",
+          "Printing Presses: Managed by SPMCIL (Security Printing & Minting Corporation of India Ltd, a central public enterprise at Nashik and Dewas) and BRBNMPL (a wholly owned RBI subsidiary at Mysuru and Salboni)."
+        ]
+      }
+    ]
   }
 ]
